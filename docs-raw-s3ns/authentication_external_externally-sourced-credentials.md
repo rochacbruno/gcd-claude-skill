@@ -220,7 +220,7 @@ Set the `GOOGLE_CLOUD_UNIVERSE_DOMAIN` environment variable to
 `s3nsapis.fr`.
 
 
-[ Go ](#go) [ Java ](#java) [ Node. js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) 
+[ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) 
 More 
 
 
@@ -590,7 +590,7 @@ end
 
 
 
-## Use API keys with client libraries
+## Use API keys with client libraries 
 
 You can use an API keys only with client libraries for APIs that accept API
 keys. In addition, the API key must not have an API restriction that prevents it
