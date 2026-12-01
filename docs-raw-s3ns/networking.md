@@ -1,7 +1,7 @@
 # Networking technologies
 
 Source: https://documentation.s3ns.fr/docs/networking
-Last updated: 2026-11-24
+Last updated: 2026-12-01
 
 - 
 

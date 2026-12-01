@@ -1,7 +1,7 @@
 # GKE release notes
 
 Source: https://berlin.devsitetest.how/kubernetes-engine/docs/release-notes
-Last updated: 2026-11-17
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/kubernetes-engine/docs/tpc-differences) for more details.
 
@@ -131,6 +131,7 @@ Resources
 - On this page 
 - [ Current versions ](#current_versions)
 - [ Other resources ](#other_resources)
+- [ November 30, 2026 ](#November_30_2026)
 - [ November 23, 2026 ](#November_23_2026)
 - [ November 18, 2026 ](#November_18_2026)
 - [ November 13, 2026 ](#November_13_2026)
@@ -539,6 +540,23 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## November 30, 2026
+
+
+Change 
+
+
+No GKE 1.36 version is currently available in the Stable channel. The
+[2026-R46](#2026-r46-version-updates) and [2026-R47](#2026-r47-version-updates)
+version updates listed 1.36 versions, including 1.36.4-gke.2046003, for the
+Stable channel. These versions aren't available.
+
+To see the versions that are available, run the
+`gcloud container get-server-config` command. For more information, see
+[Check available and default versions](/kubernetes-engine/versioning#available_versions).
 
 
 

@@ -1,7 +1,7 @@
 # IAM permissions change log
 
 Source: https://documentation.s3ns.fr/iam/docs/permissions-change-log
-Last updated: 2026-11-18
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -35298,7 +35298,7 @@ The following permissions are supported in custom roles:
 
 | 
 
-Firebase AI Logic
+Firebase AI Logic
 | 
 
 
@@ -35316,7 +35316,7 @@ The following permissions have been added:
 
 | 
 
-Firebase AI Logic
+Firebase AI Logic
 | 
 
 
@@ -52320,7 +52320,7 @@ The following permissions are supported in custom roles:
 
 | 
 
-Firebase AI Logic
+Firebase AI Logic
 | 
 
 
@@ -52346,7 +52346,7 @@ The following permissions have been added:
 
 | 
 
-Firebase AI Logic
+Firebase AI Logic
 | 
 
 
@@ -78064,7 +78064,7 @@ The following permissions have reached General Availability (GA):
 
 | 
 
-Firebase AI Logic
+Firebase AI Logic
 | 
 
 
@@ -78084,7 +78084,7 @@ The following permissions have been added:
 
 | 
 
-Firebase AI Logic
+Firebase AI Logic
 | 
 
 

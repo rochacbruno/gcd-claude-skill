@@ -1,7 +1,7 @@
 # Regions and zones in Cloud de Confiance
 
 Source: https://documentation.s3ns.fr/docs/get-started-tpc/regions-and-zones
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 - 
 

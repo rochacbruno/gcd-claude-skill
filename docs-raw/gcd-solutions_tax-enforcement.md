@@ -1,7 +1,7 @@
 # Tax anomaly detection with BigQuery ML and Gemma
 
 Source: https://berlin.devsitetest.how/docs/gcd-solutions/tax-enforcement
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 - 
 

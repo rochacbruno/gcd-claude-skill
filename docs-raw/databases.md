@@ -1,7 +1,7 @@
 # Databases
 
 Source: https://berlin.devsitetest.how/docs/databases
-Last updated: 2026-11-13
+Last updated: 2026-12-01
 
 - 
 
@@ -299,6 +299,24 @@ Expand this section to see relevant products and documentation.
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+#### [
+Spanner
+](/spanner/docs)
+
+
+Back your apps with a mission-critical, global-scale database service.
 
 
 

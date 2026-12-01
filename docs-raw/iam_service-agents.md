@@ -1,7 +1,7 @@
 # Service agents
 
 Source: https://berlin.devsitetest.how/iam/docs/service-agents
-Last updated: 2026-11-24
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -3965,6 +3965,22 @@ None
 Granted on the project.
 
 
+| 
+|
+
+| 
+
+
+#### Custom App Service Agent
+
+Service agent for `aiplatform.googleapis.com`. 
+
+
+`service- PROJECT_NUMBER @gcp-sa-vertex-custapp.eu0-system.iam.gserviceaccount.com`
+
+| 
+
+None
 | 
 |
 

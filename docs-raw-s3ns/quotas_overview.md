@@ -1,7 +1,7 @@
 # Cloud Quotas overview
 
 Source: https://documentation.s3ns.fr/docs/quotas/overview
-Last updated: 2026-11-13
+Last updated: 2026-12-01
 
 - 
 
@@ -97,6 +97,7 @@ Guides
 - [ Types of quotas ](#types-of-quota)
 - [ Quotas and the Cloud de Confiance hierarchy ](#gcp-hierarchy)
 - [ Regions and zones ](#regions_and_zones)
+- [ Monitor quota usage ](#monitor-quota-usage)
 - [ Manage quota values ](#manage_quota_values)
 
 - [ When you run out of quota ](#running_out)
@@ -262,6 +263,26 @@ Regions and zones are examples of quota dimensions. For more information about
 working with dimensions, see
 [Configure dimensions](/docs/quotas/configure-dimensions).
 
+## Monitor quota usage
+
+You can monitor your quota metrics and configure alerts for your resource
+usage. The Cloud Quotas dashboard is integrated with
+[Cloud Monitoring](/monitoring/docs/monitoring-overview).
+
+- To configure alerts in the Cloud de Confiance console, create charts in
+Metrics Explorer, or query time-series quota metrics by using APIs
+Explorer, see
+[Set up quota alerts and monitoring](/docs/quotas/set-up-quota-alerts).
+
+- To learn how to query quota metrics and create ratio-based or threshold alerts
+for allocation and rate quotas, see
+[Chart and monitor quota metrics](/monitoring/alerts/using-quota-metrics).
+
+- To learn more about available quota metrics, see the
+[Consumer Quota metrics list](/monitoring/api/metrics_gcp_p_z#gcp-serviceruntime).
+Some services, such as Compute Engine, also provide
+[resource-specific quota metrics](/monitoring/alerts/using-quota-metrics#consumer-quotas).
+
 ## Manage quota values
 
 Managing quota values and planning your resource use accordingly helps prevent
@@ -269,11 +290,10 @@ errors. Quota values are specific to your project, folder, and organization. For
 example, you might request an adjustment to the value of a quota in one project,
 but continue to use the default value in another project.
 
-To get alerts
-when you're approaching a quota value or system limit,
-[Set up quota alerts](/docs/quotas/set-up-quota-alerts). To learn what to do if
-you run out of quota or reach a system limit, see
-[When you run out of quota](#running_out).
+To monitor your usage or get alerts when you're approaching a quota value or
+system limit, in this document, see [Monitor quota usage](#monitor-quota-usage).
+To learn what to do if you run out of quota or reach a system limit, in this
+document, see [When you run out of quota](#running_out).
 
 ### When you run out of quota
 

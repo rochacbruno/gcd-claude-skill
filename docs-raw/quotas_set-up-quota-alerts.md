@@ -1,7 +1,7 @@
 # Set up quota alerts and monitoring
 
 Source: https://berlin.devsitetest.how/docs/quotas/set-up-quota-alerts
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -113,6 +113,7 @@ Guides
 - [ Create charts ](#charts)
 - [ Check quota metric support ](#checking_metric_support)
 - [ Get metric names ](#get-metric-names)
+- [ Query quota metrics by using APIs Explorer ](#query-quota-metrics)
 - [ Do more with Cloud Monitoring ](#do-more)
 - [ What's next ](#whats_next)
 - 
@@ -353,6 +354,172 @@ Compute Engine is `compute.googleapis.com`. Include the
 
 
 
+
+## Query quota metrics by using APIs Explorer
+
+You can query metric data (time series) by using the `timeSeries.list` method in
+the Cloud Monitoring API. The forms-based
+[APIs Explorer](/monitoring/api/apis-explorer) lets you try out the
+`timeSeries.list` method without writing code.
+
+The quota usage metrics available for the `Consumer Quota` (`consumer_quota`)
+monitored resource type include the following:
+
+- `serviceruntime.googleapis.com/quota/allocation/usage`: queries total consumed
+allocation quota.
+
+- `serviceruntime.googleapis.com/quota/rate/net_usage`: queries total consumed
+rate quota.
+
+You can set additional label filters, such as `service` and `quota_metric`, to
+specify the service and quota type. For more information about how to monitor
+quota metrics, including how to create alerting policies, see
+[Chart and monitor quota metrics](/monitoring/alerts/using-quota-metrics).
+
+To query quota metrics by using APIs Explorer, follow these steps:
+
+- 
+
+Open the `timeSeries.list`
+[reference page](/monitoring/api/ref_v3/rest/v3/projects.timeSeries/list).
+
+- 
+
+If the **Try this method** panel isn't visible, click **Try it!**
+
+- 
+
+In the **name** field, enter your Google Cloud Dedicated project ID in the
+following format:
+
+
+```
+projects/ PROJECT_ID 
+```
+
+
+- 
+
+In the **filter** field, specify the metric type and any applicable resource
+or metric labels:
+
+- 
+
+To query allocation quota usage, specify the following filter:
+
+
+```
+metric.type = "serviceruntime.googleapis.com/quota/allocation/usage" AND resource.labels.service = " SERVICE_NAME " 
+```
+
+
+- 
+
+To query rate quota usage, specify the following filter:
+
+
+```
+metric.type = "serviceruntime.googleapis.com/quota/rate/net_usage" AND resource.labels.service = " SERVICE_NAME " 
+```
+
+
+To filter by a specific quota, add the `metric.labels.quota_metric` label
+filter:
+
+
+```
+AND metric.labels.quota_metric = " QUOTA_METRIC_NAME " 
+```
+
+
+Replace the following:
+
+- ` SERVICE_NAME `: the service name, such as `compute.googleapis.com`.
+
+- ` QUOTA_METRIC_NAME `: the quota metric name, such as `compute.googleapis.com/cpus`. To find quota metric names, see [Get metric names](#get-metric-names).
+
+- 
+
+In the **interval.endTime** field, enter an end time formatted as an RFC 3339
+string to restrict how much data is returned, for example,
+`2026-11-19T12:00:00Z`.
+
+- 
+
+In the **interval.startTime** field, enter a start time formatted as an
+RFC 3339 string to restrict how much data is returned, for example,
+`2026-11-19T11:00:00Z`.
+
+- 
+
+Click **Execute**.
+
+The response is similar to the following:
+
+
+```
+{ 
+"timeSeries" : [ 
+{ 
+"metric" : { 
+"labels" : { 
+"quota_metric" : "compute.googleapis.com/cpus" 
+}, 
+"type" : "serviceruntime.googleapis.com/quota/allocation/usage" 
+}, 
+"resource" : { 
+"type" : "consumer_quota" , 
+"labels" : { 
+"service" : "compute.googleapis.com" , 
+"project_id" : " PROJECT_ID " , 
+"location" : "us-central1" 
+} 
+}, 
+"metricKind" : "GAUGE" , 
+"valueType" : "INT64" , 
+"points" : [ 
+{ 
+"interval" : { 
+"startTime" : "2026-11-19T11:00:00Z" , 
+"endTime" : "2026-11-19T12:00:00Z" 
+}, 
+"value" : { 
+"int64Value" : "12" 
+} 
+} 
+] 
+} 
+] 
+} 
+```
+
+
+In the APIs Explorer panel, you can click **Fullscreen**
+fullscreen to display an extra pane
+containing code samples, JSON responses, and HTTP requests. For example, you
+can view the comparable `curl` command:
+
+
+```
+curl \ 
+'https://monitoring.googleapis.com/v3/projects/ PROJECT_ID /timeSeries?filter=metric.type%20%3D%20%22serviceruntime.googleapis.com%2Fquota%2Fallocation%2Fusage%22%20AND%20resource.labels.service%20%3D%20%22 SERVICE_NAME %22&interval.endTime= END_TIME &interval.startTime= START_TIME ' \ 
+--header 'Authorization: Bearer ACCESS_TOKEN ' \ 
+--header 'Accept: application/json' \ 
+--compressed
+```
+
+
+Replace the following:
+
+- ` PROJECT_ID `: your Google Cloud Dedicated project ID.
+
+- ` SERVICE_NAME `: the service name, such as `compute.googleapis.com`.
+
+- ` END_TIME `: an RFC 3339 formatted end time, such as `2026-11-19T12:00:00Z`.
+
+- ` START_TIME `: an RFC 3339 formatted start time, such as `2026-11-19T11:00:00Z`.
+
+- ` ACCESS_TOKEN `: an authorized access token for your project.
 
 ## Do more with Cloud Monitoring
 

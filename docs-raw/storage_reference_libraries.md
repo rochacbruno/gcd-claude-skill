@@ -1,7 +1,7 @@
 # Cloud Storage client libraries
 
 Source: https://berlin.devsitetest.how/storage/docs/reference/libraries
-Last updated: 2026-11-17
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/storage/docs/tpc-differences) for more details.
 
@@ -178,7 +178,7 @@ and the older Google API Client Libraries in
 
 
 
-[ C++ ](#c++) [ C# ](#c) [ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) 
+[ C++ ](#c++) [ C# ](#c) [ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) [ Rust ](#rust) 
 More 
 
 
@@ -669,6 +669,51 @@ gem install google-cloud-storage
 For more information, see [Setting Up a Ruby Development Environment](/ruby/docs/setup).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+```
+cargo add google-cloud-storage
+```
+
+
+
+
+
+For more information, see [Get started with Rust](/rust/docs/quickstart).
 
 
 
@@ -1502,7 +1547,7 @@ def quickstart bucket_name :
 require "google/cloud/storage" 
 
 # Instantiates a client 
-storage = Google :: Cloud :: [ Storage ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-storage-control-v2/latest/Google-Cloud-Storage.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html)
+storage = Google :: Cloud :: [ Storage ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-storage-control/latest/Google-Cloud-Storage.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html)
 
 # The ID to give your GCS bucket 
 # bucket_name = "your-unique-bucket-name" 
@@ -1513,6 +1558,8 @@ bucket = storage . [ create_bucket ](https://berlin.devsitetest.how/ruby/docs/re
 puts "Bucket #{ bucket . name } was created." 
 end 
 ```
+
+
 
 
 
@@ -1660,7 +1707,7 @@ following guides:
 
 
 
-[ C++ ](#c++) [ C# ](#c) [ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) 
+[ C++ ](#c++) [ C# ](#c) [ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) [ Rust ](#rust) 
 More 
 
 
@@ -2036,4 +2083,54 @@ client library for Ruby:
 
 - [`google-cloud-storage` on Stack Overflow](https://stackoverflow.com/search?q=%5Bgoogle-cloud-storage%5D+%5Bruby%5D) 
 
-- [Source code](https://github.com/googleapis/google-cloud-ruby)
+- [Source code](https://github.com/googleapis/google-cloud-ruby) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The following list contains links to more resources related to the
+client library for Rust:
+
+- [API reference](https://docs.rs/google-cloud-storage/latest) 
+
+- [Client libraries best practices](/apis/docs/client-libraries-best-practices) 
+
+- [Issue tracker](https://github.com/googleapis/google-cloud-rust/issues) 
+
+- [`google-cloud-storage` on Stack Overflow](https://stackoverflow.com/search?q=%5Bgoogle-cloud-storage%5D+%5Brust%5D) 
+
+- [Source code](https://github.com/googleapis/google-cloud-rust/tree/main/src/storage)

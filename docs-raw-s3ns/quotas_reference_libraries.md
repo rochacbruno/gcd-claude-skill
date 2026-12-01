@@ -1,7 +1,7 @@
 # Cloud Quotas client libraries
 
 Source: https://documentation.s3ns.fr/docs/quotas/reference/libraries
-Last updated: 2026-11-10
+Last updated: 2026-12-01
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -155,7 +155,7 @@ and the older Google API Client Libraries in
 
 
 
-[ C++ ](#c++) [ C# ](#c) [ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) 
+[ C++ ](#c++) [ C# ](#c) [ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) [ Rust ](#rust) 
 More 
 
 
@@ -640,7 +640,52 @@ For more information, see [Setting Up a Ruby Development Environment](/ruby/docs
 
 
 
-## Set up authentication 
+
+
+
+
+
+
+
+
+
+
+
+
+```
+cargo add google-cloud-api-cloudquotas-v1
+```
+
+
+
+
+
+For more information, see [Get started with Rust](/rust/docs/quickstart).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Set up authentication
 
 To authenticate calls to Cloud de Confiance by S3NS APIs, client libraries support
 [Application Default Credentials (ADC)](/docs/authentication/application-default-credentials);
@@ -2874,6 +2919,8 @@ end
 
 
 
+
+
 ## Additional resources
 
 
@@ -2890,7 +2937,7 @@ end
 
 
 
-[ C++ ](#c++) [ C# ](#c) [ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) 
+[ C++ ](#c++) [ C# ](#c) [ Go ](#go) [ Java ](#java) [ Node.js ](#node.js) [ PHP ](#php) [ Python ](#python) [ Ruby ](#ruby) [ Rust ](#rust) 
 More 
 
 
@@ -3266,4 +3313,54 @@ client library for Ruby:
 
 - [`google-cloud-quotas` on Stack Overflow](https://stackoverflow.com/search?q=%5Bgoogle-cloud-quotas%5D+%5Bruby%5D) 
 
-- [Source code](https://github.com/googleapis/google-cloud-ruby)
+- [Source code](https://github.com/googleapis/google-cloud-ruby) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The following list contains links to more resources related to the
+client library for Rust:
+
+- [API reference](https://docs.rs/google-cloud-api-cloudquotas-v1/latest) 
+
+- [Client libraries best practices](/apis/docs/client-libraries-best-practices) 
+
+- [Issue tracker](https://github.com/googleapis/google-cloud-rust/issues) 
+
+- [`google-cloud-quotas` on Stack Overflow](https://stackoverflow.com/search?q=%5Bgoogle-cloud-quotas%5D+%5Brust%5D) 
+
+- [Source code](https://github.com/googleapis/google-cloud-rust/tree/main/src/generated/api/cloudquotas/v1)
