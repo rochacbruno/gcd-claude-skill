@@ -180,7 +180,8 @@ Replace ` PROJECT_ID ` with your Google Cloud Dedicated project name.
 
 
 
-[Verify that billing is enabled for your Google Cloud Dedicated project](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project).
+Verify that
+[billing is enabled](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project) for your Google Cloud Dedicated project.
 
 
 

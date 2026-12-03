@@ -280,7 +280,7 @@ Agent Registry API.
 
 - **Explore the [Google Agent Skills](https://github.com/google/skills)
 repository on GitHub**: This repository contains Agent Skills for
-products and technologies, including Google Cloud Dedicated.
+S3NS products and technologies, including Google Cloud Dedicated.
 
 ### Infrastructure as code (IaC) tools
 

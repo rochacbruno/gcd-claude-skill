@@ -1,7 +1,7 @@
 # Export table data to Cloud Storage
 
 Source: https://documentation.s3ns.fr/bigquery/docs/exporting-data
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -147,6 +147,13 @@ Guides
 - [ Limit the exported file size ](#limit_the_exported_file_size)
 - [ Extract compressed table ](#extract_compressed_table)
 
+- [ Configure write-once exports with a staging prefix ](#staging-to-outbound-pattern)
+
+- [ Object generation numbers and overwrites ](#object-overwrites)
+- [ Promote exported files ](#promote-exported-files)
+- [ Automate staging cleanup ](#automate-staging-cleanup)
+- [ Monitor exported objects ](#monitor-exported-objects)
+
 - [ Example use case ](#example-export-data)
 - [ Quota policy ](#quota_policy)
 
@@ -240,11 +247,17 @@ BigQuery: `gs:// bucket /my//object//name`.
 running won't be included in that extract job. You must create a new extract job
 to export the new data.
 
-- The Cloud Storage
-[generation number](/storage/docs/metadata#generation-number) might change one
-or more times during the export process. If you run a job on the new
-Cloud Storage object immediately after export, don't specify a
-generation number.
+- The Cloud Storage object
+[generation number](/storage/docs/metadata#generation-number)
+can change during or shortly after an export, even with the `overwrite`
+option set to `false`. Don't pin a generation number immediately after export.
+For details, see
+[Object generation numbers and overwrites](#object-overwrites).
+
+- `EXPORT DATA` statements and extract jobs don't create a completion marker
+file, such as `_SUCCESS` or a manifest file. If an export job fails,
+BigQuery discards in-progress shard uploads, while shards
+already finalized in Cloud Storage remain in the bucket.
 
 ## Before you begin
 
@@ -1030,7 +1043,7 @@ import com.google.cloud.[RetryOption](https://documentation.s3ns.fr/java/docs/re
 import com.google.cloud.bigquery.[BigQuery](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html) ; 
 import com.google.cloud.bigquery.[BigQueryException](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html) ; 
 import com.google.cloud.bigquery.[BigQueryOptions](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html) ; 
-import com.google.cloud.bigquery.[Job](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) ; 
+import com.google.cloud.bigquery.[Job](https://documentation.s3ns.fr/java/docs/reference/google-cloud-batch/latest/com.google.cloud.batch.v1.Job.html) ; 
 import com.google.cloud.bigquery.[Table](https://documentation.s3ns.fr/java/docs/reference/google-cloud-biglake/latest/com.google.cloud.bigquery.biglake.v1.Table.html) ; 
 import com.google.cloud.bigquery.[TableId](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) ; 
 import org.threeten.bp.[Duration](https://documentation.s3ns.fr/java/docs/reference/google-cloud-compute/latest/com.google.cloud.compute.v1.Duration.html) ; 
@@ -1068,10 +1081,10 @@ try {
 [ TableId ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) tableId = [ TableId ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) . of ( projectId , datasetName , tableName ); 
 [ Table ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-biglake/latest/com.google.cloud.bigquery.biglake.v1.Table.html) table = bigquery . [ getTable ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html#com_google_cloud_bigquery_BigQuery_getTable_com_google_cloud_bigquery_TableId_com_google_cloud_bigquery_BigQuery_TableOption____) ( tableId ); 
 
-[ Job ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) job = table . [ extract ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Table.html#com_google_cloud_bigquery_Table_extract_java_lang_String_java_lang_String_com_google_cloud_bigquery_BigQuery_JobOption____) ( dataFormat , destinationUri ); 
+[ Job ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-batch/latest/com.google.cloud.batch.v1.Job.html) job = table . [ extract ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Table.html#com_google_cloud_bigquery_Table_extract_java_lang_String_java_lang_String_com_google_cloud_bigquery_BigQuery_JobOption____) ( dataFormat , destinationUri ); 
 
 // Blocks until this job completes its execution, either failing or succeeding. 
-[ Job ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) completedJob = 
+[ Job ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-batch/latest/com.google.cloud.batch.v1.Job.html) completedJob = 
 job . [ waitFor ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html#com_google_cloud_bigquery_Job_waitFor_com_google_cloud_bigquery_BigQueryRetryConfig_com_google_cloud_RetryOption____) ( 
 RetryOption . initialRetryDelay ( Duration . ofSeconds ( 1 )), 
 RetryOption . totalTimeout ( Duration . ofMinutes ( 3 ))); 
@@ -1603,7 +1616,7 @@ require "google/cloud/bigquery"
 def extract_table bucket_name = "my-bucket" , 
 dataset_id = "my_dataset_id" , 
 table_id = "my_table_id" 
-bigquery = Google :: Cloud :: [ Bigquery ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery-data_transfer/latest/Google-Cloud-Bigquery.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
+bigquery = Google :: Cloud :: [ Bigquery ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery-storage-v1/latest/Google-Cloud-Bigquery.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
 dataset = bigquery . dataset dataset_id 
 table = dataset . table table_id 
 
@@ -2690,6 +2703,220 @@ extract_job . result () # Waits for job to complete.
 
 
 
+
+## Configure write-once exports with a staging prefix
+
+When downstream consumers require strict write-once immutability, single-fire
+object creation triggers, or a completion marker, isolate
+BigQuery exports behind a staging prefix. Orchestrate this
+staging-to-outbound promotion pattern by using a workflow service such as
+Managed Service for Apache Airflow, or by using your own orchestration script. For more
+information, see
+[Managed Airflow overview](/composer/docs/latest/composer-overview).
+
+### Object generation numbers and overwrites
+
+To prevent slow workers from stalling an export, BigQuery uses
+internal straggler mitigation with speculative backup tasks. If a slower worker
+enters the final Cloud Storage object finalization step before
+cancellation takes effect, that worker can overwrite the shard after
+completion. In
+[`EXPORT DATA`](/bigquery/docs/reference/standard-sql/export-statements#export_data_statement)
+statements, when the `overwrite` option is set to `false`,
+BigQuery checks the destination prefix once before writing
+shards. That initial check prevents overwriting files from earlier jobs, but it
+doesn't prevent intra-job backup tasks from overwriting shard files.
+
+Because Cloud Storage object replacement is atomic and unfinalized
+writes are discarded, exported files remain complete and readable when the job
+succeeds. For deterministic single-stage exports, late overwrites write
+equivalent data. However, formats that embed per-file metadata, such as Avro
+sync markers, can still differ in bytes and checksums. Multi-stage queries or
+queries that use non-deterministic functions—such as `RAND()` or
+`GENERATE_UUID()`—aren't guaranteed to produce equivalent data.
+
+Late overwrites change the Cloud Storage object
+[generation number](/storage/docs/metadata#generation-number)
+and can trigger duplicate `storage.objects.create` audit log entries or
+`OBJECT_FINALIZE` notifications. Don't pin a generation number when reading
+exported objects immediately after an export. To insulate downstream consumers
+from late overwrites, use the staging-to-outbound workflow in the following
+sections.
+
+### Promote exported files
+
+To promote exported files safely, write shards to a staging prefix, copy them
+to an outbound prefix, create a completion marker, and configure downstream
+triggers. The `staging/` and `outbound/` prefixes in these steps are example
+object prefixes in your Cloud Storage bucket.
+
+- 
+
+To write exported shards to a unique staging prefix for each job attempt
+and keep the `overwrite` option set to `false`, run the following
+`EXPORT DATA` statement:
+
+
+```
+EXPORT DATA 
+OPTIONS ( 
+uri = 'gs:// BUCKET /staging/ RUN_ID /data_*.csv' , 
+format = 'CSV' , 
+overwrite = false ) 
+AS ( 
+SELECT * 
+FROM DATASET . TABLE 
+); 
+```
+
+
+Replace the following:
+
+- BUCKET : the name of your Cloud Storage bucket.
+
+- RUN_ID : a unique identifier for each pipeline attempt, such
+as your workflow run ID and retry number.
+
+- DATASET : the name of the source BigQuery
+dataset.
+
+- TABLE : the name of the source BigQuery table.
+
+Exporting to a per-attempt staging prefix isolates the outbound prefix from
+intra-job backup tasks. Setting the `overwrite` option to `false` causes
+internal query retries or accidental prefix reuse to fail immediately
+instead of mixing files from multiple attempts.
+
+- 
+
+After the export job succeeds, copy objects from the
+`staging/ RUN_ID /` prefix to the
+`outbound/ RUN_ID /` prefix in the same
+Cloud Storage bucket. You can copy objects with the
+Google Cloud CLI, the Cloud Storage JSON API `objects.rewrite`
+method, or the Apache Airflow `GCSToGCSOperator` transfer operator. For
+example, use the
+[`gcloud storage cp` command](/sdk/gcloud/reference/storage/cp):
+
+
+```
+gcloud storage cp \
+--if-generation-match=0 \
+'gs:// BUCKET /staging/ RUN_ID /*' \
+gs:// BUCKET /outbound/ RUN_ID /
+```
+
+
+Copying within the same bucket performs a server-side rewrite instead of
+streaming data through orchestrator workers.
+
+When copying objects, keep the following considerations in mind:
+
+- Don't pin source generation numbers when copying from the `staging/`
+prefix, because late backup tasks can change the source generation
+numbers.
+
+- To enforce write-once creation in the `outbound/` prefix, optionally
+set the `--if-generation-match` flag or the `ifGenerationMatch` query
+parameter to `0`. If you retry a partially failed copy to the same
+`outbound/ RUN_ID /` prefix, existing shards return
+an HTTP `412 Precondition Failed` status code. Handle that status code,
+retry into a unique outbound prefix, or use the `--no-clobber` flag
+instead of the `--if-generation-match` flag to skip already-copied
+shards.
+
+- If you use the Apache Airflow `GCSToGCSOperator` transfer operator, the
+operator doesn't expose the `ifGenerationMatch` query parameter. Keep
+the `move_object` parameter set to `False` so Object Lifecycle
+Management handles staging cleanup.
+
+For more information, see
+[Copy objects](/storage/docs/copying-renaming-moving-objects#copy),
+[`Objects: rewrite`](/storage/docs/json_api/v1/objects/rewrite),
+and
+[The `0` value in a generation-match precondition](/storage/docs/request-preconditions#special-case).
+
+- 
+
+After all copies to the `outbound/ RUN_ID /` prefix
+finish, create a `_SUCCESS` or `manifest.json` marker file in that prefix
+or a dedicated `markers/` prefix. Don't write a marker file into the raw
+`EXPORT DATA` destination prefix, because a late backup task can overwrite
+a shard afterward.
+
+- 
+
+Attach downstream triggers, such as Cloud Storage
+Pub/Sub notifications, only to the `outbound/` prefix or a
+dedicated marker prefix. Cloud Storage notification configurations
+and Pub/Sub subscription filters match by prefix, not by
+filename suffix. To trigger notifications only on completion, write marker
+files to a dedicated prefix, such as the `markers/` prefix. Alternatively,
+attach notifications to the `outbound/` prefix and filter for the marker
+filename on the `objectId` attribute in your downstream consumer. For more
+information, see
+[Pub/Sub notifications for Cloud Storage](/storage/docs/pubsub-notifications).
+
+### Automate staging cleanup
+
+Configure an
+[Object Lifecycle Management](/storage/docs/lifecycle)
+`Delete` rule once on your bucket instead of relying only on an immediate
+delete after copying. If you delete staging files immediately, a late backup
+task can recreate an orphaned shard file under the `staging/` prefix.
+
+- 
+
+Save a lifecycle configuration file named `staging-lifecycle.json` that
+deletes objects under the `staging/` prefix after 1 day. If your
+bucket already has lifecycle rules, merge this rule into your existing
+configuration, because updating the bucket replaces existing rules:
+
+
+```
+{ 
+"lifecycle" : { 
+"rule" : [ 
+{ 
+"action" : { "type" : "Delete" }, 
+"condition" : { 
+"age" : 1 , 
+"matchesPrefix" : [ "staging/" ] 
+} 
+} 
+] 
+} 
+} 
+```
+
+
+- 
+
+Apply the lifecycle configuration to your bucket by using the
+[`gcloud storage buckets update` command](/sdk/gcloud/reference/storage/buckets/update):
+
+
+```
+gcloud storage buckets update gs:// BUCKET \
+--lifecycle-file=staging-lifecycle.json
+```
+
+
+For more information, see
+[Set the lifecycle configuration for a bucket](/storage/docs/managing-lifecycles#set).
+
+### Monitor exported objects
+
+After you implement the staging-to-outbound pattern, BigQuery
+workers don't write to the `outbound/` prefix. Avoid alerting on duplicate
+`storage.objects.create` audit log entries in Cloud Logging for the
+`staging/` prefix, because normal backup tasks trigger false positives. Monitor
+duplicate `storage.objects.create` entries only when exporting directly without
+a staging prefix, or as an optional audit check on the `outbound/` prefix. To
+record `storage.objects.create` entries, enable `DATA_WRITE` Data Access audit
+logs for Cloud Storage, because Data Access audit logs are disabled by
+default. For more information, see
+[Enable audit logging](/storage/docs/audit-logging#settings).
 
 ## Example use case
 

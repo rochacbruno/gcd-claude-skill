@@ -301,7 +301,8 @@ roles](/iam/docs/granting-changing-revoking-access).
 
 
 
-[Verify that billing is enabled for your Cloud de Confiance project](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project).
+Verify that
+[billing is enabled](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project) for your Cloud de Confiance project.
 
 
 
