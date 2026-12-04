@@ -1,7 +1,7 @@
 # Load CSV data from Cloud Storage
 
 Source: https://berlin.devsitetest.how/bigquery/docs/loading-data-cloud-storage-csv
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -1944,7 +1944,7 @@ uri , table_id , job_config = job_config
 load_job . result () # Waits for the job to complete. 
 
 destination_table = client . [ get_table ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html#google_cloud_bigquery_client_Client_get_table) ( table_id ) # Make an API request. 
-print ( "Loaded {} rows." . format ( destination_table . [ num_rows ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html#google_cloud_bigquery_table_Table_num_rows) )) 
+print ( "Loaded {} rows." . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( destination_table . [ num_rows ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html#google_cloud_bigquery_table_Table_num_rows) )) 
 ```
 
 
@@ -2054,7 +2054,7 @@ variable to `apis-berlin-build0.goog`.
 require "google/cloud/bigquery" 
 
 def load_table_gcs_csv dataset_id = "your_dataset_id" 
-bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-storage-v1/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
+bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-data_transfer-v1/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
 dataset = bigquery . dataset dataset_id 
 gcs_uri = "gs://cloud-samples-data/bigquery/us-states/us-states.csv" 
 table_id = "us_states" 
@@ -2729,7 +2729,7 @@ uri , table_id , job_config = job_config
 load_job . result () # Wait for the job to complete. 
 
 table = client . [ get_table ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html#google_cloud_bigquery_client_Client_get_table) ( table_id ) 
-print ( "Loaded {} rows to table {} " . format ( table . [ num_rows ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html#google_cloud_bigquery_table_Table_num_rows) , table_id )) 
+print ( "Loaded {} rows to table {} " . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( table . [ num_rows ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html#google_cloud_bigquery_table_Table_num_rows) , table_id )) 
 ```
 
 
@@ -3980,7 +3980,7 @@ uri , table_id , job_config = job_config
 load_job . result () # Waits for the job to complete. 
 
 destination_table = client . [ get_table ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html#google_cloud_bigquery_client_Client_get_table) ( table_id ) 
-print ( "Loaded {} rows." . format ( destination_table . [ num_rows ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html#google_cloud_bigquery_table_Table_num_rows) )) 
+print ( "Loaded {} rows." . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( destination_table . [ num_rows ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html#google_cloud_bigquery_table_Table_num_rows) )) 
 ```
 
 

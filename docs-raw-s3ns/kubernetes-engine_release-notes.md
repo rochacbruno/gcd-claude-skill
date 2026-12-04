@@ -1,7 +1,7 @@
 # GKE release notes
 
 Source: https://documentation.s3ns.fr/kubernetes-engine/docs/release-notes
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/kubernetes-engine/docs/tpc-differences) for more details.
 
@@ -131,6 +131,7 @@ Resources
 - On this page 
 - [ Current versions ](#current_versions)
 - [ Other resources ](#other_resources)
+- [ December 03, 2026 ](#December_03_2026)
 - [ November 30, 2026 ](#November_30_2026)
 - [ November 23, 2026 ](#November_23_2026)
 - [ November 18, 2026 ](#November_18_2026)
@@ -537,6 +538,197 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+
+
+
+## December 03, 2026
+
+
+Change 
+
+#### (2026-R50) Version updates
+
+GKE cluster versions have been updated.
+
+**New versions available for upgrades and new clusters.**
+
+The following versions are now available for new GKE clusters, and for
+manual control plane upgrades and node upgrades for existing clusters. For more
+information about versioning and upgrades, see [GKE versioning and
+support](https://documentation.s3ns.fr/kubernetes-engine/versioning) and [About GKE
+cluster upgrades](https://documentation.s3ns.fr/kubernetes-engine/upgrades).
+
+
+
+[Rapid channel](#rapid-channel) [Regular channel](#regular-channel) [Stable channel](#stable-channel) 
+More 
+
+[Extended channel](#extended-channel) [No channel (deprecated)](#no-channel-deprecated) 
+
+
+
+
+
+- The following versions are now available in the Rapid channel:
+
+- [1.34.12-gke.1539001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
+
+- [Alpha version](https://documentation.s3ns.fr/kubernetes-engine/versioning#alpha-versions) 1.38.0-gke.5695000+preview is now available for GKE alpha clusters in the Rapid channel.
+
+- Alpha version 1.38.0-gke.4814000+preview is no longer available in the Rapid channel.
+
+
+
+
+
+
+
+- The following versions are now available in the Regular channel:
+
+- [1.34.12-gke.1776000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776000)
+
+- [1.36.5-gke.2370000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370000)
+
+
+
+
+
+
+
+There are no new releases in the Stable channel.
+
+
+
+
+
+
+
+- The following versions are now available in the Extended channel:
+
+- [1.32.13-gke.2701306](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2701306)
+
+- [1.32.13-gke.2788306](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2788306)
+
+- [1.32.13-gke.3070001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3070001)
+
+- [1.32.13-gke.3254000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3254000)
+
+- [1.33.13-gke.1952001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-1952001)
+
+- [1.33.13-gke.2074001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2074001)
+
+- [1.33.13-gke.2339001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2339001)
+
+- [1.33.13-gke.2398001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2398001)
+
+- [1.33.13-gke.2551000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2551000)
+
+
+
+
+
+
+
+- The following versions are now available:
+
+- [1.34.12-gke.1539001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
+
+- The following node versions are now available:
+
+- [1.32.13-gke.2701306](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2701306)
+
+- [1.32.13-gke.2788306](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-2788306)
+
+- [1.32.13-gke.3070001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3070001)
+
+- [1.32.13-gke.3254000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3254000)
+
+- [1.33.13-gke.1952001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-1952001)
+
+- [1.33.13-gke.2074001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2074001)
+
+- [1.33.13-gke.2339001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2339001)
+
+- [1.33.13-gke.2398001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2398001)
+
+- [1.33.13-gke.2551000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2551000)
+
+- [1.34.12-gke.1539001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1539001)
+
+- [1.34.12-gke.1698001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1698001)
+
+- [1.34.12-gke.1776001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-12-gke-1776001)
+
+- [1.34.13-gke.1125000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1125000)
+
+- [1.35.9-gke.1505001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1505001)
+
+- [1.35.9-gke.1673001](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-9-gke-1673001)
+
+- [1.35.10-gke.1204000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-10-gke-1204000)
+
+- [1.36.5-gke.1982002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-1982002)
+
+- [1.36.5-gke.2262002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2262002)
+
+- [1.36.5-gke.2370002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-5-gke-2370002)
+
+- [1.36.6-gke.1258000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1258000)
+
+- [1.37.1-gke.2097002](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-1-gke-2097002)
+
+- [1.37.2-gke.1803000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-2-gke-1803000)
 
 
 

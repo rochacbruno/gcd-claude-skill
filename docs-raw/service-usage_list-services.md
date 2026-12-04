@@ -1,7 +1,7 @@
 # List services
 
 Source: https://berlin.devsitetest.how/service-usage/docs/list-services
-Last updated: 2026-11-10
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/service-usage/docs/tpc-differences) for more details.
 

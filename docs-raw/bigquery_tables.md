@@ -1,7 +1,7 @@
 # Create and use tables
 
 Source: https://berlin.devsitetest.how/bigquery/docs/tables
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -1878,7 +1878,7 @@ schema = [
 table = [ bigquery ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest) . [ Table ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html) ( table_id , schema = schema ) 
 table = client . [ create_table ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html#google_cloud_bigquery_client_Client_create_table) ( table ) # Make an API request. 
 print ( 
-"Created table {} . {} . {} " . format ( table . project , table . dataset_id , table . table_id ) 
+"Created table {} . {} . {} " . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( table . project , table . dataset_id , table . table_id ) 
 ) 
 ```
 
@@ -1988,7 +1988,7 @@ variable to `apis-berlin-build0.goog`.
 require "google/cloud/bigquery" 
 
 def create_table dataset_id = "my_dataset" 
-bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-storage-v1/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
+bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-data_transfer-v1/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
 dataset = bigquery . dataset dataset_id 
 table_id = "my_table" 
 
@@ -3134,7 +3134,7 @@ GROUP BY corpus;
 query_job = client . [ query ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html) ( sql , job_config = job_config ) # Make an API request. 
 [ query_job ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.dbapi.Cursor.html#google_cloud_bigquery_dbapi_Cursor_query_job) . result () # Wait for the job to complete. 
 
-print ( "Query results loaded to the table {} " . format ( table_id )) 
+print ( "Query results loaded to the table {} " . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( table_id )) 
 ```
 
 
@@ -4011,11 +4011,11 @@ table = client . [ get_table ](https://berlin.devsitetest.how/python/docs/refere
 
 # View table properties 
 print ( 
-"Got table ' {} . {} . {} '." . format ( table . project , table . dataset_id , table . table_id ) 
+"Got table ' {} . {} . {} '." . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( table . project , table . dataset_id , table . table_id ) 
 ) 
-print ( "Table schema: {} " . format ( table . schema )) 
-print ( "Table description: {} " . format ( table . description )) 
-print ( "Table has {} rows" . format ( table . [ num_rows ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html#google_cloud_bigquery_table_Table_num_rows) )) 
+print ( "Table schema: {} " . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( table . schema )) 
+print ( "Table description: {} " . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( table . description )) 
+print ( "Table has {} rows" . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( table . [ num_rows ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.table.Table.html#google_cloud_bigquery_table_Table_num_rows) )) 
 ```
 
 
@@ -7597,9 +7597,9 @@ client = [ bigquery ](https://berlin.devsitetest.how/python/docs/reference/bigqu
 
 tables = client . [ list_tables ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.client.Client.html#google_cloud_bigquery_client_Client_list_tables) ( dataset_id ) # Make an API request. 
 
-print ( "Tables contained in ' {} ':" . format ( dataset_id )) 
+print ( "Tables contained in ' {} ':" . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( dataset_id )) 
 for table in tables : 
-print ( " {} . {} . {} " . format ( table . project , table . dataset_id , table . table_id )) 
+print ( " {} . {} . {} " . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( table . project , table . dataset_id , table . table_id )) 
 ```
 
 
@@ -7708,7 +7708,7 @@ variable to `apis-berlin-build0.goog`.
 require "google/cloud/bigquery" 
 
 def list_tables dataset_id = "your_dataset_id" 
-bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-storage-v1/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
+bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-data_transfer-v1/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
 dataset = bigquery . dataset dataset_id 
 
 puts "Tables in dataset #{ dataset_id } :" 

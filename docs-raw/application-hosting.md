@@ -1,7 +1,7 @@
 # Application hosting
 
 Source: https://berlin.devsitetest.how/docs/application-hosting
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 

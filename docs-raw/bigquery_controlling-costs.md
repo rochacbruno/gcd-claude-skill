@@ -1,7 +1,7 @@
 # Estimate and control costs
 
 Source: https://berlin.devsitetest.how/bigquery/docs/controlling-costs
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -1041,7 +1041,7 @@ job_config = job_config ,
 ) # Make an API request. 
 
 # A dry run query completes immediately. 
-print ( "This query will process {} bytes." . format ( [ query_job ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.dbapi.Cursor.html#google_cloud_bigquery_dbapi_Cursor_query_job) . total_bytes_processed )) 
+print ( "This query will process {} bytes." . [ format ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.job.Compression.html#google_cloud_bigquery_job_Compression_format) ( [ query_job ](https://berlin.devsitetest.how/python/docs/reference/bigquery/latest/google.cloud.bigquery.dbapi.Cursor.html#google_cloud_bigquery_dbapi_Cursor_query_job) . total_bytes_processed )) 
 ```
 
 
@@ -1101,7 +1101,7 @@ query in slot-milliseconds (`total_slot_ms`) by inspecting the query execution
 details or querying the
 [`INFORMATION_SCHEMA.JOBS` view](/bigquery/docs/information-schema-jobs).
 
-#### Capacity-based cost attribution 
+#### Capacity-based cost attribution
 
 Cost attribution is the process of splitting and attributing reservation
 compute costs across projects, teams, or queries after workloads have run.

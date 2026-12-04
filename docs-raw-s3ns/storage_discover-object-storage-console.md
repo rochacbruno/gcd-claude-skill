@@ -1,7 +1,7 @@
 # Quickstart: Discover object storage with the Cloud de Confiance console
 
 Source: https://documentation.s3ns.fr/storage/docs/discover-object-storage-console
-Last updated: 2026-11-17
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/storage/docs/tpc-differences) for more details.
 
@@ -243,7 +243,8 @@ roles](/iam/docs/granting-changing-revoking-access).
 
 
 
-[Verify that billing is enabled for your Cloud de Confiance project](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project).
+Verify that
+[billing is enabled](/billing/docs/how-to/verify-billing-enabled#confirm_billing_is_enabled_on_a_project) for your Cloud de Confiance project.
 
 
 

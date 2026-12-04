@@ -1,7 +1,7 @@
 # Access and resource management
 
 Source: https://documentation.s3ns.fr/docs/access-resources
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 

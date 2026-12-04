@@ -1,7 +1,7 @@
 # Access control with Identity and Access Management
 
 Source: https://berlin.devsitetest.how/pubsub/docs/access-control
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/pubsub/docs/tpc-differences) for more details.
 
@@ -1899,7 +1899,7 @@ const [ policy ] = await pubSubClient
 . subscription ( subscriptionNameOrId ) 
 . iam . [ getPolicy ](https://berlin.devsitetest.how/nodejs/docs/reference/pubsub/latest/pubsub/iam.html) (); 
 
-console . log ( `Policy for subscription: ${ JSON . stringify ( policy . bindings ) } .` ); 
+console . log ( `Policy for subscription: ${ [ JSON ](https://berlin.devsitetest.how/nodejs/docs/reference/pubsub-api/latest/pubsub-api/protos.google.pubsub.v1.encoding.html) . stringify ( policy . bindings ) } .` ); 
 } 
 ```
 

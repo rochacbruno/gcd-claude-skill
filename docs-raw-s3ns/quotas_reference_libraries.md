@@ -1,7 +1,7 @@
 # Cloud Quotas client libraries
 
 Source: https://documentation.s3ns.fr/docs/quotas/reference/libraries
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -411,7 +411,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-cloudquotas" % "0.70.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-cloudquotas" % "0.71.0" 
 ```
 
 

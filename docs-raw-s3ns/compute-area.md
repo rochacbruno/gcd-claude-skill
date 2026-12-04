@@ -1,7 +1,7 @@
 # Compute
 
 Source: https://documentation.s3ns.fr/docs/compute-area
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
