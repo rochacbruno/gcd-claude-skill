@@ -73,6 +73,8 @@ Get started
 
 
 
+
+
 - On this page 
 - [ Differences from Google Cloud ](#differences-from-google-cloud)
 - [ Simplest quickstart (Compute Engine) ](#simplest-quickstart-compute-engine)

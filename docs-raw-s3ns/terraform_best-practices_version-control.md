@@ -128,6 +128,8 @@ Guides
 
 
 
+
+
 - On this page 
 - [ Use a default branching strategy ](#default-branching)
 - [ Use environment branches for root configurations ](#root-config)

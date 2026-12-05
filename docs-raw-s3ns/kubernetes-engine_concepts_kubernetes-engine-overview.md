@@ -1,7 +1,7 @@
 # GKE overview
 
 Source: https://documentation.s3ns.fr/kubernetes-engine/docs/concepts/kubernetes-engine-overview
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 - 
 
@@ -113,6 +113,8 @@ Guides
 
 
 
+
+
 - On this page ** 
 - [ Get started with GKE ](#get-started)
 - [ When to use GKE ](#when-to-use)
@@ -190,8 +192,8 @@ You can start exploring GKE in minutes.
 
 [Get started in Cloud de Confiance console](https://console.cloud.s3nscloud.fr/kubernetes/overview/get-started)
 
-- Try the [quickstart](/kubernetes-engine/docs/deploy-app-cluster) to deploy a
-containerized web application.
+- Try the [quickstart](/kubernetes-engine/docs/quickstarts/create-cluster) to
+create a cluster and deploy a sample workload.
 
 - Read the
 [Autopilot overview](/kubernetes-engine/docs/concepts/autopilot-overview),
@@ -369,7 +371,7 @@ Standard clusters are unavailable in Cloud de Confiance.
 
 - [Start learning about GKE](/kubernetes-engine/docs/learn).
 
-- [Learn how to deploy a containerized application in GKE](/kubernetes-engine/docs/deploy-app-cluster).
+- [Create a cluster and deploy a workload in GKE](/kubernetes-engine/docs/quickstarts/create-cluster).
 
 - [Learn more about types of clusters](/kubernetes-engine/docs/concepts/types-of-clusters).
 

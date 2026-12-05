@@ -1,7 +1,7 @@
 # VPC in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/vpc/docs/tpc-differences
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 
@@ -107,6 +107,8 @@ Guides
 
 
 # VPC in Cloud de Confiance versus Google Cloud 
+
+
 
 
 

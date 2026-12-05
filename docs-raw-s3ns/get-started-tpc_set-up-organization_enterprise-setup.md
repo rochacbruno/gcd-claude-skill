@@ -73,6 +73,8 @@ Get started
 
 
 
+
+
 - On this page 
 - [ What should I know first? ](#what_should_i_know_first)
 - [ About Fabric FAST stages ](#about_fabric_fast_stages)

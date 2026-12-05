@@ -1,7 +1,7 @@
 # Get started with Google Cloud Dedicated
 
 Source: https://berlin.devsitetest.how/docs/get-started-tpc
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # Get started with Google Cloud Dedicated 
+
+
 
 
 

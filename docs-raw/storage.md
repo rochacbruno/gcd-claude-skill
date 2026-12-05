@@ -1,7 +1,7 @@
 # Cloud Storage documentation
 
 Source: https://berlin.devsitetest.how/storage/docs
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/storage/docs/tpc-differences) for more details.
 
@@ -121,6 +121,8 @@ Cloud Storage
 
 
 # Cloud Storage documentation 
+
+
 
 
 

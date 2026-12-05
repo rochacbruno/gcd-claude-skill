@@ -1,7 +1,7 @@
 # Cloud Armor in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/armor/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 - 
 
@@ -113,10 +113,12 @@ Guides
 
 
 
+
+
 - On this page 
 - [ Key differences ](#key-differences)
 
-- [ Cost management ](#network-differences)
+- [ Cost management ](#cost-differences)
 - [ Integrations ](#integrations-differences)
 - [ Security and access control ](#security-differences)
 - [ Network ](#network-differences)
@@ -163,17 +165,17 @@ Some notable differences include the following:
 
 
 - 
-Only regional external Application Load Balancers are supported in Cloud de Confiance by S3NS
+Only regional external Application Load Balancers are supported in Cloud de Confiance.
 
 
 - 
-Google Cloud Armor Enterprise isn't available in Cloud de Confiance by S3NS. This means
+Google Cloud Armor Enterprise isn't available in Cloud de Confiance. This means
 that none of the features that require a Cloud Armor Enterprise
-subscription are available in Cloud de Confiance by S3NS.
+subscription are available in Cloud de Confiance.
 
 
 - 
-reCAPTCHA is not supported in Cloud de Confiance by S3NS.
+reCAPTCHA is not supported in Cloud de Confiance.
 
 
 
@@ -322,7 +324,7 @@ their Google Cloud counterparts, see the [product list.](https://documentation.s
 
 - 
 [Cloud Load Balancing
-in Cloud de Confiance by S3NS](/load-balancing/docs/tpc-differences)
+in Cloud de Confiance](/load-balancing/docs/tpc-differences)
 
 
 

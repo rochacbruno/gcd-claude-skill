@@ -1,7 +1,7 @@
 # Key differences between Google Cloud Dedicated and Google Cloud
 
 Source: https://berlin.devsitetest.how/api-keys/docs/tpc-differences
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # Key differences between Google Cloud Dedicated and Google Cloud 
+
+
 
 
 

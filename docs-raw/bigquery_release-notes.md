@@ -140,6 +140,8 @@ Resources
 
 
 
+
+
 This page documents production updates to BigQuery. We recommend
 that BigQuery developers periodically check this list for any
 new announcements. BigQuery automatically updates to the latest

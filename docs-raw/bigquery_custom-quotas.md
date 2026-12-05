@@ -146,6 +146,8 @@ Guides
 
 
 
+
+
 This document describes how to set or modify custom query quotas to control costs.
 To learn how BigQuery analysts can estimate and control costs,
 see [Estimate and control costs](/bigquery/docs/best-practices-costs).

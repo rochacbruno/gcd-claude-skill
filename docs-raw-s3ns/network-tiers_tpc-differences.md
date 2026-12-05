@@ -1,7 +1,7 @@
 # Network Service Tiers in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/network-tiers/docs/tpc-differences
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 
@@ -107,6 +107,8 @@ Guides
 
 
 # Network Service Tiers in Cloud de Confiance versus Google Cloud 
+
+
 
 
 

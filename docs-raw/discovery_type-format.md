@@ -97,6 +97,8 @@ Google APIs Discovery Service
 
 
 
+
+
 The `type` and `format` properties on parameters and schemas can be used
 to determine the data type of the property. The `type` property indicates the type of
 the property when its sent in JSON requests and responses (JSON supports a small set of data

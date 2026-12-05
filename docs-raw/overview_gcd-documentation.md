@@ -1,7 +1,7 @@
 # About Google Cloud Dedicated in Germany documentation
 
 Source: https://berlin.devsitetest.how/docs/overview/gcd-documentation
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # About Google Cloud Dedicated in Germany documentation 
+
+
 
 
 

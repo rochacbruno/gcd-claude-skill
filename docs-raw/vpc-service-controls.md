@@ -1,7 +1,7 @@
 # VPC Service Controls documentation
 
 Source: https://berlin.devsitetest.how/vpc-service-controls/docs
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/vpc-service-controls/docs/tpc-differences) for more details.
 
@@ -121,6 +121,8 @@ VPC Service Controls
 
 
 # VPC Service Controls documentation 
+
+
 
 
 

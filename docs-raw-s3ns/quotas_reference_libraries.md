@@ -108,6 +108,8 @@ Reference
 
 
 
+
+
 - On this page 
 - [ Install the client library ](#install)
 - [ Set up authentication ](#authentication)
@@ -685,7 +687,7 @@ For more information, see [Get started with Rust](/rust/docs/quickstart).
 
 
 
-## Set up authentication
+## Set up authentication 
 
 To authenticate calls to Cloud de Confiance by S3NS APIs, client libraries support
 [Application Default Credentials (ADC)](/docs/authentication/application-default-credentials);

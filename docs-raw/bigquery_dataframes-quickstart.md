@@ -149,6 +149,8 @@ Guides
 
 
 
+
+
 BigQuery DataFrames brings scalable Python analytics and machine
 learning (ML) to BigQuery. Computations execute in
 BigQuery with server-side processing, which lets you analyze and

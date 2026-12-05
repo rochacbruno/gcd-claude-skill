@@ -1,7 +1,7 @@
 # Compute Engine in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/compute/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-05
 
 - 
 
@@ -107,6 +107,8 @@ Guides
 
 
 # Compute Engine in Google Cloud Dedicated versus Google Cloud 
+
+
 
 
 
@@ -283,6 +285,10 @@ Google Cloud Dedicated:
 - [Virtual machine (VM) instances](/compute/docs/instances)
 
 
+- [Confidential VM instances](/confidential-computing/confidential-vm/docs/tpc-differences)
+(available on `c3-standard-*` machine types with Intel TDX)
+
+
 - [Managed and unmanaged
 instance groups](/compute/docs/instance-groups)
 
@@ -298,8 +304,6 @@ All other instance types are unavailable, including the following:
 
 
 - Bare metal instances
-
-- Confidential VM instances
 
 
 | 
@@ -324,7 +328,7 @@ with the following differences:
 
 - Supported machine type: `a3-edgegpu-8g-nolssd`
 
-- Attached Local SSD (Gib): 0. Local SSD isn't supported in
+- Attached Local SSD (GiB): 0. Local SSD isn't supported in
 Google Cloud Dedicated
 
 - Maximum network bandwidth (Gbps): 800
@@ -356,7 +360,7 @@ Supported machine types:
 
 
 
-- Attached Local SSD (Gib): 0. Local SSD isn't supported in
+- Attached Local SSD (GiB): 0. Local SSD isn't supported in
 Google Cloud Dedicated
 
 
@@ -687,14 +691,9 @@ Google Cloud Dedicated:
 
 - [Shielded VMs](/compute/docs/about-shielded-vm)
 
+- [Confidential VM instances](/confidential-computing/confidential-vm/docs/tpc-differences)
+(available on `c3-standard-*` machine types with Intel TDX)
 
-
-
-All other security features are unavailable, including the following:
-
-
-
-- Confidential VMs
 
 | 
 |

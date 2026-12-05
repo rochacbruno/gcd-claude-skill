@@ -88,6 +88,8 @@ Get started
 
 
 
+
+
 - On this page ** 
 - [ Principal types ](#principals)
 - [ Configure your Google Cloud Dedicated in Germany organization for authentication ](#configure)

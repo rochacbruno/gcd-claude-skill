@@ -88,6 +88,8 @@ Get started
 
 
 
+
+
 - On this page ** 
 - [ Principal types ](#principals)
 - [ Configure your Cloud de Confiance by S3NS organization for authentication ](#configure)

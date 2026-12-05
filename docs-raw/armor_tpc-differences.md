@@ -1,7 +1,7 @@
 # Cloud Armor in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/armor/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 - 
 
@@ -113,10 +113,12 @@ Guides
 
 
 
+
+
 - On this page 
 - [ Key differences ](#key-differences)
 
-- [ Cost management ](#network-differences)
+- [ Cost management ](#cost-differences)
 - [ Integrations ](#integrations-differences)
 - [ Security and access control ](#security-differences)
 - [ Network ](#network-differences)
@@ -163,17 +165,17 @@ Some notable differences include the following:
 
 
 - 
-Only regional external Application Load Balancers are supported in Google Cloud Dedicated in Germany
+Only regional external Application Load Balancers are supported in Google Cloud Dedicated.
 
 
 - 
-Google Cloud Armor Enterprise isn't available in Google Cloud Dedicated in Germany. This means
+Google Cloud Armor Enterprise isn't available in Google Cloud Dedicated. This means
 that none of the features that require a Cloud Armor Enterprise
-subscription are available in Google Cloud Dedicated in Germany.
+subscription are available in Google Cloud Dedicated.
 
 
 - 
-reCAPTCHA is not supported in Google Cloud Dedicated in Germany.
+reCAPTCHA is not supported in Google Cloud Dedicated.
 
 
 
@@ -322,7 +324,7 @@ their Google Cloud counterparts, see the [product list.](https://berlin.devsitet
 
 - 
 [Cloud Load Balancing
-in Google Cloud Dedicated in Germany](/load-balancing/docs/tpc-differences)
+in Google Cloud Dedicated](/load-balancing/docs/tpc-differences)
 
 
 

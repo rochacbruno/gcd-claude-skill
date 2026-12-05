@@ -1,7 +1,7 @@
 # Logging client libraries
 
 Source: https://berlin.devsitetest.how/logging/docs/reference/libraries
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/logging/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Reference
 
 
 # Logging client libraries 
+
+
 
 
 

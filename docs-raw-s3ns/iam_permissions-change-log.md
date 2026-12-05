@@ -1,7 +1,7 @@
 # IAM permissions change log
 
 Source: https://documentation.s3ns.fr/iam/docs/permissions-change-log
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Resources
 
 
 # IAM permissions change log 
+
+
 
 
 
@@ -6178,7 +6180,7 @@ The following permissions have been added to the MigrationWorkflow Editor role (
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -6196,7 +6198,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -6214,7 +6216,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -6232,7 +6234,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -6250,7 +6252,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -6268,7 +6270,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -6286,7 +6288,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -6304,7 +6306,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -8598,7 +8600,7 @@ The following permissions have reached General Availability (GA):
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -8616,7 +8618,7 @@ The following permissions have been added:
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -21740,7 +21742,7 @@ The following permissions have been added to the Audit Manager Auditing Service 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -27746,7 +27748,7 @@ Description |
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30602,7 +30604,7 @@ The following permissions have been added to the Backup and DR Compute Engine Op
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30626,7 +30628,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30646,7 +30648,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30666,7 +30668,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30686,7 +30688,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30706,7 +30708,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30726,7 +30728,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30746,7 +30748,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -30766,7 +30768,7 @@ The following permissions have been added to the Gemini Enterprise for Customer 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -32044,7 +32046,7 @@ The following permissions have been added to the BigQuery Data Transfer Service 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -32168,7 +32170,7 @@ The following permissions have been added to the Serverless VPC Access Service A
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -32186,7 +32188,7 @@ The following permissions have been added:
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -34088,7 +34090,7 @@ The following permissions have reached General Availability (GA):
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -34120,7 +34122,7 @@ The following permissions have been added:
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -34152,7 +34154,7 @@ The following permissions are supported in custom roles:
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44238,7 +44240,7 @@ The following permissions have been added to the Project Billing Costs Manager r
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44250,7 +44252,7 @@ The Gemini Enterprise for Customer Experience Admin role (`roles/ces.admin`) has
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44262,7 +44264,7 @@ The Gemini Enterprise for Customer Experience Agent Editor role (`roles/ces.agen
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44274,7 +44276,7 @@ The Gemini Enterprise for Customer Experience App Editor role (`roles/ces.appEdi
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44286,7 +44288,7 @@ The Gemini Enterprise for Customer Experience Client role (`roles/ces.client`) h
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44298,7 +44300,7 @@ The Gemini Enterprise for Customer Experience Deployment Editor role (`roles/ces
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44310,7 +44312,7 @@ The Gemini Enterprise for Customer Experience Evals Editor role (`roles/ces.eval
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44322,7 +44324,7 @@ The Gemini Enterprise for Customer Experience Guardrails Editor role (`roles/ces
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44334,7 +44336,7 @@ The Gemini Enterprise for Customer Experience Security Settings Editor role (`ro
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44346,7 +44348,7 @@ The Gemini Enterprise for Customer Experience Tools Editor role (`roles/ces.tool
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -44358,7 +44360,7 @@ The Gemini Enterprise for Customer Experience Viewer role (`roles/ces.viewer`) h
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -45414,7 +45416,7 @@ The following permissions have reached General Availability (GA):
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -46886,7 +46888,7 @@ Description |
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -47774,7 +47776,7 @@ Description |
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -48848,7 +48850,7 @@ The following permissions have been added to the Billing Account Viewer role (`r
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -49286,7 +49288,7 @@ The following permissions have been added to the App Engine Service Admin role (
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -49852,7 +49854,7 @@ The following permissions have been added to the API-Hub Runtime Project Service
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -52918,7 +52920,7 @@ The Account Hierarchy Manager role (`roles/billing.linkAdmin`) has reached Gener
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -54532,7 +54534,7 @@ The following permissions have been added to the Backup and DR Service Agent rol
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -54900,7 +54902,7 @@ The following permissions have been added to the Customer Engagement Suite Admin
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -56114,7 +56116,7 @@ The following permissions have been added to the BigQuery Data Transfer Service 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -56126,7 +56128,7 @@ The Customer Engagement Suite Service Agent role (`roles/ces.serviceAgent`) has 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -56494,7 +56496,7 @@ The following permissions have been added to the Customer Engagement Suite Admin
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -59610,7 +59612,7 @@ The following permissions have been added to the BigQuery Data Transfer Service 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -62564,7 +62566,7 @@ The Vector Search Viewer role (`roles/vectorsearch.viewer`) has reached General 
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 
@@ -62724,7 +62726,7 @@ The following permissions have been added:
 
 | 
 
-Gemini Enterprise for Customer Experience
+Gemini for customer experience
 | 
 
 

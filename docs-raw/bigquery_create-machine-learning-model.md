@@ -159,6 +159,8 @@ Guides
 
 
 
+
+
 You can create and train machine learning (ML) models in BigQuery ML by
 using SQL queries. This helps make ML more approachable by letting you use
 familiar tools like the BigQuery SQL editor, and also increases

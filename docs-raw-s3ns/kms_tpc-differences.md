@@ -1,7 +1,7 @@
 # Cloud KMS in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/kms/docs/tpc-differences
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Guides
 
 
 # Cloud KMS in Cloud de Confiance versus Google Cloud 
+
+
 
 
 

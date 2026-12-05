@@ -1,7 +1,7 @@
 # Configure log buckets
 
 Source: https://documentation.s3ns.fr/logging/docs/buckets
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/logging/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # Configure log buckets 
+
+
 
 
 

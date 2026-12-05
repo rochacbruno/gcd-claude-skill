@@ -55,6 +55,8 @@ Guides
 
 
 
+
+
 In this quickstart, you learn how to use Terraform to create a Compute Engine
 Virtual Machine (VM) instance and connect to that VM instance.
 

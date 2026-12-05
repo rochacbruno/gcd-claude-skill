@@ -88,6 +88,8 @@ Get started
 
 
 
+
+
 - On this page 
 - [ Key components and relationships ](#key_components_and_relationships)
 - [ Types of Cloud Billing accounts ](#account-types)

@@ -1,7 +1,7 @@
 # Get support
 
 Source: https://berlin.devsitetest.how/docs/overview/gcd-support
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # Get support 
+
+
 
 
 

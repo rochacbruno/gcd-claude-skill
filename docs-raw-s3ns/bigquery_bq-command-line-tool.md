@@ -157,6 +157,8 @@ Guides
 
 
 
+
+
 In this tutorial, you learn how to use `bq`, the Python-based command-line
 interface (CLI) tool for BigQuery to create a dataset, load sample
 data, and query tables. After completing this tutorial, you'll be familiar with

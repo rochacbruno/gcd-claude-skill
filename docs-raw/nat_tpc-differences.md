@@ -1,7 +1,7 @@
 # Cloud NAT in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/nat/docs/tpc-differences
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 
@@ -107,6 +107,8 @@ Guides
 
 
 # Cloud NAT in Google Cloud Dedicated versus Google Cloud 
+
+
 
 
 

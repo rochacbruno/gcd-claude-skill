@@ -1,7 +1,7 @@
 # Cloud NGFW in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/firewall/docs/tpc-differences
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -107,6 +107,8 @@ Guides
 
 
 # Cloud NGFW in Cloud de Confiance versus Google Cloud 
+
+
 
 
 

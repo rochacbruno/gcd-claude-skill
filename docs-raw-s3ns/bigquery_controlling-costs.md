@@ -182,6 +182,8 @@ Guides
 
 
 
+
+
 This page describes best practices for estimating and controlling costs in BigQuery.
 
 The primary costs in BigQuery are compute, used for query processing,

@@ -166,6 +166,8 @@ Guides
 
 
 
+
+
 BigQuery lets you load CSV data from Cloud Storage into a new
 table or partition, or append to or overwrite an existing table or partition.
 During ingestion, BigQuery converts your data into columnar

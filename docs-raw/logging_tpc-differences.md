@@ -1,7 +1,7 @@
 # Logging in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/logging/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 - 
 
@@ -107,6 +107,8 @@ Guides
 
 
 # Logging in Google Cloud Dedicated versus Google Cloud 
+
+
 
 
 

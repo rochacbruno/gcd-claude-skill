@@ -1,7 +1,7 @@
 # Google Cloud Dedicated billing and pricing
 
 Source: https://berlin.devsitetest.how/docs/overview/tpc-billing
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Get started
 
 
 # Google Cloud Dedicated billing and pricing 
+
+
 
 
 

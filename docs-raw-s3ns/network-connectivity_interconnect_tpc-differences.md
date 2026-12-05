@@ -1,7 +1,7 @@
 # Cloud Interconnect in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/network-connectivity/docs/interconnect/tpc-differences
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 
@@ -127,6 +127,8 @@ Guides
 
 
 # Cloud Interconnect in Cloud de Confiance versus Google Cloud 
+
+
 
 
 

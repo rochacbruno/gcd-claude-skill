@@ -1,7 +1,7 @@
 # GKE in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/kubernetes-engine/docs/tpc-differences
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 - 
 
@@ -67,6 +67,8 @@ Guides
 
 
 # GKE in Cloud de Confiance versus Google Cloud 
+
+
 
 
 

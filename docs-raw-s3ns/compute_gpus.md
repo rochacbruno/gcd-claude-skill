@@ -1,7 +1,7 @@
 # GPU machine types
 
 Source: https://documentation.s3ns.fr/compute/docs/gpus
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/compute/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # GPU machine types 
+
+
 
 
 
@@ -334,7 +336,7 @@ Workstations (vWS).
 (`nvidia-a100-80gb`)
 
 - [A2 Standard](/compute/docs/accelerator-optimized-machines#a2-standard-vms)
-(NVIDIA A100 4OGB) 
+(NVIDIA A100 40GB) 
 (`nvidia-tesla-a100`)
 
 

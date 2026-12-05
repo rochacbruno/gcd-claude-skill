@@ -1,7 +1,7 @@
 # Service Directory documentation
 
 Source: https://documentation.s3ns.fr/service-directory/docs
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/service-directory/docs/tpc-differences) for more details.
 
@@ -121,6 +121,8 @@ Service Directory
 
 
 # Service Directory documentation 
+
+
 
 
 

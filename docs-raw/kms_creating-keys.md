@@ -1,7 +1,7 @@
 # Create a key
 
 Source: https://berlin.devsitetest.how/kms/docs/creating-keys
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/kms/docs/tpc-differences) for more details.
 
@@ -122,6 +122,8 @@ Guides
 
 
 # Create a key 
+
+
 
 
 

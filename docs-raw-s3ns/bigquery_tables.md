@@ -172,6 +172,8 @@ Guides
 
 
 
+
+
 Standard tables let you store data in BigQuery storage, where you can
 query it, control who can access it, and audit its history. This document
 describes how to create

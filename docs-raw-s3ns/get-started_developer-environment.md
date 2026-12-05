@@ -88,6 +88,8 @@ Get started
 
 
 
+
+
 - On this page 
 - [ Before you begin ](#prerequisites)
 - [ Set up the gcloud CLI and authentication ](#cli)

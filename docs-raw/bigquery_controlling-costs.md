@@ -182,6 +182,8 @@ Guides
 
 
 
+
+
 This page describes best practices for estimating and controlling costs in BigQuery.
 
 The primary costs in BigQuery are compute, used for query processing,
@@ -1101,7 +1103,7 @@ query in slot-milliseconds (`total_slot_ms`) by inspecting the query execution
 details or querying the
 [`INFORMATION_SCHEMA.JOBS` view](/bigquery/docs/information-schema-jobs).
 
-#### Capacity-based cost attribution
+#### Capacity-based cost attribution 
 
 Cost attribution is the process of splitting and attributing reservation
 compute costs across projects, teams, or queries after workloads have run.
