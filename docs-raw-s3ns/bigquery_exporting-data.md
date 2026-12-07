@@ -1,7 +1,7 @@
 # Export table data to Cloud Storage
 
 Source: https://documentation.s3ns.fr/bigquery/docs/exporting-data
-Last updated: 2026-12-03
+Last updated: 2026-12-05
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -764,7 +764,7 @@ variable to `s3nsapis.fr`.
 
 
 ```
-using Google.Cloud.BigQuery.V2 ; 
+using [ Google.Cloud.BigQuery.V2 ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.html) ; 
 using System ; 
 
 public class BigQueryExtractTable 
@@ -773,17 +773,17 @@ public void ExtractTable (
 string projectId = "your-project-id" , 
 string bucketName = "your-bucket-name" ) 
 { 
-BigQueryClient client = BigQueryClient . Create ( projectId ); 
+[ BigQueryClient ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryClient.html) client = [ BigQueryClient ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryClient.html) . [ Create ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryClient.html#Google_Cloud_BigQuery_V2_BigQueryClient_Create_System_String_Google_Apis_Auth_OAuth2_GoogleCredential_) ( projectId ); 
 // Define a destination URI. Use a single wildcard URI if you think 
 // your exported data will be larger than the 1 GB maximum value. 
 string destinationUri = $"gs://{bucketName}/shakespeare-*.csv" ; 
-BigQueryJob job = client . CreateExtractJob ( 
+[ BigQueryJob ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryJob.html) job = client . [ CreateExtractJob ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryClient.html#Google_Cloud_BigQuery_V2_BigQueryClient_CreateExtractJob_Google_Apis_Bigquery_v2_Data_TableReference_System_Collections_Generic_IEnumerable_System_String__Google_Cloud_BigQuery_V2_CreateExtractJobOptions_) ( 
 projectId : "bigquery-public-data" , 
 datasetId : "samples" , 
 tableId : "shakespeare" , 
 destinationUri : destinationUri 
 ); 
-job = job . PollUntilCompleted (). ThrowOnAnyError (); // Waits for the job to complete. 
+job = job . [ PollUntilCompleted ](https://documentation.s3ns.fr/dotnet/docs/reference/Google.Cloud.BigQuery.V2/latest/Google.Cloud.BigQuery.V2.BigQueryJob.html#Google_Cloud_BigQuery_V2_BigQueryJob_PollUntilCompleted_Google_Cloud_BigQuery_V2_GetJobOptions_Google_Api_Gax_PollSettings_) (). ThrowOnAnyError (); // Waits for the job to complete. 
 Console . Write ( $"Exported table to {destinationUri}." ); 
 } 
 } 
@@ -914,14 +914,14 @@ srcProject := "bigquery-public-data"
 srcDataset := "samples" 
 srcTable := "shakespeare" 
 
-gcsRef := bigquery . NewGCSReference ( gcsURI ) 
+gcsRef := bigquery . [ NewGCSReference ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_GCSReference_NewGCSReference) ( gcsURI ) 
 gcsRef . FieldDelimiter = "," 
 
-extractor := client . DatasetInProject ( srcProject , srcDataset ). Table ( srcTable ). ExtractorTo ( gcsRef ) 
+extractor := client . [ DatasetInProject ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_Client_DatasetInProject) ( srcProject , srcDataset ). Table ( srcTable ). ExtractorTo ( gcsRef ) 
 extractor . DisableHeader = true 
 // You can choose to run the job in a specific location for more complex data locality scenarios. 
 // Ex: In this example, source dataset and GCS bucket are in the US. 
-extractor . Location = "US" 
+extractor . [ Location ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_Job_Location) = "US" 
 
 job , err := extractor . Run ( ctx ) 
 if err != nil { 
@@ -931,7 +931,7 @@ status , err := job . Wait ( ctx )
 if err != nil { 
 return err 
 } 
-if err := status . Err (); err != nil { 
+if err := status . [ Err ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_JobStatus_Err) (); err != nil { 
 return err 
 } 
 return nil 
@@ -1041,66 +1041,66 @@ variable to `s3nsapis.fr`.
 
 
 ```
-import com.google.cloud.RetryOption ; 
-import com.google.cloud.bigquery.BigQuery ; 
-import com.google.cloud.bigquery.BigQueryException ; 
-import com.google.cloud.bigquery.BigQueryOptions ; 
-import com.google.cloud.bigquery.Job ; 
-import com.google.cloud.bigquery.Table ; 
-import com.google.cloud.bigquery.TableId ; 
-import org.threeten.bp.Duration ; 
+import com.google.cloud.[RetryOption](https://documentation.s3ns.fr/java/docs/reference/google-cloud-core/latest/com.google.cloud.RetryOption.html) ; 
+import com.google.cloud.bigquery.[BigQuery](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html) ; 
+import com.google.cloud.bigquery.[BigQueryException](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html) ; 
+import com.google.cloud.bigquery.[BigQueryOptions](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html) ; 
+import com.google.cloud.bigquery.[Job](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) ; 
+import com.google.cloud.bigquery.[Table](https://documentation.s3ns.fr/java/docs/reference/google-cloud-biglake/latest/com.google.cloud.bigquery.biglake.v1.Table.html) ; 
+import com.google.cloud.bigquery.[TableId](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) ; 
+import org.threeten.bp.[Duration](https://documentation.s3ns.fr/java/docs/reference/google-cloud-compute/latest/com.google.cloud.compute.v1.Duration.html) ; 
 
 public class ExtractTableToCsv { 
 
 public static void runExtractTableToCsv () { 
 // TODO(developer): Replace these variables before running the sample. 
-String projectId = "bigquery-public-data" ; 
-String datasetName = "samples" ; 
-String tableName = "shakespeare" ; 
-String bucketName = "my-bucket" ; 
-String destinationUri = "gs://" + bucketName + "/path/to/file" ; 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) projectId = "bigquery-public-data" ; 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) datasetName = "samples" ; 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) tableName = "shakespeare" ; 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) bucketName = "my-bucket" ; 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) destinationUri = "gs://" + bucketName + "/path/to/file" ; 
 // For more information on export formats available see: 
 // https://cloud.google.com/bigquery/docs/exporting-data#export_formats_and_compression_types 
 // For more information on Job see: 
 // https://googleapis.dev/java/google-cloud-clients/latest/index.html?com/google/cloud/bigquery/package-summary.html 
 
-String dataFormat = "CSV" ; 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) dataFormat = "CSV" ; 
 extractTableToCsv ( projectId , datasetName , tableName , destinationUri , dataFormat ); 
 } 
 
 // Exports datasetName:tableName to destinationUri as raw CSV 
 public static void extractTableToCsv ( 
-String projectId , 
-String datasetName , 
-String tableName , 
-String destinationUri , 
-String dataFormat ) { 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) projectId , 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) datasetName , 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) tableName , 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) destinationUri , 
+[ String ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) dataFormat ) { 
 try { 
 // Initialize client that will be used to send requests. This client only needs to be created 
 // once, and can be reused for multiple requests. 
-BigQuery bigquery = BigQueryOptions . getDefaultInstance (). getService (); 
+[ BigQuery ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html) bigquery = [ BigQueryOptions ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html) . getDefaultInstance (). getService (); 
 
-TableId tableId = TableId . of ( projectId , datasetName , tableName ); 
-Table table = bigquery . getTable ( tableId ); 
+[ TableId ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) tableId = [ TableId ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) . of ( projectId , datasetName , tableName ); 
+[ Table ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-biglake/latest/com.google.cloud.bigquery.biglake.v1.Table.html) table = bigquery . [ getTable ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html#com_google_cloud_bigquery_BigQuery_getTable_com_google_cloud_bigquery_TableId_com_google_cloud_bigquery_BigQuery_TableOption____) ( tableId ); 
 
-Job job = table . extract ( dataFormat , destinationUri ); 
+[ Job ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) job = table . [ extract ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Table.html#com_google_cloud_bigquery_Table_extract_java_lang_String_java_lang_String_com_google_cloud_bigquery_BigQuery_JobOption____) ( dataFormat , destinationUri ); 
 
 // Blocks until this job completes its execution, either failing or succeeding. 
-Job completedJob = 
-job . waitFor ( 
+[ Job ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) completedJob = 
+job . [ waitFor ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html#com_google_cloud_bigquery_Job_waitFor_com_google_cloud_bigquery_BigQueryRetryConfig_com_google_cloud_RetryOption____) ( 
 RetryOption . initialRetryDelay ( Duration . ofSeconds ( 1 )), 
 RetryOption . totalTimeout ( Duration . ofMinutes ( 3 ))); 
 if ( completedJob == null ) { 
 System . out . println ( "Job not executed since it no longer exists." ); 
 return ; 
-} else if ( completedJob . getStatus (). getError () != null ) { 
+} else if ( completedJob . [ getStatus ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-batch/latest/com.google.cloud.batch.v1.Job.html#com_google_cloud_batch_v1_Job_getStatus__) (). getError () != null ) { 
 System . out . println ( 
-"BigQuery was unable to extract due to an error: \n" + job . getStatus (). getError ()); 
+"BigQuery was unable to extract due to an error: \n" + job . [ getStatus ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-batch/latest/com.google.cloud.batch.v1.Job.html#com_google_cloud_batch_v1_Job_getStatus__) (). getError ()); 
 return ; 
 } 
 System . out . println ( 
 "Table export successful. Check in GCS bucket for the " + dataFormat + " file." ); 
-} catch ( BigQueryException | InterruptedException e ) { 
+} catch ( [ BigQueryException ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html) | InterruptedException e ) { 
 System . out . println ( "Table extraction job was interrupted. \n" + e . toString ()); 
 } 
 } 
@@ -1211,11 +1211,11 @@ variable to `s3nsapis.fr`.
 
 ```
 // Import the Google Cloud client libraries 
-const { BigQuery } = require ( '@google-cloud/bigquery' ); 
-const { Storage } = require ( '@google-cloud/storage' ); 
+const { BigQuery } = require ( '[@google-cloud/bigquery](https://documentation.s3ns.fr/nodejs/docs/reference/bigquery/latest/overview.html)' ); 
+const { Storage } = require ( '[@google-cloud/storage](https://documentation.s3ns.fr/nodejs/docs/reference/storage/latest/overview.html)' ); 
 
-const bigquery = new BigQuery (); 
-const storage = new Storage (); 
+const bigquery = new [ BigQuery ](https://documentation.s3ns.fr/nodejs/docs/reference/bigquery/latest/bigquery/bigquery.html) (); 
+const storage = new [ Storage ](https://documentation.s3ns.fr/nodejs/docs/reference/storage-control/latest/storage-control/protos.google.storage.v2.storage-class.html) (); 
 
 async function extractTableToGCS () { 
 // Exports my_dataset:my_table to gcs://my-bucket/my-file as raw CSV. 
@@ -1618,7 +1618,7 @@ require "google/cloud/bigquery"
 def extract_table bucket_name = "my-bucket" , 
 dataset_id = "my_dataset_id" , 
 table_id = "my_table_id" 
-bigquery = Google :: Cloud :: Bigquery . new 
+bigquery = Google :: Cloud :: [ Bigquery ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery-migration-v2/latest/Google-Cloud-Bigquery.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
 dataset = bigquery . dataset dataset_id 
 table = dataset . table table_id 
 
@@ -2219,14 +2219,14 @@ srcProject := "bigquery-public-data"
 srcDataset := "samples" 
 srcTable := "shakespeare" 
 
-gcsRef := bigquery . NewGCSReference ( gcsURI ) 
-gcsRef . Compression = bigquery . Gzip 
+gcsRef := bigquery . [ NewGCSReference ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_GCSReference_NewGCSReference) ( gcsURI ) 
+gcsRef . [ Compression ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_Compression) = bigquery . [ Gzip ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_None_Gzip_Deflate_Snappy)
 
-extractor := client . DatasetInProject ( srcProject , srcDataset ). Table ( srcTable ). ExtractorTo ( gcsRef ) 
+extractor := client . [ DatasetInProject ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_Client_DatasetInProject) ( srcProject , srcDataset ). Table ( srcTable ). ExtractorTo ( gcsRef ) 
 extractor . DisableHeader = true 
 // You can choose to run the job in a specific location for more complex data locality scenarios. 
 // Ex: In this example, source dataset and GCS bucket are in the US. 
-extractor . Location = "US" 
+extractor . [ Location ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_Job_Location) = "US" 
 
 job , err := extractor . Run ( ctx ) 
 if err != nil { 
@@ -2236,7 +2236,7 @@ status , err := job . Wait ( ctx )
 if err != nil { 
 return err 
 } 
-if err := status . Err (); err != nil { 
+if err := status . [ Err ](https://documentation.s3ns.fr/go/docs/reference/cloud.google.com/go/bigquery/latest/index.html#cloud_google_com_go_bigquery_JobStatus_Err) (); err != nil { 
 return err 
 } 
 return nil 
@@ -2348,13 +2348,13 @@ variable to `s3nsapis.fr`.
 
 
 ```
-import com.google.cloud.bigquery.BigQuery ; 
-import com.google.cloud.bigquery.BigQueryException ; 
-import com.google.cloud.bigquery.BigQueryOptions ; 
-import com.google.cloud.bigquery.ExtractJobConfiguration ; 
-import com.google.cloud.bigquery.Job ; 
-import com.google.cloud.bigquery.JobInfo ; 
-import com.google.cloud.bigquery.TableId ; 
+import com.google.cloud.bigquery.[BigQuery](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html) ; 
+import com.google.cloud.bigquery.[BigQueryException](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html) ; 
+import com.google.cloud.bigquery.[BigQueryOptions](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html) ; 
+import com.google.cloud.bigquery.[ExtractJobConfiguration](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.ExtractJobConfiguration.html) ; 
+import com.google.cloud.bigquery.[Job](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) ; 
+import com.google.cloud.bigquery.[JobInfo](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.JobInfo.html) ; 
+import com.google.cloud.bigquery.[TableId](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) ; 
 
 // Sample to extract a compressed table 
 public class ExtractTableCompressed { 
@@ -2387,20 +2387,20 @@ String compressed ) {
 try { 
 // Initialize client that will be used to send requests. This client only needs to be created 
 // once, and can be reused for multiple requests. 
-BigQuery bigquery = BigQueryOptions . getDefaultInstance (). getService (); 
+[ BigQuery ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html) bigquery = [ BigQueryOptions ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryOptions.html) . getDefaultInstance (). getService (); 
 
-TableId tableId = TableId . of ( projectName , datasetName , tableName ); 
+[ TableId ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) tableId = [ TableId ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.TableId.html) . of ( projectName , datasetName , tableName ); 
 
-ExtractJobConfiguration extractConfig = 
-ExtractJobConfiguration . newBuilder ( tableId , destinationUri ) 
+[ ExtractJobConfiguration ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.ExtractJobConfiguration.html) extractConfig = 
+[ ExtractJobConfiguration ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.ExtractJobConfiguration.html) . newBuilder ( tableId , destinationUri ) 
 . setCompression ( compressed ) 
-. setFormat ( dataFormat ) 
+. [ setFormat ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.ExtractJobConfiguration.Builder.html#com_google_cloud_bigquery_ExtractJobConfiguration_Builder_setFormat_java_lang_String_) ( dataFormat ) 
 . build (); 
 
-Job job = bigquery . create ( JobInfo . of ( extractConfig )); 
+[ Job ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) job = bigquery . [ create ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQuery.html#com_google_cloud_bigquery_BigQuery_create_com_google_cloud_bigquery_DatasetInfo_com_google_cloud_bigquery_BigQuery_DatasetOption____) ( JobInfo . of ( extractConfig )); 
 
 // Blocks until this job completes its execution, either failing or succeeding. 
-Job completedJob = job . waitFor (); 
+[ Job ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html) completedJob = job . [ waitFor ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.Job.html#com_google_cloud_bigquery_Job_waitFor_com_google_cloud_bigquery_BigQueryRetryConfig_com_google_cloud_RetryOption____) (); 
 if ( completedJob == null ) { 
 System . out . println ( "Job not executed since it no longer exists." ); 
 return ; 
@@ -2410,7 +2410,7 @@ System . out . println (
 return ; 
 } 
 System . out . println ( "Table extract compressed successful" ); 
-} catch ( BigQueryException | InterruptedException e ) { 
+} catch ( [ BigQueryException ](https://documentation.s3ns.fr/java/docs/reference/google-cloud-bigquery/latest/com.google.cloud.bigquery.BigQueryException.html) | InterruptedException e ) { 
 System . out . println ( "Table extraction job was interrupted. \n" + e . toString ()); 
 } 
 } 
@@ -2523,11 +2523,11 @@ variable to `s3nsapis.fr`.
 
 ```
 // Import the Google Cloud client libraries 
-const { BigQuery } = require ( '@google-cloud/bigquery' ); 
-const { Storage } = require ( '@google-cloud/storage' ); 
+const { BigQuery } = require ( '[@google-cloud/bigquery](https://documentation.s3ns.fr/nodejs/docs/reference/bigquery/latest/overview.html)' ); 
+const { Storage } = require ( '[@google-cloud/storage](https://documentation.s3ns.fr/nodejs/docs/reference/storage/latest/overview.html)' ); 
 
-const bigquery = new BigQuery (); 
-const storage = new Storage (); 
+const bigquery = new [ BigQuery ](https://documentation.s3ns.fr/nodejs/docs/reference/bigquery/latest/bigquery/bigquery.html) (); 
+const storage = new [ Storage ](https://documentation.s3ns.fr/nodejs/docs/reference/storage-control/latest/storage-control/protos.google.storage.v2.storage-class.html) (); 
 
 async function extractTableCompressed () { 
 // Exports my_dataset:my_table to gcs://my-bucket/my-file as a compressed file. 
