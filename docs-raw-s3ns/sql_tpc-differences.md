@@ -1,7 +1,7 @@
 # Cloud SQL in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/sql/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-07
 
 - 
 
@@ -328,16 +328,15 @@ available in Cloud de Confiance.
 
 - Requiring CMEK on Cloud SQL instances using
 `constraints/gcp.restrictNonCmekServices` (with
-`sqladmin.googleapis.com`) is unavailable in
-Cloud de Confiance.
+`sqladmin.googleapis.com`) is unavailable.
 
-- [Custom
-organization policies](/sql/docs/mysql/org-policy/custom-org-policy) targeting
+- Custom
+organization policies targeting
 `sqladmin.googleapis.com/Instance` or
 `sqladmin.googleapis.com/BackupRun` and managed constraints
 (`constraints/sql.managed.restrictPublicIp` and
 `constraints/sql.managed.restrictAuthorizedNetworks`) are
-unavailable in Cloud de Confiance.
+unavailable.
 
 
 | 

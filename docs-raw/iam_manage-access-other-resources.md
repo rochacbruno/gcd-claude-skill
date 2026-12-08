@@ -1,7 +1,7 @@
-# Manage access to other resources
+# Manage access to resources that accept allow policies
 
 Source: https://berlin.devsitetest.how/iam/docs/manage-access-other-resources
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -121,7 +121,7 @@ Guides
 
 
 
-# Manage access to other resources 
+# Manage access to resources that accept allow policies 
 
 
 
@@ -144,6 +144,7 @@ Guides
 - [ Grant or revoke multiple IAM roles using Google Cloud Dedicated console ](#multiple-roles-console)
 - [ Grant or revoke multiple IAM roles programmatically ](#multiple-roles-programmatic)
 
+- [ Confirm that the resource accepts allow policies ](#check-for-policy)
 - [ Get the current allow policy ](#getting-policy)
 - [ Modify the allow policy ](#modifying-policy)
 - [ Set the allow policy ](#setting-policy)
@@ -169,9 +170,13 @@ Google Cloud Dedicated in Germany resource. Each allow policy contains a collect
 bindings* that associate one or more principals, such as users or service
 accounts, with an IAM role. These role bindings grant the
 specified roles to the principals, both on the resource that the allow policy is
-attached to and on all of that resource's [descendants](/resource-manager/docs/cloud-platform-resource-hierarchy). For
-more information about allow policies, see
-[Understanding allow policies](/iam/docs/allow-policies).
+attached to and on all of that resource's [descendants](/resource-manager/docs/cloud-platform-resource-hierarchy).
+
+Granting access to resources with descendants, like [projects, folders, and
+organizations](/iam/docs/granting-changing-revoking-access), lets you manage access for all descendant
+resources at the same time. However, if a descendant resource [accepts allow
+policies](/iam/docs/resource-types-with-policies), then you can also manage access for that
+resource individually by modifying the resource's allow policy.
 
 This page describes how to manage access to resources using the
 Google Cloud Dedicated console, the Google Cloud CLI, and the REST API. You can also manage
@@ -181,6 +186,8 @@ access using the Google Cloud Dedicated client libraries.
 
 - Review the list of [resource types that accept allow
 policies](/iam/docs/resource-types-with-policies).
+
+- Understand [allow policies](/iam/docs/allow-policies)
 
 - Ensure that you have the [required IAM
 roles](#required-permissions).
@@ -247,10 +254,13 @@ More
 
 
 
+To view access for a resource that [accepts allow
+policies](/iam/docs/resource-types-with-policies), do the following:
+
 - 
 
 In the Google Cloud Dedicated console, go to the page that lists the resource that
-you want to view access to.
+you want to view access for.
 
 For example, to manage access to a Compute Engine instance, go to the
 **VM instances** page.
@@ -311,9 +321,12 @@ resource hierarchy](/iam/docs/allow-policies#inheritance).
 
 
 
-To see who has access to your resource, get the allow policy for the resource.
-To learn how to interpret allow policies, see
-[Understanding allow policies](/iam/docs/allow-policies).
+If a resource [accepts allow policies](/iam/docs/resource-types-with-policies), then principals
+can be granted roles directly on the resource. To see who has been granted roles
+directly on a resource, get the allow policy for the resource.
+
+To learn how to interpret allow policies, see [Understanding allow
+policies](/iam/docs/allow-policies).
 
 To get the allow policy for the resource, run the `get-iam-policy` command for
 the resource.
@@ -384,9 +397,12 @@ console or exported to the specified file.
 
 
 
-To see who has access to your resource, get the resource's allow policy. To
-learn how to interpret allow policies, see
-[Understanding allow policies](/iam/docs/allow-policies).
+If a resource [accepts allow policies](/iam/docs/resource-types-with-policies), then principals
+can be granted roles directly on the resource. To see who has been granted roles
+directly on a resource, get the allow policy for the resource.
+
+To learn how to interpret allow policies, see [Understanding allow
+policies](/iam/docs/allow-policies).
 
 To get the resource's allow policy, use the resource's `getIamPolicy` method.
 
@@ -439,7 +455,7 @@ If you need help to identify the most appropriate predefined role, see
 
 ### Grant a single IAM role
 
-To grant a single role to a principal, do the following:
+To grant a single role to a principal on a resource that [accepts allow policies](/iam/docs/resource-types-with-policies), do the following:
 
 
 
@@ -470,7 +486,7 @@ More
 - 
 
 In the Google Cloud Dedicated console, go to the page listing the resource that you
-want to view access to.
+want to grant access to.
 
 For example, to manage access to a Compute Engine instance, go to the
 **VM instances** page.
@@ -593,7 +609,7 @@ binding` reference](/sdk/gcloud/reference/compute/instances/add-iam-policy-bindi
 
 ### Revoke a single IAM role
 
-To revoke a single role from a principal, do the following:
+To revoke a principal's role on a resource that [accepts allow policies](/iam/docs/resource-types-with-policies), do the following:
 
 
 
@@ -728,7 +744,8 @@ a single principal:
 - 
 
 In the Google Cloud Dedicated console, go to the page listing the resource that you
-want to view access to.
+want to manage access for. This resource must [accept allow
+policies](/iam/docs/resource-types-with-policies).
 
 For example, to manage access to a Compute Engine instance, go to the
 **VM instances** page.
@@ -795,6 +812,8 @@ To make large-scale access changes that involve granting and revoking multiple
 roles for multiple principals, use the *read-modify-write* pattern to update the
 resource's allow policy:
 
+- Confirm that the resource accepts allow policies.
+
 - Read the current allow policy by calling `getIamPolicy()`.
 
 - Edit the allow policy, either by using a text editor or programmatically, to
@@ -808,6 +827,17 @@ Google Cloud Dedicated client libraries.
 
 In general, policy changes take effect within 2 minutes. However, in some cases, it
 can take 7 minutes or more for changes to propagate across the system.
+
+### Confirm that the resource accepts allow policies
+
+Only certain resource types accept allow policies. Review [Resource types that
+accept allow policies](/iam/docs/resource-types-with-policies) to confirm that the resource
+that you want to manage access to accepts allow policies.
+
+If the resource doesn't accept allow policies, then you can't grant access to
+that resource directly. However, you can still manage access to the resource by
+modifying its ancestors' allow policies. For more information, see [Policy
+inheritance and the resource hierarchy](/iam/docs/allow-policies#inheritance).
 
 ### Get the current allow policy
 
@@ -944,7 +974,7 @@ allow policy. Save the response in a file of the appropriate type (`json` or
 Programmatically or using a text editor, modify the local copy of your
 resource's allow policy to reflect the roles you want to grant or revoke.
 
-To ensure that you do not overwrite other changes, do not edit or remove the
+To ensure that you don't overwrite other changes, don't edit or remove the
 allow policy's `etag` field. The `etag` field identifies the current state of
 the allow policy. When you [set the updated allow policy](#setting-policy),
 IAM compares the `etag` value in the request with the

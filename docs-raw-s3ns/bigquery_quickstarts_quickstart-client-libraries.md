@@ -1,7 +1,7 @@
 # Query a public dataset with the BigQuery client libraries
 
 Source: https://documentation.s3ns.fr/bigquery/docs/quickstarts/quickstart-client-libraries
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -153,8 +153,11 @@ Guides
 
 
 
-Learn how to query a public dataset with the BigQuery client
-libraries.
+BigQuery client libraries provide programmatic access to data
+warehousing services so that you can run queries and process datasets in your
+applications. In this quickstart, you install a client library in your
+preferred programming language, query a public dataset, and print the returned
+rows.
 
 
 
@@ -946,7 +949,8 @@ BigQuery Go client library.
 
 - 
 
-In Cloud Shell, create a new Java project using Apache Maven:
+In Cloud Shell, create a new Java project using
+Apache Maven:
 
 
 ```
@@ -2025,7 +2029,7 @@ require "google/cloud/bigquery"
 
 # This uses Application Default Credentials to authenticate. 
 # @see https://cloud.google.com/bigquery/docs/authentication/getting-started 
-bigquery = Google :: Cloud :: [ Bigquery ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery-migration-v2/latest/Google-Cloud-Bigquery.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
+bigquery = Google :: Cloud :: [ Bigquery ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery-data_transfer/latest/Google-Cloud-Bigquery.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
 
 sql = "SELECT " \ 
 "CONCAT('https://stackoverflow.com/questions/', CAST(id as STRING)) as url, view_count " \ 

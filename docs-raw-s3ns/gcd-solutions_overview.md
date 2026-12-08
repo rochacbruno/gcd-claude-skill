@@ -75,6 +75,18 @@ Get started
 
 
 
+- On this page 
+- [ Before you begin ](#before_you_begin)
+- [ Available solutions ](#available_solutions)
+
+- [ Finance ](#finance)
+- [ Healthcare ](#healthcare)
+- [ Multi-universe ](#multi-universe)
+- [ Observability and monitoring ](#observability_and_monitoring)
+
+- [ Design considerations ](#design_considerations)
+- 
+
 
 
 

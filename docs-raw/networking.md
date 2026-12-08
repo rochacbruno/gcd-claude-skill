@@ -1,7 +1,7 @@
 # Networking technologies
 
 Source: https://berlin.devsitetest.how/docs/networking
-Last updated: 2026-12-03
+Last updated: 2026-12-07
 
 - 
 
@@ -284,6 +284,24 @@ Optimize connectivity between systems on the internet and your Google Cloud Dedi
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+#### [
+Network Connectivity Center
+](/network-connectivity/docs/network-connectivity-center)
+
+
+Connect and manage your networks with a hub-and-spoke architecture, transfer data between your sites, and create VPC spokes to connect VPC networks.
 
 
 

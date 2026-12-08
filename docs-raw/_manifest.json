@@ -4,35 +4,35 @@
     "filename": "access-context-manager.md",
     "size": 2977,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/create-access-level": {
     "title": "Creating a basic access level",
     "filename": "access-context-manager_create-access-level.md",
     "size": 24992,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/create-access-level",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/create-access-policy": {
     "title": "Create an access policy",
     "filename": "access-context-manager_create-access-policy.md",
     "size": 10766,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/create-access-policy",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/create-basic-access-level": {
     "title": "Creating a basic access level",
     "filename": "access-context-manager_create-basic-access-level.md",
     "size": 24998,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/create-basic-access-level",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/manage-access-levels": {
     "title": "Manage access levels",
     "filename": "access-context-manager_manage-access-levels.md",
     "size": 19136,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/manage-access-levels",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/reference/rest": {
     "title": "Access Context Manager API",
@@ -46,14 +46,14 @@
     "filename": "access-context-manager_release-notes.md",
     "size": 2740,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/access-context-manager/docs/tpc-differences": {
     "title": "Access Context Manager in Google Cloud Dedicated versus Google Cloud",
     "filename": "access-context-manager_tpc-differences.md",
     "size": 3958,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/api-keys/docs": {
     "title": "API Keys documentation",
@@ -163,7 +163,7 @@
   "/bigquery/docs/controlling-costs": {
     "title": "Estimate and control costs",
     "filename": "bigquery_controlling-costs.md",
-    "size": 53758,
+    "size": 53757,
     "url": "https://berlin.devsitetest.how/bigquery/docs/controlling-costs",
     "last_updated": "2026-12-05"
   },
@@ -191,14 +191,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 81853,
+    "size": 81854,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
     "last_updated": "2026-12-05"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 139902,
+    "size": 139903,
     "url": "https://berlin.devsitetest.how/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-05"
   },
@@ -219,9 +219,9 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42808,
+    "size": 43034,
     "url": "https://berlin.devsitetest.how/bigquery/docs/quickstarts/quickstart-client-libraries",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/bigquery/docs/release-notes": {
     "title": "BigQuery release notes",
@@ -233,7 +233,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 162496,
+    "size": 162498,
     "url": "https://berlin.devsitetest.how/bigquery/docs/tables",
     "last_updated": "2026-12-05"
   },
@@ -256,14 +256,14 @@
     "filename": "billing.md",
     "size": 2312,
     "url": "https://berlin.devsitetest.how/billing/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/billing/docs/tpc-differences": {
     "title": "Cloud Billing in Google Cloud Dedicated versus Google Cloud",
     "filename": "billing_tpc-differences.md",
     "size": 6042,
     "url": "https://berlin.devsitetest.how/billing/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/compute/docs": {
     "title": "Compute Engine documentation",
@@ -403,147 +403,147 @@
     "filename": "authentication.md",
     "size": 16323,
     "url": "https://berlin.devsitetest.how/docs/authentication",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/api-keys": {
     "title": "Manage API keys",
     "filename": "authentication_api-keys.md",
     "size": 121417,
     "url": "https://berlin.devsitetest.how/docs/authentication/api-keys",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/api-keys-best-practices": {
     "title": "Best practices for managing API keys",
     "filename": "authentication_api-keys-best-practices.md",
     "size": 5022,
     "url": "https://berlin.devsitetest.how/docs/authentication/api-keys-best-practices",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/api-keys-use": {
     "title": "Use API keys to access APIs",
     "filename": "authentication_api-keys-use.md",
     "size": 7415,
     "url": "https://berlin.devsitetest.how/docs/authentication/api-keys-use",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/application-default-credentials": {
     "title": "How Application Default Credentials works",
     "filename": "authentication_application-default-credentials.md",
     "size": 6923,
     "url": "https://berlin.devsitetest.how/docs/authentication/application-default-credentials",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/client-libraries": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_client-libraries.md",
     "size": 13702,
     "url": "https://berlin.devsitetest.how/docs/authentication/client-libraries",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
     "size": 13725,
     "url": "https://berlin.devsitetest.how/docs/authentication/external/externally-sourced-credentials",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/get-id-token": {
     "title": "Get an ID token",
     "filename": "authentication_get-id-token.md",
-    "size": 18148,
+    "size": 18184,
     "url": "https://berlin.devsitetest.how/docs/authentication/get-id-token",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/mfa-requirement": {
     "title": "2-step verification requirement for Google Cloud Dedicated in Germany",
     "filename": "authentication_mfa-requirement.md",
     "size": 16316,
     "url": "https://berlin.devsitetest.how/docs/authentication/mfa-requirement",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/provide-credentials-adc": {
     "title": "Set up Application Default Credentials",
     "filename": "authentication_provide-credentials-adc.md",
     "size": 2935,
     "url": "https://berlin.devsitetest.how/docs/authentication/provide-credentials-adc",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/reauthentication": {
     "title": "Reauthentication",
     "filename": "authentication_reauthentication.md",
     "size": 4082,
     "url": "https://berlin.devsitetest.how/docs/authentication/reauthentication",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/rest": {
     "title": "Authenticate with REST",
     "filename": "authentication_rest.md",
     "size": 16395,
     "url": "https://berlin.devsitetest.how/docs/authentication/rest",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-attached-service-account": {
     "title": "Set up ADC for a resource with an attached service account",
     "filename": "authentication_set-up-adc-attached-service-account.md",
     "size": 4325,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-attached-service-account",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-cloud-dev-environment": {
     "title": "Set up ADC for a cloud-based development environment",
     "filename": "authentication_set-up-adc-cloud-dev-environment.md",
     "size": 2152,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-cloud-dev-environment",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-containerized-environment": {
     "title": "Set up ADC for a containerized development environment",
     "filename": "authentication_set-up-adc-containerized-environment.md",
     "size": 2384,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-containerized-environment",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-local-dev-environment": {
     "title": "Set up ADC for a local development environment",
     "filename": "authentication_set-up-adc-local-dev-environment.md",
     "size": 7264,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-local-dev-environment",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/set-up-adc-on-premises": {
     "title": "Set up ADC for on-premises or another cloud provider",
     "filename": "authentication_set-up-adc-on-premises.md",
     "size": 3742,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-on-premises",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/token-types": {
     "title": "Token types",
     "filename": "authentication_token-types.md",
     "size": 31973,
     "url": "https://berlin.devsitetest.how/docs/authentication/token-types",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/tokens": {
     "title": "Tokens overview",
     "filename": "authentication_tokens.md",
     "size": 5404,
     "url": "https://berlin.devsitetest.how/docs/authentication/tokens",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/troubleshoot-adc": {
     "title": "Troubleshoot your ADC setup",
     "filename": "authentication_troubleshoot-adc.md",
     "size": 7802,
     "url": "https://berlin.devsitetest.how/docs/authentication/troubleshoot-adc",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/authentication/use-service-account-impersonation": {
     "title": "Use service account impersonation",
     "filename": "authentication_use-service-account-impersonation.md",
     "size": 8482,
     "url": "https://berlin.devsitetest.how/docs/authentication/use-service-account-impersonation",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/docs/compute-area": {
     "title": "Compute",
@@ -597,7 +597,7 @@
   "/docs/discovery/list": {
     "title": "Discovery Document: list",
     "filename": "discovery_list.md",
-    "size": 3614,
+    "size": 3592,
     "url": "https://berlin.devsitetest.how/docs/discovery/list",
     "last_updated": "2025-06-16"
   },
@@ -725,7 +725,7 @@
     "filename": "get-started-tpc_setup-gcloud.md",
     "size": 16551,
     "url": "https://berlin.devsitetest.how/docs/get-started-tpc/setup-gcloud",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/get-started-tpc/suggested-tutorials": {
     "title": "Suggested tutorials",
@@ -746,7 +746,7 @@
     "filename": "get-started_access-apis.md",
     "size": 3465,
     "url": "https://berlin.devsitetest.how/docs/get-started/access-apis",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/get-started/authentication": {
     "title": "Authentication basics",
@@ -767,7 +767,7 @@
     "filename": "get-started_developer-environment.md",
     "size": 6858,
     "url": "https://berlin.devsitetest.how/docs/get-started/developer-environment",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/get-started/interact-with-resources": {
     "title": "Ways to interact with Google Cloud Dedicated in Germany",
@@ -779,9 +779,9 @@
   "/docs/get-started/learn-about-billing": {
     "title": "Learn about Cloud Billing",
     "filename": "get-started_learn-about-billing.md",
-    "size": 8345,
+    "size": 8348,
     "url": "https://berlin.devsitetest.how/docs/get-started/learn-about-billing",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/get-started/required-domains": {
     "title": "Allow access to Google Cloud Dedicated in Germany domains",
@@ -807,9 +807,9 @@
   "/docs/networking": {
     "title": "Networking technologies",
     "filename": "networking.md",
-    "size": 5875,
+    "size": 6131,
     "url": "https://berlin.devsitetest.how/docs/networking",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/docs/observability": {
     "title": "Observability and monitoring",
@@ -989,7 +989,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 133378,
+    "size": 133076,
     "url": "https://berlin.devsitetest.how/docs/quotas/reference/libraries",
     "last_updated": "2026-12-05"
   },
@@ -1516,56 +1516,56 @@
     "filename": "iam.md",
     "size": 4121,
     "url": "https://berlin.devsitetest.how/iam/docs",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/attach-service-accounts": {
     "title": "Attach service accounts to resources",
     "filename": "iam_attach-service-accounts.md",
     "size": 21230,
     "url": "https://berlin.devsitetest.how/iam/docs/attach-service-accounts",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/configuring-temporary-access": {
     "title": "Configure temporary access",
     "filename": "iam_configuring-temporary-access.md",
     "size": 28190,
     "url": "https://berlin.devsitetest.how/iam/docs/configuring-temporary-access",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/creating-custom-roles": {
     "title": "Create and manage custom roles",
     "filename": "iam_creating-custom-roles.md",
     "size": 150096,
     "url": "https://berlin.devsitetest.how/iam/docs/creating-custom-roles",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/grant-role-console": {
     "title": "Quickstart: Grant roles in the Google Cloud Dedicated console",
     "filename": "iam_grant-role-console.md",
     "size": 7758,
     "url": "https://berlin.devsitetest.how/iam/docs/grant-role-console",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
     "size": 91324,
     "url": "https://berlin.devsitetest.how/iam/docs/granting-changing-revoking-access",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/manage-access-other-resources": {
-    "title": "Manage access to other resources",
+    "title": "Manage access to resources that accept allow policies",
     "filename": "iam_manage-access-other-resources.md",
-    "size": 25419,
+    "size": 27243,
     "url": "https://berlin.devsitetest.how/iam/docs/manage-access-other-resources",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/permissions-change-log": {
     "title": "IAM permissions change log",
     "filename": "iam_permissions-change-log.md",
     "size": 2422022,
     "url": "https://berlin.devsitetest.how/iam/docs/permissions-change-log",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/reference/rest": {
     "title": "Identity and Access Management (IAM) API",
@@ -1579,35 +1579,35 @@
     "filename": "iam_release-notes.md",
     "size": 6362,
     "url": "https://berlin.devsitetest.how/iam/docs/release-notes",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/roles-overview": {
     "title": "Roles overview",
     "filename": "iam_roles-overview.md",
     "size": 22940,
     "url": "https://berlin.devsitetest.how/iam/docs/roles-overview",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/service-accounts-create": {
     "title": "Create service accounts",
     "filename": "iam_service-accounts-create.md",
     "size": 29387,
     "url": "https://berlin.devsitetest.how/iam/docs/service-accounts-create",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/service-agents": {
     "title": "Service agents",
     "filename": "iam_service-agents.md",
     "size": 111630,
     "url": "https://berlin.devsitetest.how/iam/docs/service-agents",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/tpc-differences": {
     "title": "IAM in Google Cloud Dedicated versus Google Cloud",
     "filename": "iam_tpc-differences.md",
     "size": 6177,
     "url": "https://berlin.devsitetest.how/iam/docs/tpc-differences",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-07"
   },
   "/iam/docs/write-policy-client-libraries": {
     "title": "Quickstart: Write an allow policy by using client libraries",
@@ -2153,14 +2153,14 @@
     "filename": "sql_release-notes.md",
     "size": 68057,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
     "filename": "sql_tpc-differences.md",
-    "size": 8097,
+    "size": 7997,
     "url": "https://berlin.devsitetest.how/sql/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/storage/docs": {
     "title": "Cloud Storage documentation",

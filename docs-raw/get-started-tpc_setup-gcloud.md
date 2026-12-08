@@ -1,7 +1,7 @@
 # Set up the Google Cloud CLI for Google Cloud Dedicated
 
 Source: https://berlin.devsitetest.how/docs/get-started-tpc/setup-gcloud
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 - 
 
@@ -172,8 +172,8 @@ Linux 64-bit
 (x86_64) 
 | 
 [google-cloud-cli-linux-x86_64.tar.gz](https://storage.apis-berlin-build0.goog/cloud-sdk-release/google-cloud-cli-linux-x86_64.tar.gz) | 
-94.8 MB | 
-c6fdba4cb1551b0da7c1d744eb0dfaf68b59861238d6a6b5ef6bad1ba596b567 | 
+95.8 MB | 
+f753f7f907002d1af745f53751e016b96f240e756bb27d939274e018d58d0b2d | 
 |
 
 | 
@@ -182,8 +182,8 @@ Linux 64-bit
 (Arm) 
 | 
 [google-cloud-cli-linux-arm.tar.gz](https://storage.apis-berlin-build0.goog/cloud-sdk-release/google-cloud-cli-linux-arm.tar.gz) | 
-90.9 MB | 
-af2086c0b506282003f2392d9387d909201d0f64854900f3143f843347528814 | 
+91.8 MB | 
+5d4921995f09a83eddd3bb96ac3d5d074d22d204fb7d5a3c6992c1e9163a2af4 | 
 |
 
 | 
@@ -192,8 +192,8 @@ Linux 32-bit
 (x86) 
 | 
 [google-cloud-cli-linux-x86.tar.gz](https://storage.apis-berlin-build0.goog/cloud-sdk-release/google-cloud-cli-linux-x86.tar.gz) | 
-54.9 MB | 
-751b9ca677abb03b5aa033e62aac36ca17e506039e911566cdbdd0d942d4db5a | 
+55.4 MB | 
+511a9774349500501791769172787905e9401eda4420dec50ea2c47e8e5606e0 | 
 |
 
 
@@ -310,9 +310,9 @@ macOS 64-bit
 ](https://storage.apis-berlin-build0.goog/cloud-sdk-release/google-cloud-cli-darwin-x86_64.tar.gz)
 
 | 
-55.0 MB | 
+55.5 MB | 
 
-5a3fbe6fae39b26a4d397a8df383f732ddbbe6a30ede3569e34057598c29c68e 
+eb7deb91ba7bf61581db1f04b92979ee6c17efda2f68af9bfcfbb777e9feb5d1 
 | 
 |
 
@@ -330,9 +330,9 @@ macOS 64-bit
 ](https://storage.apis-berlin-build0.goog/cloud-sdk-release/google-cloud-cli-darwin-arm.tar.gz)
 
 | 
-54.9 MB | 
+55.4 MB | 
 
-be292eb43820dbf4b2641f33e225a4ddc0255fe980a91d6fcb93f75e6a7d3e63 
+5c77ef90cd8c785285065e390c18e8c49f9646959badb6f2f27e8e65cb2b9610 
 | 
 |
 
@@ -350,9 +350,9 @@ macOS 32-bit
 ](https://storage.apis-berlin-build0.goog/cloud-sdk-release/google-cloud-cli-darwin-x86.tar.gz)
 
 | 
-53.3 MB | 
+53.8 MB | 
 
-56ead76d432682d98a05145e5f67f72ab07b3d47206115a0f25eea5ebb42f953 
+5e3e4731f67a7e91bee1fc6f9d4ae2a21aaf442c843e34448ca8d35be36ff347 
 | 
 |
 
