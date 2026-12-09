@@ -118,7 +118,6 @@ Reference
 - [ Response body ](#response-body)
 - [ Authorization scopes ](#authorization-scopes)
 - [ IAM Permissions ](#iam-permissions)
-- [ Try it ](#try-it)
 - 
 
 

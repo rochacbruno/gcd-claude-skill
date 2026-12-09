@@ -1,7 +1,7 @@
 # Access control with Identity and Access Management
 
 Source: https://berlin.devsitetest.how/pubsub/docs/access-control
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/pubsub/docs/tpc-differences) for more details.
 
@@ -380,13 +380,24 @@ on the requested subscription |
 [`projects.subscriptions.create`](/pubsub/docs/reference/rest/v1/projects.subscriptions/create)
 | 
 Creates a subscription to a given topic. | 
+
+
 `pubsub.subscriptions.create`
 on the containing Cloud project and
 `pubsub.topics.attachSubscription` on the requested topic.
+
+
+
+If you configure a dead-letter topic on the subscription, you also need
+`pubsub.topics.publish` permission on the dead-letter topic.
+
+
+
 For creating a Subscription S in Project A that is
 attached to a Topic T in Project B, the appropriate permissions must
 be granted on both Project A and on Topic T. In this case, user
-identity info can be captured in Project B's audit logs. | 
+identity info can be captured in Project B's audit logs.
+| 
 |
 
 | 
@@ -450,7 +461,9 @@ on the requested subscription |
 | 
 Updates an existing subscription. | 
 `pubsub.subscriptions.update`
-on the requested subscription | 
+on the requested subscription. If you set or change the subscription's
+dead-letter topic, you also need `pubsub.topics.publish`
+permission on the new dead-letter topic. | 
 |
 
 | 

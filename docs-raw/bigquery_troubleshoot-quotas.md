@@ -1,7 +1,7 @@
 # Troubleshoot quota and limit errors
 
 Source: https://berlin.devsitetest.how/bigquery/docs/troubleshoot-quotas
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -197,9 +197,10 @@ This document organizes error messages and their solutions according to these
 categories, and the "Overview" section later in this document explains how to
 read an error message and apply the correct solution for your issue.
 
-If your error message is not listed in this document, then refer to
-[the list of error messages](/bigquery/docs/error-messages), which has more
-generic error information.
+If your error message isn't listed in this document, see
+[HTTP status and error codes](/bigquery/docs/errors), or for client, proxy, and
+connectivity errors, see
+[Error messages](/bigquery/docs/error-messages).
 
 ## Overview
 

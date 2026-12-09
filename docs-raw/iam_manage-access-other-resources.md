@@ -1,7 +1,7 @@
 # Manage access to resources that accept allow policies
 
 Source: https://berlin.devsitetest.how/iam/docs/manage-access-other-resources
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 

@@ -1,7 +1,7 @@
 # Cloud de Confiance Documentation
 
 Source: https://documentation.s3ns.fr/docs
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -1013,56 +1013,6 @@ Ruby
 
 
 
-](https://documentation.s3ns.fr/rust)
-
-
-
-
-
-
-
-### [
-
-Rust
-
-](https://documentation.s3ns.fr/rust)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[
-
-
-
-
-
-
-
-
-
-
-
 ](https://documentation.s3ns.fr/java/docs/spring)
 
 
@@ -1741,55 +1691,3 @@ Infrastructure as code
 
 
 Configure your infrastructure using code instead of graphical interfaces or command-line scripts.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-The Rust logo is owned by the Rust Foundation and distributed under the terms of the Creative Commons Attribution license (CC-BY).

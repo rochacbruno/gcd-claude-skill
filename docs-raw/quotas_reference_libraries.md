@@ -1,7 +1,7 @@
 # Cloud Quotas client libraries
 
 Source: https://berlin.devsitetest.how/docs/quotas/reference/libraries
-Last updated: 2026-12-05
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -1371,7 +1371,7 @@ public void ListQuotaPreferencesRequestObject ()
 // Initialize request argument(s) 
 [ ListQuotaPreferencesRequest ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.ListQuotaPreferencesRequest.html) request = new [ ListQuotaPreferencesRequest ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.ListQuotaPreferencesRequest.html)
 { 
-ParentAsLocationName = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ), 
+ParentAsLocationName = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ), 
 Filter = "" , 
 OrderBy = "" , 
 }; 
@@ -1421,7 +1421,7 @@ public async Task ListQuotaPreferencesRequestObjectAsync ()
 // Initialize request argument(s) 
 [ ListQuotaPreferencesRequest ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.ListQuotaPreferencesRequest.html) request = new [ ListQuotaPreferencesRequest ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.ListQuotaPreferencesRequest.html)
 { 
-ParentAsLocationName = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ), 
+ParentAsLocationName = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ), 
 Filter = "" , 
 OrderBy = "" , 
 }; 
@@ -1559,7 +1559,7 @@ public void ListQuotaPreferencesResourceNames ()
 // Create client 
 [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) cloudQuotasClient = [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) . [ Create ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_Create) (); 
 // Initialize request argument(s) 
-[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
+[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
 // Make the request 
 PagedEnumerable , QuotaPreference > response = cloudQuotasClient . [ ListQuotaPreferences ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_ListQuotaPreferences_Google_Cloud_CloudQuotas_V1_ListQuotaPreferencesRequest_Google_Api_Gax_Grpc_CallSettings_) ( parent ); 
 
@@ -1604,7 +1604,7 @@ public async Task ListQuotaPreferencesResourceNamesAsync ()
 // Create client 
 [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) cloudQuotasClient = await [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) . [ CreateAsync ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_CreateAsync_System_Threading_CancellationToken_) (); 
 // Initialize request argument(s) 
-[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
+[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
 // Make the request 
 PagedAsyncEnumerable , QuotaPreference > response = cloudQuotasClient . [ ListQuotaPreferencesAsync ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_ListQuotaPreferencesAsync_Google_Cloud_CloudQuotas_V1_ListQuotaPreferencesRequest_Google_Api_Gax_Grpc_CallSettings_) ( parent ); 
 
@@ -1738,7 +1738,7 @@ public void CreateQuotaPreferenceRequestObject ()
 // Initialize request argument(s) 
 [ CreateQuotaPreferenceRequest ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CreateQuotaPreferenceRequest.html) request = new [ CreateQuotaPreferenceRequest ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CreateQuotaPreferenceRequest.html)
 { 
-ParentAsLocationName = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ), 
+ParentAsLocationName = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ), 
 QuotaPreferenceId = "" , 
 QuotaPreference = new [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) (), 
 IgnoreSafetyChecks = 
@@ -1761,7 +1761,7 @@ public async Task CreateQuotaPreferenceRequestObjectAsync ()
 // Initialize request argument(s) 
 [ CreateQuotaPreferenceRequest ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CreateQuotaPreferenceRequest.html) request = new [ CreateQuotaPreferenceRequest ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CreateQuotaPreferenceRequest.html)
 { 
-ParentAsLocationName = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ), 
+ParentAsLocationName = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ), 
 QuotaPreferenceId = "" , 
 QuotaPreference = new [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) (), 
 IgnoreSafetyChecks = 
@@ -1812,7 +1812,7 @@ public void CreateQuotaPreference1ResourceNames ()
 // Create client 
 [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) cloudQuotasClient = [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) . [ Create ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_Create) (); 
 // Initialize request argument(s) 
-[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
+[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
 [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) quotaPreference = new [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) (); 
 string quotaPreferenceId = "" ; 
 // Make the request 
@@ -1828,7 +1828,7 @@ public async Task CreateQuotaPreference1ResourceNamesAsync ()
 // Create client 
 [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) cloudQuotasClient = await [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) . [ CreateAsync ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_CreateAsync_System_Threading_CancellationToken_) (); 
 // Initialize request argument(s) 
-[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
+[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
 [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) quotaPreference = new [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) (); 
 string quotaPreferenceId = "" ; 
 // Make the request 
@@ -1872,7 +1872,7 @@ public void CreateQuotaPreference2ResourceNames ()
 // Create client 
 [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) cloudQuotasClient = [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) . [ Create ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_Create) (); 
 // Initialize request argument(s) 
-[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
+[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
 [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) quotaPreference = new [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) (); 
 // Make the request 
 [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) response = cloudQuotasClient . [ CreateQuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_CreateQuotaPreference_Google_Cloud_CloudQuotas_V1_CreateQuotaPreferenceRequest_Google_Api_Gax_Grpc_CallSettings_) ( parent , quotaPreference ); 
@@ -1887,7 +1887,7 @@ public async Task CreateQuotaPreference2ResourceNamesAsync ()
 // Create client 
 [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) cloudQuotasClient = await [ CloudQuotasClient ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html) . [ CreateAsync ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_CreateAsync_System_Threading_CancellationToken_) (); 
 // Initialize request argument(s) 
-[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.Gax/latest/Google.Api.Gax.ResourceNames.LocationName.html#Google_Api_Gax_ResourceNames_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
+[ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) parent = [ LocationName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html) . [ FromProjectLocation ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.LocationName.html#Google_Cloud_CloudQuotas_V1_LocationName_FromProjectLocation_System_String_System_String_) ( "[PROJECT]" , "[LOCATION]" ); 
 [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) quotaPreference = new [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) (); 
 // Make the request 
 [ QuotaPreference ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.QuotaPreference.html) response = await cloudQuotasClient . [ CreateQuotaPreferenceAsync ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.CloudQuotas.V1/latest/Google.Cloud.CloudQuotas.V1.CloudQuotasClient.html#Google_Cloud_CloudQuotas_V1_CloudQuotasClient_CreateQuotaPreferenceAsync_Google_Cloud_CloudQuotas_V1_CreateQuotaPreferenceRequest_Google_Api_Gax_Grpc_CallSettings_) ( parent , quotaPreference ); 
@@ -2211,6 +2211,32 @@ _ = it . Response .( * cloudquotaspb . ListQuotaInfosResponse )
 } 
 } 
 
+func ExampleClient_ListQuotaInfos_all () { 
+ctx := context . Background () 
+// This snippet has been automatically generated and should be regarded as a code template only. 
+// It will require modifications to work: 
+// - It may require correct/in-range values for request initialization. 
+// - It may require specifying regional endpoints when creating the service client as shown in: 
+// https://pkg.go.dev/cloud.google.com/go#hdr-Client_Options 
+c , err := cloudquotas . [ NewClient ](https://berlin.devsitetest.how/go/docs/reference/cloud.google.com/go/cloudquotas/latest/apiv1.html#cloud_google_com_go_cloudquotas_apiv1_Client_NewClient) ( ctx ) 
+if err != nil { 
+// TODO: Handle error. 
+} 
+defer c . Close () 
+
+req := & cloudquotaspb . ListQuotaInfosRequest { 
+// TODO: Fill request struct fields. 
+// See https://pkg.go.dev/cloud.google.com/go/cloudquotas/apiv1/cloudquotaspb#ListQuotaInfosRequest. 
+} 
+for resp , err := range c . ListQuotaInfos ( ctx , req ). All () { 
+if err != nil { 
+// TODO: Handle error and break/return/continue. Iteration will stop after any error. 
+} 
+// TODO: Use resp. 
+_ = resp 
+} 
+} 
+
 func ExampleClient_ListQuotaPreferences () { 
 ctx := context . Background () 
 // This snippet has been automatically generated and should be regarded as a code template only. 
@@ -2245,6 +2271,32 @@ _ = resp
 // Otherwise, remove this line. Only populated after 
 // first call to Next(). Not safe for concurrent access. 
 _ = it . Response .( * cloudquotaspb . ListQuotaPreferencesResponse ) 
+} 
+} 
+
+func ExampleClient_ListQuotaPreferences_all () { 
+ctx := context . Background () 
+// This snippet has been automatically generated and should be regarded as a code template only. 
+// It will require modifications to work: 
+// - It may require correct/in-range values for request initialization. 
+// - It may require specifying regional endpoints when creating the service client as shown in: 
+// https://pkg.go.dev/cloud.google.com/go#hdr-Client_Options 
+c , err := cloudquotas . [ NewClient ](https://berlin.devsitetest.how/go/docs/reference/cloud.google.com/go/cloudquotas/latest/apiv1.html#cloud_google_com_go_cloudquotas_apiv1_Client_NewClient) ( ctx ) 
+if err != nil { 
+// TODO: Handle error. 
+} 
+defer c . Close () 
+
+req := & cloudquotaspb . ListQuotaPreferencesRequest { 
+// TODO: Fill request struct fields. 
+// See https://pkg.go.dev/cloud.google.com/go/cloudquotas/apiv1/cloudquotaspb#ListQuotaPreferencesRequest. 
+} 
+for resp , err := range c . ListQuotaPreferences ( ctx , req ). All () { 
+if err != nil { 
+// TODO: Handle error and break/return/continue. Iteration will stop after any error. 
+} 
+// TODO: Use resp. 
+_ = resp 
 } 
 } 
 

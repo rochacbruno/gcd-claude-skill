@@ -1,7 +1,7 @@
 # Service agents
 
 Source: https://documentation.s3ns.fr/iam/docs/service-agents
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -5211,6 +5211,22 @@ Granted on the project.
 | 
 
 
+#### Google Cloud Dataproc Environment Build Service Agent
+
+Service agent for `dataproc.googleapis.com`. 
+
+
+`service- PROJECT_NUMBER @gcp-sa-dataprocenvbld.s3ns-system.iam.gserviceaccount.com`
+
+| 
+
+None
+| 
+|
+
+| 
+
+
 #### Google Cloud Dataproc Resource Manager Node Service Agent
 
 [Primary service agent](/iam/docs/service-account-types#primary) for `dataprocrm.googleapis.com`. 
@@ -5822,6 +5838,22 @@ Granted on the project.
 Granted on the project.
 
 
+| 
+|
+
+| 
+
+
+#### Lakehouse Catalog-level Service Agent
+
+Service agent for `biglake.googleapis.com`. 
+
+
+`c- PROJECT_NUMBER - IDENTIFIER @gcp-sa-lakehouse.s3ns-system.iam.gserviceaccount.com`
+
+| 
+
+None
 | 
 |
 
@@ -7547,6 +7579,38 @@ Service agent for `aiplatform.googleapis.com`.
 Granted on the project.
 
 
+| 
+|
+
+| 
+
+
+#### Vertex AI Managed RL Service Agent
+
+Service agent for `aiplatform.googleapis.com`. 
+
+
+`service- PROJECT_NUMBER @gcp-sa-aiplatform-rl.s3ns-system.iam.gserviceaccount.com`
+
+| 
+
+None
+| 
+|
+
+| 
+
+
+#### Vertex AI Managed RL Workload Service Agent
+
+Service agent for `aiplatform.googleapis.com`. 
+
+
+`service- PROJECT_NUMBER @gcp-sa-aiplatform-rlw.s3ns-system.iam.gserviceaccount.com`
+
+| 
+
+None
 | 
 |
 

@@ -1,7 +1,7 @@
 # VPC Service Controls in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/vpc-service-controls/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 - 
 
@@ -169,6 +169,8 @@ Some notable differences include the following:
 
 - Perimeter bridges are unavailable in Google Cloud Dedicated in Germany.
 
+- Folder-based perimeter membership is unavailable in Google Cloud Dedicated in Germany.
+
 - Support for configuring VPC networks and identity groups
 in the ingress and egress rules are unavailable.
 
@@ -242,6 +244,19 @@ rules instead.
 |
 
 | 
+**Folder membership**
+| 
+
+
+
+
+- Folder-based perimeter membership is unavailable. Add projects to perimeters instead.
+
+
+| 
+|
+
+| 
 Ingress and egress rules** | 
 
 The following features are unavailable when configuring ingress and egress rules:
@@ -250,8 +265,11 @@ The following features are unavailable when configuring ingress and egress rules
 
 - Using service methods.
 
-- Configuring identities such as service accounts, identity groups,
-and third-party identities.
+- Configuring principal sets, such as workforce or workload identity
+pool groups, identities with a specific attribute value, or all
+identities in a pool.
+
+
 
 - Configuring VPC networks.
 
@@ -330,7 +348,7 @@ VPC Service Controls in Google Cloud Dedicated in Germany:
 
 
 
-- VPC Service Controls violation analyzer is unavailable.
+- Configured perimeter lookup for a resource is unavailable.
 
 
 | 

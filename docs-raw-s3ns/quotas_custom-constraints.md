@@ -1,7 +1,7 @@
 # Use custom organization policies
 
 Source: https://documentation.s3ns.fr/docs/quotas/custom-constraints
-Last updated: 2026-12-04
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -2250,17 +2250,110 @@ Guides
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 This page shows you how to use Organization Policy Service custom constraints to restrict
 specific operations on the following Cloud de Confiance by S3NS resources:
 
 
 
+- `cloudquotas.googleapis.com/QuotaPreference`
 
 
 To learn more about Organization Policy, see
 [Custom organization policies][op-custom].
 
-## About organization policies and constraints 
+## About organization policies and constraints
 
 The Cloud de Confiance Organization Policy Service gives you centralized, programmatic
 control over your organization's resources. As the
@@ -2559,7 +2652,25 @@ Field |
 |
 
 
-| No matches | | 
+| 
+cloudquotas.googleapis.com/QuotaPreference | 
+
+
+
+`resource.dimensions`
+| |
+| 
+`resource.name`
+| |
+| 
+`resource.quotaConfig.preferredValue`
+| |
+| 
+`resource.quotaId`
+| |
+| 
+`resource.service`
+| | 
 
 
 

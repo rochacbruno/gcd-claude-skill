@@ -1,7 +1,7 @@
 # Create custom query quotas
 
 Source: https://documentation.s3ns.fr/bigquery/docs/custom-quotas
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -367,7 +367,7 @@ For more information about viewing and managing quotas, see
 ## Returned error messages
 
 After you set a custom quota, BigQuery returns a
-[`quotaExceeded`](/bigquery/docs/error-messages#errortable) error when you
+[`quotaExceeded`](/bigquery/docs/errors#403_Forbidden) error when you
 exceed it. The message names the quota that you exceeded: `QueryUsagePerDay` for
 a project-level custom quota, or `QueryUsagePerUserPerDay` for a user-level
 custom quota:

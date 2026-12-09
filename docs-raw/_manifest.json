@@ -4,35 +4,35 @@
     "filename": "access-context-manager.md",
     "size": 2977,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/access-context-manager/docs/create-access-level": {
     "title": "Creating a basic access level",
     "filename": "access-context-manager_create-access-level.md",
     "size": 24992,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/create-access-level",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/access-context-manager/docs/create-access-policy": {
     "title": "Create an access policy",
     "filename": "access-context-manager_create-access-policy.md",
     "size": 10766,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/create-access-policy",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/access-context-manager/docs/create-basic-access-level": {
     "title": "Creating a basic access level",
     "filename": "access-context-manager_create-basic-access-level.md",
     "size": 24998,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/create-basic-access-level",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/access-context-manager/docs/manage-access-levels": {
     "title": "Manage access levels",
     "filename": "access-context-manager_manage-access-levels.md",
     "size": 19136,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/manage-access-levels",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/access-context-manager/docs/reference/rest": {
     "title": "Access Context Manager API",
@@ -46,14 +46,14 @@
     "filename": "access-context-manager_release-notes.md",
     "size": 2740,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/release-notes",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/access-context-manager/docs/tpc-differences": {
     "title": "Access Context Manager in Google Cloud Dedicated versus Google Cloud",
     "filename": "access-context-manager_tpc-differences.md",
     "size": 3958,
     "url": "https://berlin.devsitetest.how/access-context-manager/docs/tpc-differences",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/api-keys/docs": {
     "title": "API Keys documentation",
@@ -163,23 +163,23 @@
   "/bigquery/docs/controlling-costs": {
     "title": "Estimate and control costs",
     "filename": "bigquery_controlling-costs.md",
-    "size": 53757,
+    "size": 53758,
     "url": "https://berlin.devsitetest.how/bigquery/docs/controlling-costs",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-08"
   },
   "/bigquery/docs/create-machine-learning-model": {
     "title": "Create an ML model in BigQuery ML by using SQL",
     "filename": "bigquery_create-machine-learning-model.md",
     "size": 39481,
     "url": "https://berlin.devsitetest.how/bigquery/docs/create-machine-learning-model",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-08"
   },
   "/bigquery/docs/custom-quotas": {
     "title": "Create custom query quotas",
     "filename": "bigquery_custom-quotas.md",
-    "size": 7704,
+    "size": 7699,
     "url": "https://berlin.devsitetest.how/bigquery/docs/custom-quotas",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/bigquery/docs/dataframes-quickstart": {
     "title": "Try BigQuery DataFrames",
@@ -191,16 +191,16 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 81854,
+    "size": 81878,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-08"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
     "size": 139903,
     "url": "https://berlin.devsitetest.how/bigquery/docs/loading-data-cloud-storage-csv",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-08"
   },
   "/bigquery/docs/quickstarts/load-data-bq": {
     "title": "Use the bq tool",
@@ -212,16 +212,16 @@
   "/bigquery/docs/quickstarts/query-public-dataset-console": {
     "title": "Try BigQuery using the sandbox",
     "filename": "bigquery_quickstarts_query-public-dataset-console.md",
-    "size": 10136,
+    "size": 10135,
     "url": "https://berlin.devsitetest.how/bigquery/docs/quickstarts/query-public-dataset-console",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-09"
   },
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
     "size": 43034,
     "url": "https://berlin.devsitetest.how/bigquery/docs/quickstarts/quickstart-client-libraries",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/bigquery/docs/release-notes": {
     "title": "BigQuery release notes",
@@ -235,7 +235,7 @@
     "filename": "bigquery_tables.md",
     "size": 162498,
     "url": "https://berlin.devsitetest.how/bigquery/docs/tables",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-08"
   },
   "/bigquery/docs/tpc-differences": {
     "title": "BigQuery in Google Cloud Dedicated versus Google Cloud",
@@ -247,9 +247,9 @@
   "/bigquery/docs/troubleshoot-quotas": {
     "title": "Troubleshoot quota and limit errors",
     "filename": "bigquery_troubleshoot-quotas.md",
-    "size": 88108,
+    "size": 88148,
     "url": "https://berlin.devsitetest.how/bigquery/docs/troubleshoot-quotas",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/billing/docs": {
     "title": "Cloud Billing documentation",
@@ -270,21 +270,21 @@
     "filename": "compute.md",
     "size": 3307,
     "url": "https://berlin.devsitetest.how/compute/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/compute/docs/instances/create-start-instance": {
     "title": "Create and start a Compute Engine instance",
     "filename": "compute_instances_create-start-instance.md",
     "size": 23802,
     "url": "https://berlin.devsitetest.how/compute/docs/instances/create-start-instance",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/compute/docs/instances/ssh": {
     "title": "About SSH connections",
     "filename": "compute_instances_ssh.md",
     "size": 5428,
     "url": "https://berlin.devsitetest.how/compute/docs/instances/ssh",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/compute/docs/reference/rest/v1": {
     "title": "Compute Engine API",
@@ -298,14 +298,14 @@
     "filename": "compute_release-notes.md",
     "size": 36237,
     "url": "https://berlin.devsitetest.how/compute/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/compute/docs/tpc-differences": {
     "title": "Compute Engine in Google Cloud Dedicated versus Google Cloud",
     "filename": "compute_tpc-differences.md",
     "size": 15015,
     "url": "https://berlin.devsitetest.how/compute/docs/tpc-differences",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-08"
   },
   "/dns/docs": {
     "title": "Cloud DNS documentation",
@@ -366,9 +366,9 @@
   "/docs": {
     "title": "Google Cloud Dedicated Documentation",
     "filename": "index.md",
-    "size": 7443,
+    "size": 7125,
     "url": "https://berlin.devsitetest.how/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/docs/access-resources": {
     "title": "Access and resource management",
@@ -450,7 +450,7 @@
   "/docs/authentication/get-id-token": {
     "title": "Get an ID token",
     "filename": "authentication_get-id-token.md",
-    "size": 18184,
+    "size": 18148,
     "url": "https://berlin.devsitetest.how/docs/authentication/get-id-token",
     "last_updated": "2026-12-07"
   },
@@ -597,7 +597,7 @@
   "/docs/discovery/list": {
     "title": "Discovery Document: list",
     "filename": "discovery_list.md",
-    "size": 3592,
+    "size": 3614,
     "url": "https://berlin.devsitetest.how/docs/discovery/list",
     "last_updated": "2025-06-16"
   },
@@ -905,9 +905,9 @@
   "/docs/quotas/custom-constraints": {
     "title": "Use custom organization policies",
     "filename": "quotas_custom-constraints.md",
-    "size": 26684,
+    "size": 27003,
     "url": "https://berlin.devsitetest.how/docs/quotas/custom-constraints",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-08"
   },
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
@@ -989,9 +989,9 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 133076,
+    "size": 135646,
     "url": "https://berlin.devsitetest.how/docs/quotas/reference/libraries",
-    "last_updated": "2026-12-05"
+    "last_updated": "2026-12-08"
   },
   "/docs/quotas/reference/rest": {
     "title": "Cloud Quotas API",
@@ -1523,21 +1523,21 @@
     "filename": "iam_attach-service-accounts.md",
     "size": 21230,
     "url": "https://berlin.devsitetest.how/iam/docs/attach-service-accounts",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/iam/docs/configuring-temporary-access": {
     "title": "Configure temporary access",
     "filename": "iam_configuring-temporary-access.md",
     "size": 28190,
     "url": "https://berlin.devsitetest.how/iam/docs/configuring-temporary-access",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/iam/docs/creating-custom-roles": {
     "title": "Create and manage custom roles",
     "filename": "iam_creating-custom-roles.md",
     "size": 150096,
     "url": "https://berlin.devsitetest.how/iam/docs/creating-custom-roles",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/iam/docs/grant-role-console": {
     "title": "Quickstart: Grant roles in the Google Cloud Dedicated console",
@@ -1549,16 +1549,16 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 91324,
+    "size": 91468,
     "url": "https://berlin.devsitetest.how/iam/docs/granting-changing-revoking-access",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/iam/docs/manage-access-other-resources": {
     "title": "Manage access to resources that accept allow policies",
     "filename": "iam_manage-access-other-resources.md",
     "size": 27243,
     "url": "https://berlin.devsitetest.how/iam/docs/manage-access-other-resources",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/iam/docs/permissions-change-log": {
     "title": "IAM permissions change log",
@@ -1593,14 +1593,14 @@
     "filename": "iam_service-accounts-create.md",
     "size": 29387,
     "url": "https://berlin.devsitetest.how/iam/docs/service-accounts-create",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/iam/docs/service-agents": {
     "title": "Service agents",
     "filename": "iam_service-agents.md",
-    "size": 111630,
+    "size": 112441,
     "url": "https://berlin.devsitetest.how/iam/docs/service-agents",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-08"
   },
   "/iam/docs/tpc-differences": {
     "title": "IAM in Google Cloud Dedicated versus Google Cloud",
@@ -1724,9 +1724,9 @@
   "/kubernetes-engine/docs/release-notes": {
     "title": "GKE release notes",
     "filename": "kubernetes-engine_release-notes.md",
-    "size": 1555665,
+    "size": 1556410,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-07"
   },
   "/kubernetes-engine/docs/tpc-differences": {
     "title": "GKE in Google Cloud Dedicated versus Google Cloud",
@@ -1934,9 +1934,9 @@
   "/pubsub/docs/access-control": {
     "title": "Access control with Identity and Access Management",
     "filename": "pubsub_access-control.md",
-    "size": 116313,
+    "size": 116593,
     "url": "https://berlin.devsitetest.how/pubsub/docs/access-control",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/pubsub/docs/create-topic": {
     "title": "Create a topic",
@@ -2153,7 +2153,7 @@
     "filename": "sql_release-notes.md",
     "size": 68057,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-12-09"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
@@ -2242,9 +2242,9 @@
   "/vpc-service-controls/docs/tpc-differences": {
     "title": "VPC Service Controls in Google Cloud Dedicated versus Google Cloud",
     "filename": "vpc-service-controls_tpc-differences.md",
-    "size": 5539,
+    "size": 5821,
     "url": "https://berlin.devsitetest.how/vpc-service-controls/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-08"
   },
   "/vpc/docs": {
     "title": "Virtual Private Cloud documentation",

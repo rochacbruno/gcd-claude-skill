@@ -1,7 +1,7 @@
 # Try BigQuery using the sandbox
 
 Source: https://berlin.devsitetest.how/bigquery/docs/quickstarts/query-public-dataset-console
-Last updated: 2026-12-03
+Last updated: 2026-12-09
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -341,8 +341,9 @@ In the **Data** pane, click
 
 - 
 
-In the **Add data** dialog, click
-**Public datasets**.
+On the **Add data** page, click
+
+**Public Datasets**.
 
 - 
 
@@ -442,9 +443,9 @@ In the **Visualization configuration** panel:
 
 - Verify that **Visualization type** is set to **Map**.
 
-- Verify that **Geography column** is set to **`geo_location`**.
+- Verify that **Geography Column** is set to **`geo_location`**.
 
-- For **Data column**, choose **`num_trips`**.
+- For **Data Column**, select **`num_trips`**.
 
 - Use the add **Zoom in** option to
 reveal the map of Manhattan.

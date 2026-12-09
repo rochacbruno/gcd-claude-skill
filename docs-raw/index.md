@@ -1,7 +1,7 @@
 # Google Cloud Dedicated Documentation
 
 Source: https://berlin.devsitetest.how/docs
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/tpc-differences) for more details.
 
@@ -1011,56 +1011,6 @@ Ruby
 
 
 
-](https://berlin.devsitetest.how/rust)
-
-
-
-
-
-
-
-### [
-
-Rust
-
-](https://berlin.devsitetest.how/rust)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[
-
-
-
-
-
-
-
-
-
-
-
 ](https://berlin.devsitetest.how/java/docs/spring)
 
 
@@ -1739,55 +1689,3 @@ Infrastructure as code
 
 
 Configure your infrastructure using code instead of graphical interfaces or command-line scripts.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-The Rust logo is owned by the Rust Foundation and distributed under the terms of the Creative Commons Attribution license (CC-BY).
