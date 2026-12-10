@@ -1199,7 +1199,23 @@ Attaching a service account when creating a resource |
 
 
 
+| 
+Managed Service for Apache Airflow | 
 
+[Environments](/composer/docs/how-to/managing/creating)
+| 
+|
+
+
+
+
+
+| 
+Cloud Run | 
+
+[Services](/run/docs/securing/service-identity)
+| 
+|
 
 
 

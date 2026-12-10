@@ -1,7 +1,7 @@
 # Artifact Registry documentation
 
 Source: https://berlin.devsitetest.how/artifact-registry/docs
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/artifact-registry/docs/tpc-differences) for more details.
 
@@ -266,18 +266,6 @@ Fast, scalable, reliable and secure.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 format_list_numbered
 
 
@@ -314,18 +302,6 @@ Quickstarts
 
 
 ](/artifact-registry/docs/quickstarts)
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

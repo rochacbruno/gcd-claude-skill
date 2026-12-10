@@ -1,7 +1,7 @@
 # Cloud Quotas overview
 
 Source: https://documentation.s3ns.fr/docs/quotas/overview
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 - 
 
@@ -257,13 +257,12 @@ Some resources have multiple location-based quotas. For example, a resource
 might have both a regional quota and a zonal quota. The zonal quota restricts
 the amount of use in each zone. The regional quota restricts the total use
 across all zones in a given region.
-To find out whether a quota is regional, zonal, or global, follow the
-instructions to
-[view dimensions](/docs/quotas/configure-dimensions#view_dimensions).
 
-Regions and zones are examples of quota dimensions. For more information about
-working with dimensions, see
-[Configure dimensions](/docs/quotas/configure-dimensions).
+Regions and zones are examples of quota dimensions. To find out whether a quota
+is regional, zonal, or global, follow the instructions to
+[view dimensions](/docs/quotas/view-manage#view_dimensions). For more
+information about working with dimensions, see
+[Quota dimensions](/docs/quotas/configure-dimensions).
 
 ## Monitor quota usage
 

@@ -1,7 +1,7 @@
 # View and manage quotas
 
 Source: https://berlin.devsitetest.how/docs/quotas/view-manage
-Last updated: 2026-12-03
+Last updated: 2026-12-10
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -133,6 +133,7 @@ Guides
 - [ Manage quotas using the Cloud Quotas API ](#managing_your_quota_api)
 - [ Manage quotas using the gcloud CLI ](#managing_your_quota_gcloud)
 - [ Request project quota ](#request_project_quota)
+- [ View dimensions ](#view_dimensions)
 - [ What's next ](#whats_next)
 - 
 
@@ -915,6 +916,203 @@ section of the Google Cloud CLI reference.
 For more information about requesting additional *project quotas*, refer to the
 [Project quota requests](https://support.google.com/cloud/answer/6330231)
 support article.
+
+## View dimensions
+
+You can view the dimensions for quotas and system limits in the
+Google Cloud Dedicated console, by using the gcloud CLI, by querying the REST
+API, or through client libraries. For more information about how dimensions
+work, see [Quota dimensions](/docs/quotas/configure-dimensions).
+
+To view dimensions that you haven't specified a value for, use the
+gcloud CLI. If your project doesn't already use the associated
+resource, also use the gcloud CLI to view dimensions for quotas and
+system limits that don't have regional or zonal dimensions. This section shows
+how to view dimensions by using the Google Cloud Dedicated console and the
+gcloud CLI.
+
+
+[Console](#console) [gcloud](#gcloud) 
+More 
+
+
+
+
+- 
+
+In the Google Cloud Dedicated console, go to the
+**IAM & Admin  > Quotas & System Limits** page:
+
+[Go to Quotas & System Limits](https://console.cloud.berlin-build0.goog/iam-admin/quotas)
+
+The table on this page displays dimensions in the
+**Dimensions (e.g. location)** column.
+
+- 
+
+If you don't see the **Dimensions (e.g. location)** column, take the
+following steps. Otherwise, skip this step.
+
+- Click view_column **Column display options**.
+
+- Select **Dimensions (e.g. location)**.
+
+- Click **OK**. The **Dimensions (e.g. location)** column appears in the
+table.
+
+- 
+
+To filter the results, enter a property name or value in the field next to
+filter_list **Filter**.
+
+- To filter by product, begin entering the product name and select from the
+list that appears.
+
+- To filter by dimension, enter your dimension using the format
+` DIMENSION_NAME : DIMENSION_VALUE `.
+For example, to see quotas and system limits defined for the
+`us-central1` region, enter `region:us-central1`.
+
+### Understand blank dimensions
+
+Sometimes the **Dimensions (e.g. location)** column is empty. This can happen
+for the following reasons:
+
+- 
+
+The quota or system limit value is the default value and applies for all
+dimensions. For some quotas and system limits, the console shows a line
+that lists the default quota or system limit value for reference. Because
+the default applies to all dimension values, the
+**Dimensions (e.g. location)** column is blank. Look at the **Name** column
+to identify these entries. The **Name** column indicates these entries with
+the word "default" in parentheses at the end of the quota or system limit
+name.
+
+For example, the quota `SetIamPolicyRequestsPerMinutePerProject` is defined
+on the `region` dimension. The console shows a reference entry, and an
+entry for each region. In the **Name** column, the reference entry is
+listed as "SetIAMPolicy requests per minute per region (default)." For this
+entry, the **Dimensions (e.g. location)** column is empty.
+
+- 
+
+No dimensions apply. For example, the Compute Engine quota
+`NETWORKS-per-project` isn't associated with a region, zone, or product
+attribute, so there are no dimensions to display.
+
+
+
+
+You can use the gcloud CLI to view dimensions for a single quota or
+system limit, or for all quotas and system limits associated with a given
+product. Viewing dimensions for a single quota or system limit is usually
+faster than viewing dimensions for all quotas and system limits associated
+with a product. The response to a query for a single quota is typically about
+200 lines. The response to a query for a product can exceed 2,000 lines.
+
+To find dimension details in the `QuotaInfo` response, look for the
+`dimensions` and `dimensionsInfos` fields.
+
+### View dimensions for a single quota or system limit with gcloud CLI
+
+To view dimensions for a single quota or system limit by using the
+gcloud CLI, use the
+[`gcloud quotas info describe` command](/sdk/gcloud/reference/quotas/info/describe):
+
+
+```
+gcloud quotas info describe QUOTA_ID \
+--project= PROJECT_ID \
+--service= SERVICE_ID 
+```
+
+
+Replace the following:
+
+- 
+
+` QUOTA_ID `: the ID for the quota or system limit. If
+you don't know your quota ID, choose one of the following options:
+
+- Find it by using the console as described in
+[Find your quota ID](/docs/quotas/gcloud-cli-examples#find_your_quota_id).
+
+- View all dimensions for the product associated with the quota or system
+limit you're interested in. This command doesn't require the quota ID.
+See the section
+[View dimensions for a product with gcloud CLI](#gcloud-view-product).
+
+- 
+
+` PROJECT_ID `: the ID of your Google Cloud Dedicated
+project. To find your project ID, choose one of the following options:
+
+- To find your project ID by using the console, see
+[Find the project name, number, and ID](/resource-manager/docs/view-update-projects#identifying_projects).
+
+- 
+
+If you set your current project as your default project in the
+gcloud CLI configuration, find your project ID by running
+the following command:
+
+
+```
+gcloud config get project
+```
+
+
+- 
+
+` SERVICE_ID `: the service ID of the product associated
+with the quota or system limit. For example, if the quota is for Compute Engine
+A2 CPUs, the service ID is `compute.googleapis.com`.
+
+### View dimensions for a product with gcloud CLI
+
+To view dimensions for all quotas and system limits associated with a product
+by using the gcloud CLI, use the
+[`gcloud quotas info list` command](/sdk/gcloud/reference/quotas/info/list):
+
+
+```
+gcloud quotas info list \
+--project= PROJECT_ID \
+--service= SERVICE_ID 
+```
+
+
+Replace the following:
+
+- 
+
+` PROJECT_ID `: the ID of your Google Cloud Dedicated
+project. To find your project ID, choose one of the following options:
+
+- To find your project ID by using the console, see
+[Find the project name, number, and ID](/resource-manager/docs/view-update-projects#identifying_projects).
+
+- 
+
+If you set your current project as your default project in the
+gcloud CLI configuration, find your project ID by running
+the following command:
+
+
+```
+gcloud config get project
+```
+
+
+- 
+
+` SERVICE_ID `: the service ID of the product associated
+with the quota or system limit. For example, if the quota is for Compute Engine
+A2 CPUs, the service ID is `compute.googleapis.com`.
+
+
+
 
 ## What's next
 

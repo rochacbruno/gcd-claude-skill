@@ -777,8 +777,19 @@ Compute Engine](/compute/docs/instances/verifying-instance-identity#request_sign
 
 
 - 
+[Cloud Run](/run/docs/container-contract#metadata-server)
+
+
+
+- 
 [
 Google Kubernetes Engine](/kubernetes-engine/docs/concepts/workload-identity#instance_metadata)
+
+
+
+- 
+[
+Cloud Build](/build/docs/securing-builds/authorize-service-to-service-access)
 
 
 You use a command-line tool such as `curl` to get an access token, and then

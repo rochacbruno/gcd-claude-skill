@@ -107,16 +107,16 @@
   "/artifact-registry/docs": {
     "title": "Artifact Registry documentation",
     "filename": "artifact-registry.md",
-    "size": 2342,
+    "size": 2318,
     "url": "https://berlin.devsitetest.how/artifact-registry/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/artifact-registry/docs/access-control": {
     "title": "Access control with IAM",
     "filename": "artifact-registry_access-control.md",
     "size": 36541,
     "url": "https://berlin.devsitetest.how/artifact-registry/docs/access-control",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/artifact-registry/docs/quickstarts": {
     "title": "Quickstart: Store Docker container images in Artifact Registry",
@@ -289,7 +289,7 @@
   "/compute/docs/reference/rest/v1": {
     "title": "Compute Engine API",
     "filename": "compute_reference_rest_v1.md",
-    "size": 515420,
+    "size": 538199,
     "url": "https://berlin.devsitetest.how/compute/docs/reference/rest/v1",
     "last_updated": "2026-10-28"
   },
@@ -436,21 +436,21 @@
   "/docs/authentication/client-libraries": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_client-libraries.md",
-    "size": 13702,
+    "size": 13710,
     "url": "https://berlin.devsitetest.how/docs/authentication/client-libraries",
     "last_updated": "2026-12-07"
   },
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
-    "size": 13725,
+    "size": 13733,
     "url": "https://berlin.devsitetest.how/docs/authentication/external/externally-sourced-credentials",
     "last_updated": "2026-12-07"
   },
   "/docs/authentication/get-id-token": {
     "title": "Get an ID token",
     "filename": "authentication_get-id-token.md",
-    "size": 18148,
+    "size": 19396,
     "url": "https://berlin.devsitetest.how/docs/authentication/get-id-token",
     "last_updated": "2026-12-07"
   },
@@ -478,7 +478,7 @@
   "/docs/authentication/rest": {
     "title": "Authenticate with REST",
     "filename": "authentication_rest.md",
-    "size": 16395,
+    "size": 16545,
     "url": "https://berlin.devsitetest.how/docs/authentication/rest",
     "last_updated": "2026-12-07"
   },
@@ -758,16 +758,16 @@
   "/docs/get-started/authorization-access-control": {
     "title": "Authorization and access control",
     "filename": "get-started_authorization-access-control.md",
-    "size": 5271,
+    "size": 5511,
     "url": "https://berlin.devsitetest.how/docs/get-started/authorization-access-control",
     "last_updated": "2026-12-03"
   },
   "/docs/get-started/developer-environment": {
     "title": "Set up a local development environment",
     "filename": "get-started_developer-environment.md",
-    "size": 6858,
+    "size": 6865,
     "url": "https://berlin.devsitetest.how/docs/get-started/developer-environment",
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-12-09"
   },
   "/docs/get-started/interact-with-resources": {
     "title": "Ways to interact with Google Cloud Dedicated in Germany",
@@ -889,11 +889,11 @@
     "last_updated": "2026-12-04"
   },
   "/docs/quotas/configure-dimensions": {
-    "title": "Configure Cloud Quotas dimensions",
+    "title": "Quota dimensions",
     "filename": "quotas_configure-dimensions.md",
-    "size": 9272,
+    "size": 3895,
     "url": "https://berlin.devsitetest.how/docs/quotas/configure-dimensions",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/docs/quotas/configure-vpc-service-controls": {
     "title": "Configure VPC Service Controls for Cloud Quotas",
@@ -912,7 +912,7 @@
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
     "filename": "quotas_development-environment.md",
-    "size": 2716,
+    "size": 2715,
     "url": "https://berlin.devsitetest.how/docs/quotas/development-environment",
     "last_updated": "2026-12-03"
   },
@@ -926,9 +926,9 @@
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
     "filename": "quotas_help_request_increase.md",
-    "size": 19375,
+    "size": 25404,
     "url": "https://berlin.devsitetest.how/docs/quotas/help/request_increase",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/docs/quotas/implement-common-use-cases": {
     "title": "Implement common use cases",
@@ -954,9 +954,9 @@
   "/docs/quotas/overview": {
     "title": "Cloud Quotas overview",
     "filename": "quotas_overview.md",
-    "size": 10661,
+    "size": 10648,
     "url": "https://berlin.devsitetest.how/docs/quotas/overview",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/docs/quotas/permissions": {
     "title": "Quota permissions",
@@ -984,7 +984,7 @@
     "filename": "quotas_quotas.md",
     "size": 3324,
     "url": "https://berlin.devsitetest.how/docs/quotas/quotas",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
@@ -1241,9 +1241,9 @@
   "/docs/quotas/view-manage": {
     "title": "View and manage quotas",
     "filename": "quotas_view-manage.md",
-    "size": 19361,
+    "size": 25390,
     "url": "https://berlin.devsitetest.how/docs/quotas/view-manage",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/docs/quotas/view-ongoing-rollouts": {
     "title": "View ongoing rollouts",
@@ -1521,7 +1521,7 @@
   "/iam/docs/attach-service-accounts": {
     "title": "Attach service accounts to resources",
     "filename": "iam_attach-service-accounts.md",
-    "size": 21230,
+    "size": 21407,
     "url": "https://berlin.devsitetest.how/iam/docs/attach-service-accounts",
     "last_updated": "2026-12-08"
   },
@@ -1724,9 +1724,9 @@
   "/kubernetes-engine/docs/release-notes": {
     "title": "GKE release notes",
     "filename": "kubernetes-engine_release-notes.md",
-    "size": 1556410,
+    "size": 1575910,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/release-notes",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-09"
   },
   "/kubernetes-engine/docs/tpc-differences": {
     "title": "GKE in Google Cloud Dedicated versus Google Cloud",
@@ -2111,7 +2111,7 @@
     "filename": "service-usage_quotas.md",
     "size": 5882,
     "url": "https://berlin.devsitetest.how/service-usage/docs/quotas",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/service-usage/docs/reference/rest": {
     "title": "Service Usage API",
@@ -2153,7 +2153,7 @@
     "filename": "sql_release-notes.md",
     "size": 68057,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",

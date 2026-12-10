@@ -1,7 +1,7 @@
 # Set up a local development environment
 
 Source: https://berlin.devsitetest.how/docs/get-started/developer-environment
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/get-started/tpc-differences) for more details.
 
@@ -161,9 +161,9 @@ code:
 
 - [Enable required Cloud APIs](/apis/docs/getting-started) for your project.
 
-- Install [Cloud Client Libraries](/apis/docs/cloud-client-libraries) for your
-programming language (such as Java, Python, or Go). Your code authenticates
-automatically using ADC.
+- Install [Cloud Client Libraries](/sdk/docs/install-client-libraries) for
+your programming language (such as Java, Python, or Go). Your code
+authenticates automatically using ADC.
 
 ## Install the `google-cloud-developer` plugin
 
@@ -234,7 +234,7 @@ gcloud services enable developerknowledge.googleapis.com --project= YOUR_PROJECT
 - 
 
 Create an API key for the Developer Knowledge API by following the
-instructions
+instructions in
 [Create and secure the API key](https://developers.google.com/knowledge/quickstart#create-secure-key).
 Save the key you create in a secure location.
 
@@ -276,7 +276,7 @@ gcloud services enable developerknowledge.googleapis.com --project= YOUR_PROJECT
 - 
 
 Create an API key for the Developer Knowledge API by following the
-instructions
+instructions in
 [Create and secure the API key](https://developers.google.com/knowledge/quickstart#create-secure-key).
 Save the key you create in a secure location.
 
