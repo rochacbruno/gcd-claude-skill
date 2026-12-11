@@ -1,7 +1,7 @@
 # Set up the Google Cloud CLI for Cloud de Confiance
 
 Source: https://documentation.s3ns.fr/docs/get-started-tpc/setup-gcloud
-Last updated: 2026-12-08
+Last updated: 2026-12-11
 
 - 
 
@@ -146,7 +146,7 @@ More
 
 
 - Confirm that you have a supported version of Python. The Google Cloud CLI requires
-Python 3.10 to 3.15. The x86_64 and Arm Linux packages include
+Python 3.11 to 3.15. The x86_64 and Arm Linux packages include
 a bundled Python interpreter that will be preferred by default. For
 information on how to choose and configure your Python interpreter, see the 
 [`gcloud topic startup` documentation](/sdk/gcloud/reference/topic/startup).
@@ -266,7 +266,7 @@ terminal so that the changes take effect.
 
 
 - Confirm that you have a supported version of Python. The Google Cloud CLI requires
-Python 3.10 to 3.15.
+Python 3.11 to 3.15.
 
 
 To check your Python version, run `python3 -V` or `python -V`.
@@ -474,7 +474,7 @@ display progress as a percentage, and flatten tables. For more information, see 
 [Accessibility features guide](/sdk/docs/enabling-accessibility-features).
 
 
-- Google Cloud CLI requires Python; supported versions are Python 3.10 to 3.15. By
+- Google Cloud CLI requires Python; supported versions are Python 3.11 to 3.15. By
 default, the Windows version of Google Cloud CLI comes bundled with Python 3. To use
 Google Cloud CLI your operating system must be able to run a supported version of Python.
 

@@ -1,7 +1,7 @@
 # Manage access to projects, folders, and organizations
 
 Source: https://documentation.s3ns.fr/iam/docs/granting-changing-revoking-access
-Last updated: 2026-12-08
+Last updated: 2026-12-11
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -2224,7 +2224,7 @@ command lets you quickly grant a role to a principal.
 
 
 
-Before using any of the command data below,
+Before using any of the command data,
 make the following replacements:
 
 
@@ -2730,7 +2730,7 @@ The
 
 command gets a project's, folder's, or organization's allow policy.
 
-Before using any of the command data below,
+Before using any of the command data,
 make the following replacements:
 
 
@@ -5514,7 +5514,7 @@ The
 
 command sets the policy in the request as the new allow policy for the project, folder, or organization.
 
-Before using any of the command data below,
+Before using any of the command data,
 make the following replacements:
 
 
