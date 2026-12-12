@@ -51,7 +51,7 @@
   "/access-context-manager/docs/tpc-differences": {
     "title": "Access Context Manager in Cloud de Confiance versus Google Cloud",
     "filename": "access-context-manager_tpc-differences.md",
-    "size": 3849,
+    "size": 3691,
     "url": "https://documentation.s3ns.fr/access-context-manager/docs/tpc-differences",
     "last_updated": "2026-12-10"
   },
@@ -205,14 +205,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 81612,
+    "size": 81617,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 139429,
+    "size": 139434,
     "url": "https://documentation.s3ns.fr/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-10"
   },
@@ -233,7 +233,7 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42889,
+    "size": 42894,
     "url": "https://documentation.s3ns.fr/bigquery/docs/quickstarts/quickstart-client-libraries",
     "last_updated": "2026-12-10"
   },
@@ -247,7 +247,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 161830,
+    "size": 161840,
     "url": "https://documentation.s3ns.fr/bigquery/docs/tables",
     "last_updated": "2026-12-10"
   },
@@ -319,7 +319,7 @@
     "filename": "compute_disks_hyperdisks.md",
     "size": 35012,
     "url": "https://documentation.s3ns.fr/compute/docs/disks/hyperdisks",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
   },
   "/compute/docs/gpus": {
     "title": "GPU machine types",
@@ -989,7 +989,7 @@
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
     "filename": "quotas_help_request_increase.md",
-    "size": 25191,
+    "size": 25192,
     "url": "https://documentation.s3ns.fr/docs/quotas/help/request_increase",
     "last_updated": "2026-12-11"
   },
@@ -1479,7 +1479,7 @@
   "/docs/terraform/install-configure-terraform": {
     "title": "Install Terraform",
     "filename": "terraform_install-configure-terraform.md",
-    "size": 4780,
+    "size": 4781,
     "url": "https://documentation.s3ns.fr/docs/terraform/install-configure-terraform",
     "last_updated": "2026-12-10"
   },
@@ -1586,7 +1586,7 @@
     "filename": "iam_attach-service-accounts.md",
     "size": 21372,
     "url": "https://documentation.s3ns.fr/iam/docs/attach-service-accounts",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-11"
   },
   "/iam/docs/configuring-temporary-access": {
     "title": "Configure temporary access",
@@ -2244,7 +2244,7 @@
     "filename": "sql_release-notes.md",
     "size": 67990,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-12"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
@@ -2368,9 +2368,9 @@
   "/vpc/docs/tpc-differences": {
     "title": "VPC in Cloud de Confiance versus Google Cloud",
     "filename": "vpc_tpc-differences.md",
-    "size": 6371,
+    "size": 6402,
     "url": "https://documentation.s3ns.fr/vpc/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-12"
   },
   "/vpc/docs/vpc-peering": {
     "title": "VPC Network Peering",

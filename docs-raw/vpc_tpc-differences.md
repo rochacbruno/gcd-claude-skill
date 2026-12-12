@@ -1,7 +1,7 @@
 # VPC in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/vpc/docs/tpc-differences
-Last updated: 2026-12-03
+Last updated: 2026-12-12
 
 - 
 
@@ -254,8 +254,9 @@ have published service targets.
 - Service connection policies and service connectivity automation
 aren't available.
 
-- Connection propagation for Private Service Connect
-endpoints isn't available.
+- Connection propagation isn't available for
+Private Service Connect endpoints with global Google API
+targets.
 
 - Cross-regional failover for published services, including
 Composite Health, isn't available.

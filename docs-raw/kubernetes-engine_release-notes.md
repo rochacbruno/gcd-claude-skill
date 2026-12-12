@@ -556,6 +556,18 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 Security 
 
 
+A privilege escalation vulnerability in Google Kubernetes Engine (GKE) allows
+a principal with limited permissions to obtain the permissions of a more
+privileged IAM service account in the same Google Cloud project.
+
+For more information, see the
+[GCP-2026-097 security bulletin](https://berlin.devsitetest.how/kubernetes-engine/security-bulletins#gcp-2026-097).
+
+
+
+Security 
+
+
 A vulnerability (CVE-2026-126533) was discovered in Kubernetes
 `kube-controller-manager` and `client-go`'s metadata client. This vulnerability
 could enable cluster-wide privilege escalation on GKE Standard and root
