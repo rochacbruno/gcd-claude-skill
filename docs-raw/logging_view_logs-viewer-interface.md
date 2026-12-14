@@ -1,7 +1,7 @@
 # View and analyze log entries
 
 Source: https://berlin.devsitetest.how/logging/docs/view/logs-viewer-interface
-Last updated: 2026-12-11
+Last updated: 2026-12-14
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/logging/docs/tpc-differences) for more details.
 
@@ -750,9 +750,13 @@ the project.
 
 ## **Fields** pane
 
-The **Fields** pane offers a high-level summary of log entries and
-provides an efficient way to refine a query. The entries in this pane also list
-the approximate number of log entries that match the corresponding filter.
+The **Fields** pane offers a high-level summary of log entries and provides an
+efficient way to refine a query.
+
+The entries in this pane show exact counts of matching log entries unless the
+query volume is too large to complete within the latency target without
+sampling. When sampling is required, the entries show estimated counts and an
+indicator appears next to the **Fields** title.
 
 After you execute a query in the query-editor field, the **Fields** pane is
 populated based on the results of the query. The pane is divided into the
@@ -942,97 +946,109 @@ With the **Timeline** pane, you can visualize the distribution of log entries
 over time. The timeline regenerates when you run a query, making it easier to
 see trends in your log entries and troubleshoot problems.
 
-To show or hide the **Timeline** pane, click keyboard_capslock 
-**Collapse timeline**.
+The **Timeline** pane shows
+exact counts of log entries received in a time interval unless the query volume
+is too large to complete within the latency target without sampling. When
+sampling is required, Logging estimates the counts by taking
+samples of your log data and displays an indicator next to the **Timeline**
+title. Estimates from samples are accurate for log data that has consistent
+patterns; however, sampling can miss rare events and overestimate counts when
+log data is bursty.
 
-### **Timeline** features
+To hide the **Timeline** pane, click keyboard_capslock 
+**Collapse timeline**. To show a collapsed **Timeline** pane, click the
+**Timeline** keyboard_capslock button, or click
+*settings* **Preferences**, select **View**, and then select
+**Show timeline**.
+
+### Timeline features
 
 - 
 
-Timeline bars: Each timeline bar represents a time range. Each bar contains
-a three-color breakdown for the log-severity levels captured in each bar's
-time range. The colors represent the following log severities:
+**Timeline bars**: Each timeline bar represents a time range and displays a
+three-color breakdown of the log-severity levels captured in that range:
 
-- Blue: Low severities such as **Default**, **Debug**, **Info**,
+- Blue: Low severities, which are **Default**, **Debug**, **Info**,
 and **Notice**.
 
-- Yellow: Medium severities such as **Warning**.
+- Yellow: Medium severity, which is **Warning**.
 
-- Red: High severities such as **Error**, **Critical**, **Alert**, and
+- Red: High severities, which are **Error**, **Critical**, **Alert**, and
 **Emergency**.
 
-Each bar in the **Timeline** features a menu with options to
-analyze your log entries.
+When you hold the pointer over a bar in the **Timeline** pane, a summary
+pane appears with counts and options to analyze your log entries.
 
 - 
 
-Time controls: Let you adjust the time range of the log entries you see in
-the **Query results** pane. For details on
-these options, see
+**Time controls**: Use the time controls to adjust the time range of the log
+entries displayed in the **Query results** pane. For details on these
+options, see
 [Analyze log entries using time controls](#analyzing_logs_histogram).
 
 - 
 
-Time range: Shows you the time range of the log entries, represented by
-histogram bars. The timeline helps to orient you to the log entries
-you're viewing within the larger time range of your query.
+**Time range**: The timeline's time axis shows the time range of the
+log entries represented by the histogram bars and helps orient you to the
+log entries you're viewing within the larger time range of your query.
 
 ### Analyze log entries using time controls
 
-You can use time controls in the timeline to help you investigate and
+You can use time controls in the **Timeline** pane to help you investigate and
 analyze your log entries.
 
 #### Adjust time controls
 
-The timeline provides time controls that let you adjust the data that
-you see in the Logs Explorer:
+The **Timeline** pane provides time controls to adjust the data that you see in
+the Logs Explorer:
 
 - 
 
-Time handles: Drag the timeline's handles inward to narrow the data or
-outward to widen the data in the timeline. Click **Run**.
+**Time handles**: Drag the timeline's handles to adjust the selected time
+range, and then click **Run query**.
 
 - 
 
-Slide the timeline forward and backward: Click
-*chevron_right* **Forward arrow**
+**Slide the timeline forward and backward**: Click
+*chevron_right* **Forward**
 to slide the timeline to a later time. Click
-*chevron_left* **Backward arrow**
+*chevron_left* **Backward**
 to slide the timeline to an earlier time.
 
 - 
 
-Zoom in and out: Click
-*zoom_out* **Zoom-out**
+**Zoom in and out**: Click
+*zoom_out* **Zoom out**
 to broaden the data shown in the timeline. Click
-*zoom_in* **Zoom-in**
+*zoom_in* **Zoom in**
 to narrow the data shown in the timeline.
 
 - 
 
-Hide timeline: Click keyboard_capslock **Collapse timeline** to
+**Hide timeline**: Click keyboard_capslock **Collapse timeline** to
 hide the timeline.
 
-Timeline modifications are constrained to be between the current time
-("now") and up to 30 days in the past.
+Timeline modifications are restricted to the past 30 days, ending at the
+current time. Time controls are disabled if your query expression already
+contains `timestamp` filters.
 
 #### Scroll or zoom to time
 
-In addition to the time controls previously listed,
-the timeline provides the **Scroll to
-time** and **Zoom to time** features to give you more in-depth control of the
-timeline and the data that you see in other panes in the Logs Explorer.
-Perhaps a particular bar in the timeline interests you based on its relative
-size or severity levels. You can select that bar to adjust the log entries you
-see in the Logs Explorer.
+In addition to the time controls described in
+[Adjust time controls](#quick-time-controls), the **Timeline** pane provides the
+**Scroll to time** and **Zoom to time** features to give you finer control over
+the timeline and the data displayed in other panes in the Logs Explorer.
+If a particular bar in the timeline interests you based on its relative size or
+severity levels, you can use these features to adjust the log entries displayed
+in the Logs Explorer.
 
 You can use the **Scroll to time** feature to browse your log entries without
-changing the values in the **Timeline** and **Fields** panes. When you select the
-**Scroll to time** feature, the following happens:
+changing the values in the **Timeline** and **Fields** panes. When you click
+**Scroll to time**, the following happens:
 
 - 
 
-The log entries that you see in the **Query results** pane adjusts
+The log entries displayed in the **Query results** pane adjust
 according to the time range captured by the selected timeline bar.
 
 The query isn't run, but a partial reload of the data might occur to ensure
@@ -1042,52 +1058,54 @@ the selected timeline bar's time range.
 - 
 
 The console URL updates to contain the `timestamp` of the most recent log
-captured by the time range of the selected timeline bar.
+entry captured by the time range of the selected timeline bar.
 
-To select the **Scroll to time** feature, do the following:
+To use the **Scroll to time** feature, do the following:
 
 - 
 
 Hold the pointer over a bar in the timeline.
-A pane containing summary
-information about the log entries for the specified time range appears.
+A summary pane with information about the log entries for that time range
+appears.
+
+Optional: Click the bar to lock the summary pane in place.
 
 - 
 
-In the pane, select **Scroll to time**.
-
-Alternatively, clicking on a timeline bar is
-equivalent to selecting **Scroll to time**.
+In the summary pane, click **Scroll to time**.
 
 The **Zoom to time** feature is similar to **Scroll to time**, but it runs a
-query on your log entries based on the time range captured by a selected
-timeline bar. When you select the **Zoom to time** feature, the following
+query on your log entries based on the time range captured by the selected
+timeline bar. **Zoom to time** is disabled if your query expression already
+contains `timestamp` filters. When you click **Zoom to time**, the following
 happens:
 
-- The log entries that you see in the **Query results** pane reloads and
-narrows according to the time-range restriction of the selected timeline
+- The log entries displayed in the **Query results** pane reload and
+narrow according to the time-range restriction of the selected timeline
 bar.
 
 - The console URL updates to contain the `timestamp` of the most recent log
-captured by the time range of the selected timeline bar.
+entry captured by the time range of the selected timeline bar.
 
-- The timeline changes to show only log entries that have a `timestamp` value
-that falls within the time range of the selected timeline bar.
+- The timeline updates to show only log entries with a `timestamp` value in
+the time range of the selected timeline bar.
 
 - The data in the **Fields** pane adjusts according to the time range
 captured by the selected timeline bar.
 
-To select the **Zoom to time** feature, do the following:
+To use the **Zoom to time** feature, do the following:
 
 - 
 
 Hold the pointer over a bar in the timeline.
-A pane containing summary
-information about the log entries for the specified time range appears.
+A summary pane with information about the log entries for that time range
+appears.
+
+Optional: Click the bar to lock the summary pane in place.
 
 - 
 
-In the pane, select **Zoom to time**.
+In the summary pane, click **Zoom to time**.
 
 ## View your query results
 

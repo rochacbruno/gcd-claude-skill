@@ -1,7 +1,7 @@
 # Create a bucket
 
 Source: https://documentation.s3ns.fr/storage/docs/creating-buckets
-Last updated: 2026-12-05
+Last updated: 2026-12-14
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/storage/docs/tpc-differences) for more details.
 
@@ -1782,7 +1782,7 @@ def create_bucket_class_location bucket_name :
 
 require "google/cloud/storage" 
 
-storage = Google :: Cloud :: [ Storage ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html)
+storage = Google :: Cloud :: [ Storage ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage-control-v2/latest/Google-Cloud-Storage.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html)
 bucket = storage . [ create_bucket ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage-Project.html) bucket_name , 
 location : "ASIA" , 
 storage_class : "COLDLINE" 
@@ -1790,6 +1790,10 @@ storage_class : "COLDLINE"
 puts "Created bucket #{ bucket . name } in #{ bucket . location } with #{ bucket . storage_class } class" 
 end 
 ```
+
+
+
+
 
 
 
