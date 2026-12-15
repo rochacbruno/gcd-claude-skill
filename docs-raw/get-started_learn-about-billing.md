@@ -1,7 +1,7 @@
 # Learn about Cloud Billing
 
 Source: https://berlin.devsitetest.how/docs/get-started/learn-about-billing
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/get-started/tpc-differences) for more details.
 
@@ -326,7 +326,8 @@ hub](/billing/docs/how-to/finops-hub).
 
 - **Committed Use Discounts (CUDs)**: Receive deeply discounted prices in
 exchange for committing to a consistent amount of usage or spend over one or
-three years. Ideal for stable workloads. [Analyze your CUD
+three years. Ideal for stable workloads. [Learn about committed use
+discounts](/docs/cuds) or [analyze your CUD
 effectiveness](/billing/docs/how-to/cud-analysis).
 
 ## What's next

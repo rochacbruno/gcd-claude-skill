@@ -1,7 +1,7 @@
 # Create service accounts
 
 Source: https://berlin.devsitetest.how/iam/docs/service-accounts-create
-Last updated: 2026-12-10
+Last updated: 2026-12-14
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -148,9 +148,10 @@ Guides
 
 
 
-This page explains how to create service accounts using the
-Identity and Access Management (IAM) API, the Google Cloud Dedicated console, and the `gcloud` command-
-line tool.
+Identity and Access Management (IAM) service accounts provide identities for applications
+and automated workloads to authenticate and access Google Cloud Dedicated in Germany resources. You
+can create service accounts by using the Google Cloud Dedicated console, the
+gcloud CLI, or the Identity and Access Management API.
 
 ## Before you begin 
 

@@ -1,7 +1,7 @@
 # Quota project overview
 
 Source: https://documentation.s3ns.fr/docs/quotas/quota-project
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -140,7 +140,7 @@ project](/docs/quotas/set-quota-project)
 .
 
 Note for gcloud CLI users: the *quota project* is sometimes referred
-to as the *billing project*. This is because the [`billing_project`
+to as the *billing project*. This is because the [`--billing-project`
 flag](/sdk/gcloud/reference#--billing-project) 
 takes precedence over the [`billing/quota_project`
 property](/sdk/gcloud/reference/config/set#quota_project) in your
@@ -291,5 +291,5 @@ gcloud CLI configurations, see the
 [`gcloud config`](/sdk/gcloud/reference/config) 
 reference documentation
 
-- For more information about the `--billing_project` flag, see the [
+- For more information about the `--billing-project` flag, see the [
 Google Cloud SDK reference](/sdk/gcloud/reference#--billing-project)

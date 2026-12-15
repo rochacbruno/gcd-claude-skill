@@ -1,7 +1,7 @@
 # Google Cloud Dedicated SDK, languages, frameworks, and tools
 
 Source: https://berlin.devsitetest.how/docs/devtools
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 - 
 
@@ -54,6 +54,27 @@ Documentation
 Developer tools
 
 ](https://berlin.devsitetest.how/docs/costs-usage)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

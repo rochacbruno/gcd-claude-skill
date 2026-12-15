@@ -163,9 +163,9 @@
   "/bigquery/docs/controlling-costs": {
     "title": "Estimate and control costs",
     "filename": "bigquery_controlling-costs.md",
-    "size": 53758,
+    "size": 53762,
     "url": "https://berlin.devsitetest.how/bigquery/docs/controlling-costs",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/bigquery/docs/create-machine-learning-model": {
     "title": "Create an ML model in BigQuery ML by using SQL",
@@ -191,7 +191,7 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 81878,
+    "size": 81887,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
@@ -212,9 +212,9 @@
   "/bigquery/docs/quickstarts/query-public-dataset-console": {
     "title": "Try BigQuery using the sandbox",
     "filename": "bigquery_quickstarts_query-public-dataset-console.md",
-    "size": 10135,
+    "size": 10133,
     "url": "https://berlin.devsitetest.how/bigquery/docs/quickstarts/query-public-dataset-console",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
@@ -289,7 +289,7 @@
   "/compute/docs/reference/rest/v1": {
     "title": "Compute Engine API",
     "filename": "compute_reference_rest_v1.md",
-    "size": 515420,
+    "size": 538199,
     "url": "https://berlin.devsitetest.how/compute/docs/reference/rest/v1",
     "last_updated": "2026-10-28"
   },
@@ -373,205 +373,205 @@
   "/docs/access-resources": {
     "title": "Access and resource management",
     "filename": "access-resources.md",
-    "size": 2517,
+    "size": 2538,
     "url": "https://berlin.devsitetest.how/docs/access-resources",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/ai-ml": {
     "title": "AI and ML",
     "filename": "ai-ml.md",
-    "size": 5082,
+    "size": 5103,
     "url": "https://berlin.devsitetest.how/docs/ai-ml",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/application-development": {
     "title": "Application development",
     "filename": "application-development.md",
-    "size": 3667,
+    "size": 3688,
     "url": "https://berlin.devsitetest.how/docs/application-development",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/application-hosting": {
     "title": "Application hosting",
     "filename": "application-hosting.md",
-    "size": 1788,
+    "size": 1809,
     "url": "https://berlin.devsitetest.how/docs/application-hosting",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/authentication": {
     "title": "Authentication for Google Cloud Dedicated in Germany APIs and services",
     "filename": "authentication.md",
     "size": 16323,
     "url": "https://berlin.devsitetest.how/docs/authentication",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/api-keys": {
     "title": "Manage API keys",
     "filename": "authentication_api-keys.md",
     "size": 121417,
     "url": "https://berlin.devsitetest.how/docs/authentication/api-keys",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/api-keys-best-practices": {
     "title": "Best practices for managing API keys",
     "filename": "authentication_api-keys-best-practices.md",
     "size": 5022,
     "url": "https://berlin.devsitetest.how/docs/authentication/api-keys-best-practices",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/api-keys-use": {
     "title": "Use API keys to access APIs",
     "filename": "authentication_api-keys-use.md",
     "size": 7415,
     "url": "https://berlin.devsitetest.how/docs/authentication/api-keys-use",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/application-default-credentials": {
     "title": "How Application Default Credentials works",
     "filename": "authentication_application-default-credentials.md",
     "size": 6923,
     "url": "https://berlin.devsitetest.how/docs/authentication/application-default-credentials",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/client-libraries": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_client-libraries.md",
     "size": 13713,
     "url": "https://berlin.devsitetest.how/docs/authentication/client-libraries",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
     "size": 13736,
     "url": "https://berlin.devsitetest.how/docs/authentication/external/externally-sourced-credentials",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/get-id-token": {
     "title": "Get an ID token",
     "filename": "authentication_get-id-token.md",
     "size": 19396,
     "url": "https://berlin.devsitetest.how/docs/authentication/get-id-token",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/mfa-requirement": {
     "title": "2-step verification requirement for Google Cloud Dedicated in Germany",
     "filename": "authentication_mfa-requirement.md",
     "size": 16316,
     "url": "https://berlin.devsitetest.how/docs/authentication/mfa-requirement",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/provide-credentials-adc": {
     "title": "Set up Application Default Credentials",
     "filename": "authentication_provide-credentials-adc.md",
     "size": 2935,
     "url": "https://berlin.devsitetest.how/docs/authentication/provide-credentials-adc",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/reauthentication": {
     "title": "Reauthentication",
     "filename": "authentication_reauthentication.md",
     "size": 4082,
     "url": "https://berlin.devsitetest.how/docs/authentication/reauthentication",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/rest": {
     "title": "Authenticate with REST",
     "filename": "authentication_rest.md",
     "size": 16545,
     "url": "https://berlin.devsitetest.how/docs/authentication/rest",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/set-up-adc-attached-service-account": {
     "title": "Set up ADC for a resource with an attached service account",
     "filename": "authentication_set-up-adc-attached-service-account.md",
     "size": 4325,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-attached-service-account",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/set-up-adc-cloud-dev-environment": {
     "title": "Set up ADC for a cloud-based development environment",
     "filename": "authentication_set-up-adc-cloud-dev-environment.md",
     "size": 2152,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-cloud-dev-environment",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/set-up-adc-containerized-environment": {
     "title": "Set up ADC for a containerized development environment",
     "filename": "authentication_set-up-adc-containerized-environment.md",
     "size": 2384,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-containerized-environment",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/set-up-adc-local-dev-environment": {
     "title": "Set up ADC for a local development environment",
     "filename": "authentication_set-up-adc-local-dev-environment.md",
     "size": 7264,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-local-dev-environment",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/set-up-adc-on-premises": {
     "title": "Set up ADC for on-premises or another cloud provider",
     "filename": "authentication_set-up-adc-on-premises.md",
     "size": 3742,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-on-premises",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/token-types": {
     "title": "Token types",
     "filename": "authentication_token-types.md",
     "size": 31973,
     "url": "https://berlin.devsitetest.how/docs/authentication/token-types",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/tokens": {
     "title": "Tokens overview",
     "filename": "authentication_tokens.md",
     "size": 5404,
     "url": "https://berlin.devsitetest.how/docs/authentication/tokens",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/troubleshoot-adc": {
     "title": "Troubleshoot your ADC setup",
     "filename": "authentication_troubleshoot-adc.md",
     "size": 7802,
     "url": "https://berlin.devsitetest.how/docs/authentication/troubleshoot-adc",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/authentication/use-service-account-impersonation": {
     "title": "Use service account impersonation",
     "filename": "authentication_use-service-account-impersonation.md",
     "size": 8482,
     "url": "https://berlin.devsitetest.how/docs/authentication/use-service-account-impersonation",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/docs/compute-area": {
     "title": "Compute",
     "filename": "compute-area.md",
-    "size": 3025,
+    "size": 3046,
     "url": "https://berlin.devsitetest.how/docs/compute-area",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/data": {
     "title": "Data analytics",
     "filename": "data.md",
-    "size": 3312,
+    "size": 3333,
     "url": "https://berlin.devsitetest.how/docs/data",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/databases": {
     "title": "Databases",
     "filename": "databases.md",
-    "size": 1815,
+    "size": 1836,
     "url": "https://berlin.devsitetest.how/docs/databases",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/devtools": {
     "title": "Google Cloud Dedicated SDK, languages, frameworks, and tools",
     "filename": "devtools.md",
-    "size": 3790,
+    "size": 3811,
     "url": "https://berlin.devsitetest.how/docs/devtools",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/discovery": {
     "title": "Overview of the Discovery API",
@@ -725,7 +725,7 @@
     "filename": "get-started-tpc_setup-gcloud.md",
     "size": 16551,
     "url": "https://berlin.devsitetest.how/docs/get-started-tpc/setup-gcloud",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-15"
   },
   "/docs/get-started-tpc/suggested-tutorials": {
     "title": "Suggested tutorials",
@@ -746,7 +746,7 @@
     "filename": "get-started_access-apis.md",
     "size": 3465,
     "url": "https://berlin.devsitetest.how/docs/get-started/access-apis",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-15"
   },
   "/docs/get-started/authentication": {
     "title": "Authentication basics",
@@ -767,7 +767,7 @@
     "filename": "get-started_developer-environment.md",
     "size": 6865,
     "url": "https://berlin.devsitetest.how/docs/get-started/developer-environment",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-15"
   },
   "/docs/get-started/interact-with-resources": {
     "title": "Ways to interact with Google Cloud Dedicated in Germany",
@@ -779,9 +779,9 @@
   "/docs/get-started/learn-about-billing": {
     "title": "Learn about Cloud Billing",
     "filename": "get-started_learn-about-billing.md",
-    "size": 8348,
+    "size": 8401,
     "url": "https://berlin.devsitetest.how/docs/get-started/learn-about-billing",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/get-started/tpc-differences": {
     "title": "Key differences between Google Cloud Dedicated and Google Cloud",
@@ -793,23 +793,23 @@
   "/docs/iac": {
     "title": "Infrastructure as code",
     "filename": "iac.md",
-    "size": 2347,
+    "size": 2364,
     "url": "https://berlin.devsitetest.how/docs/iac",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/networking": {
     "title": "Networking technologies",
     "filename": "networking.md",
-    "size": 6131,
+    "size": 6152,
     "url": "https://berlin.devsitetest.how/docs/networking",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/observability": {
     "title": "Observability and monitoring",
     "filename": "observability.md",
-    "size": 2306,
+    "size": 2327,
     "url": "https://berlin.devsitetest.how/docs/observability",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/overview/gcd-documentation": {
     "title": "About Google Cloud Dedicated in Germany documentation",
@@ -858,14 +858,14 @@
     "filename": "quotas.md",
     "size": 1883,
     "url": "https://berlin.devsitetest.how/docs/quotas",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/api-overview": {
     "title": "Cloud Quotas API overview",
     "filename": "quotas_api-overview.md",
-    "size": 15765,
+    "size": 15780,
     "url": "https://berlin.devsitetest.how/docs/quotas/api-overview",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/apis": {
     "title": "APIs and reference",
@@ -879,112 +879,112 @@
     "filename": "quotas_audit-logging.md",
     "size": 13775,
     "url": "https://berlin.devsitetest.how/docs/quotas/audit-logging",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/configure-dimensions": {
     "title": "Quota dimensions",
     "filename": "quotas_configure-dimensions.md",
     "size": 3895,
     "url": "https://berlin.devsitetest.how/docs/quotas/configure-dimensions",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/configure-vpc-service-controls": {
     "title": "Configure VPC Service Controls for Cloud Quotas",
     "filename": "quotas_configure-vpc-service-controls.md",
     "size": 3594,
     "url": "https://berlin.devsitetest.how/docs/quotas/configure-vpc-service-controls",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/custom-constraints": {
     "title": "Use custom organization policies",
     "filename": "quotas_custom-constraints.md",
     "size": 27003,
     "url": "https://berlin.devsitetest.how/docs/quotas/custom-constraints",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
     "filename": "quotas_development-environment.md",
-    "size": 2716,
+    "size": 2715,
     "url": "https://berlin.devsitetest.how/docs/quotas/development-environment",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/gcloud-cli-examples": {
     "title": "Manage quotas using the gcloud CLI",
     "filename": "quotas_gcloud-cli-examples.md",
-    "size": 23195,
+    "size": 23978,
     "url": "https://berlin.devsitetest.how/docs/quotas/gcloud-cli-examples",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
     "filename": "quotas_help_request_increase.md",
-    "size": 25405,
+    "size": 26545,
     "url": "https://berlin.devsitetest.how/docs/quotas/help/request_increase",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/implement-common-use-cases": {
     "title": "Implement common use cases",
     "filename": "quotas_implement-common-use-cases.md",
-    "size": 23576,
+    "size": 23584,
     "url": "https://berlin.devsitetest.how/docs/quotas/implement-common-use-cases",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/known-issues": {
     "title": "Known issues",
     "filename": "quotas_known-issues.md",
-    "size": 6220,
+    "size": 6472,
     "url": "https://berlin.devsitetest.how/docs/quotas/known-issues",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/monitor": {
     "title": "Set up quota alerts and monitoring",
     "filename": "quotas_monitor.md",
     "size": 13670,
     "url": "https://berlin.devsitetest.how/docs/quotas/monitor",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/overview": {
     "title": "Cloud Quotas overview",
     "filename": "quotas_overview.md",
     "size": 10648,
     "url": "https://berlin.devsitetest.how/docs/quotas/overview",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/permissions": {
     "title": "Quota permissions",
     "filename": "quotas_permissions.md",
     "size": 4396,
     "url": "https://berlin.devsitetest.how/docs/quotas/permissions",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/quota-adjuster": {
     "title": "Use the quota adjuster",
     "filename": "quotas_quota-adjuster.md",
     "size": 26613,
     "url": "https://berlin.devsitetest.how/docs/quotas/quota-adjuster",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/quota-project": {
     "title": "Quota project overview",
     "filename": "quotas_quota-project.md",
-    "size": 6863,
+    "size": 6865,
     "url": "https://berlin.devsitetest.how/docs/quotas/quota-project",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/quotas": {
     "title": "Quotas and system limits",
     "filename": "quotas_quotas.md",
     "size": 3324,
     "url": "https://berlin.devsitetest.how/docs/quotas/quotas",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 135651,
+    "size": 135349,
     "url": "https://berlin.devsitetest.how/docs/quotas/reference/libraries",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/reference/rest": {
     "title": "Cloud Quotas API",
@@ -1187,77 +1187,77 @@
     "filename": "quotas_release-notes.md",
     "size": 2195,
     "url": "https://berlin.devsitetest.how/docs/quotas/release-notes",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/set-quota-project": {
     "title": "Set the quota project",
     "filename": "quotas_set-quota-project.md",
     "size": 9931,
     "url": "https://berlin.devsitetest.how/docs/quotas/set-quota-project",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/set-up-quota-alerts": {
     "title": "Set up quota alerts and monitoring",
     "filename": "quotas_set-up-quota-alerts.md",
     "size": 13682,
     "url": "https://berlin.devsitetest.how/docs/quotas/set-up-quota-alerts",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/terminology": {
     "title": "Quota and system limit terminology",
     "filename": "quotas_terminology.md",
     "size": 4106,
     "url": "https://berlin.devsitetest.how/docs/quotas/terminology",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/terraform-support-for-cloud-quotas": {
     "title": "Terraform support for Cloud Quotas",
     "filename": "quotas_terraform-support-for-cloud-quotas.md",
     "size": 3954,
     "url": "https://berlin.devsitetest.how/docs/quotas/terraform-support-for-cloud-quotas",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/tpc-differences": {
     "title": "Cloud Quotas in Google Cloud Dedicated versus Google Cloud",
     "filename": "quotas_tpc-differences.md",
     "size": 3588,
     "url": "https://berlin.devsitetest.how/docs/quotas/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/troubleshoot": {
     "title": "Troubleshoot quota errors",
     "filename": "quotas_troubleshoot.md",
     "size": 17119,
     "url": "https://berlin.devsitetest.how/docs/quotas/troubleshoot",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/view-manage": {
     "title": "View and manage quotas",
     "filename": "quotas_view-manage.md",
-    "size": 25390,
+    "size": 26530,
     "url": "https://berlin.devsitetest.how/docs/quotas/view-manage",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-15"
   },
   "/docs/quotas/view-ongoing-rollouts": {
     "title": "View ongoing rollouts",
     "filename": "quotas_view-ongoing-rollouts.md",
     "size": 7313,
     "url": "https://berlin.devsitetest.how/docs/quotas/view-ongoing-rollouts",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/security": {
     "title": "Security",
     "filename": "security.md",
-    "size": 3360,
+    "size": 3381,
     "url": "https://berlin.devsitetest.how/docs/security",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-15"
   },
   "/docs/storage": {
     "title": "Storage",
     "filename": "storage.md",
-    "size": 1237,
+    "size": 1258,
     "url": "https://berlin.devsitetest.how/docs/storage",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "/docs/terraform": {
     "title": "Terraform on Google Cloud documentation",
@@ -1509,56 +1509,56 @@
     "filename": "iam.md",
     "size": 4121,
     "url": "https://berlin.devsitetest.how/iam/docs",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/attach-service-accounts": {
     "title": "Attach service accounts to resources",
     "filename": "iam_attach-service-accounts.md",
     "size": 21407,
     "url": "https://berlin.devsitetest.how/iam/docs/attach-service-accounts",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/configuring-temporary-access": {
     "title": "Configure temporary access",
     "filename": "iam_configuring-temporary-access.md",
     "size": 28190,
     "url": "https://berlin.devsitetest.how/iam/docs/configuring-temporary-access",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/creating-custom-roles": {
     "title": "Create and manage custom roles",
     "filename": "iam_creating-custom-roles.md",
     "size": 150096,
     "url": "https://berlin.devsitetest.how/iam/docs/creating-custom-roles",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/grant-role-console": {
     "title": "Quickstart: Grant roles in the Google Cloud Dedicated console",
     "filename": "iam_grant-role-console.md",
     "size": 7758,
     "url": "https://berlin.devsitetest.how/iam/docs/grant-role-console",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
     "size": 91306,
     "url": "https://berlin.devsitetest.how/iam/docs/granting-changing-revoking-access",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/manage-access-other-resources": {
     "title": "Manage access to resources that accept allow policies",
     "filename": "iam_manage-access-other-resources.md",
     "size": 27243,
     "url": "https://berlin.devsitetest.how/iam/docs/manage-access-other-resources",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/permissions-change-log": {
     "title": "IAM permissions change log",
     "filename": "iam_permissions-change-log.md",
     "size": 2422022,
     "url": "https://berlin.devsitetest.how/iam/docs/permissions-change-log",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/reference/rest": {
     "title": "Identity and Access Management (IAM) API",
@@ -1572,35 +1572,35 @@
     "filename": "iam_release-notes.md",
     "size": 6362,
     "url": "https://berlin.devsitetest.how/iam/docs/release-notes",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/roles-overview": {
     "title": "Roles overview",
     "filename": "iam_roles-overview.md",
     "size": 22940,
     "url": "https://berlin.devsitetest.how/iam/docs/roles-overview",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/service-accounts-create": {
     "title": "Create service accounts",
     "filename": "iam_service-accounts-create.md",
-    "size": 29387,
+    "size": 29534,
     "url": "https://berlin.devsitetest.how/iam/docs/service-accounts-create",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/service-agents": {
     "title": "Service agents",
     "filename": "iam_service-agents.md",
     "size": 112441,
     "url": "https://berlin.devsitetest.how/iam/docs/service-agents",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/tpc-differences": {
     "title": "IAM in Google Cloud Dedicated versus Google Cloud",
     "filename": "iam_tpc-differences.md",
     "size": 6177,
     "url": "https://berlin.devsitetest.how/iam/docs/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-14"
   },
   "/iam/docs/write-policy-client-libraries": {
     "title": "Quickstart: Write an allow policy by using client libraries",
@@ -1614,7 +1614,7 @@
     "filename": "kms.md",
     "size": 3587,
     "url": "https://berlin.devsitetest.how/kms/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/kms/docs/creating-keys": {
     "title": "Create a key",
@@ -1649,7 +1649,7 @@
     "filename": "kms_release-notes.md",
     "size": 5120,
     "url": "https://berlin.devsitetest.how/kms/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/kms/docs/retrieve-public-key": {
     "title": "Retrieve a public key",
@@ -1663,49 +1663,49 @@
     "filename": "kms_tpc-differences.md",
     "size": 5570,
     "url": "https://berlin.devsitetest.how/kms/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/kubernetes-engine/docs": {
     "title": "Google Kubernetes Engine documentation",
     "filename": "kubernetes-engine.md",
     "size": 3734,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/kubernetes-engine/docs/concepts/kubernetes-engine-overview": {
     "title": "GKE overview",
     "filename": "kubernetes-engine_concepts_kubernetes-engine-overview.md",
     "size": 7231,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/concepts/kubernetes-engine-overview",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-10"
   },
   "/kubernetes-engine/docs/concepts/machine-learning": {
     "title": "Introduction to AI/ML workloads on GKE",
     "filename": "kubernetes-engine_concepts_machine-learning.md",
     "size": 8479,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/concepts/machine-learning",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/kubernetes-engine/docs/how-to/cluster-access-for-kubectl": {
     "title": "Install kubectl and configure cluster access",
     "filename": "kubernetes-engine_how-to_cluster-access-for-kubectl.md",
     "size": 14845,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/how-to/cluster-access-for-kubectl",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/kubernetes-engine/docs/how-to/workload-identity": {
     "title": "Authenticate to Google Cloud Dedicated APIs from GKE workloads",
     "filename": "kubernetes-engine_how-to_workload-identity.md",
     "size": 27955,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/how-to/workload-identity",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/kubernetes-engine/docs/quickstarts/create-cluster": {
     "title": "Quickstart: Create a cluster and deploy a workload",
     "filename": "kubernetes-engine_quickstarts_create-cluster.md",
     "size": 9798,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/quickstarts/create-cluster",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/kubernetes-engine/docs/reference/rest": {
     "title": "Kubernetes Engine API",
@@ -1717,7 +1717,7 @@
   "/kubernetes-engine/docs/release-notes": {
     "title": "GKE release notes",
     "filename": "kubernetes-engine_release-notes.md",
-    "size": 1597697,
+    "size": 1598277,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/release-notes",
     "last_updated": "2026-12-10"
   },
@@ -1726,28 +1726,28 @@
     "filename": "kubernetes-engine_tpc-differences.md",
     "size": 14536,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/load-balancing/docs": {
     "title": "Cloud Load Balancing documentation",
     "filename": "load-balancing.md",
     "size": 3647,
     "url": "https://berlin.devsitetest.how/load-balancing/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/load-balancing/docs/tpc-differences": {
     "title": "Cloud Load Balancing in Google Cloud Dedicated versus Google Cloud",
     "filename": "load-balancing_tpc-differences.md",
     "size": 7838,
     "url": "https://berlin.devsitetest.how/load-balancing/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/logging/docs": {
     "title": "Cloud Logging documentation",
     "filename": "logging.md",
     "size": 3411,
     "url": "https://berlin.devsitetest.how/logging/docs",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-10"
   },
   "/logging/docs/audit": {
     "title": "Cloud Audit Logs overview",
@@ -1782,14 +1782,14 @@
     "filename": "logging_release-notes.md",
     "size": 3694,
     "url": "https://berlin.devsitetest.how/logging/docs/release-notes",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-10"
   },
   "/logging/docs/tpc-differences": {
     "title": "Logging in Google Cloud Dedicated versus Google Cloud",
     "filename": "logging_tpc-differences.md",
     "size": 5827,
     "url": "https://berlin.devsitetest.how/logging/docs/tpc-differences",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-10"
   },
   "/logging/docs/view/building-queries": {
     "title": "Build and save queries by using the Logging query language",
@@ -1817,12 +1817,12 @@
     "filename": "monitoring.md",
     "size": 2804,
     "url": "https://berlin.devsitetest.how/monitoring/docs",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-10"
   },
   "/monitoring/docs/reference/libraries": {
     "title": "Monitoring client libraries",
     "filename": "monitoring_reference_libraries.md",
-    "size": 39380,
+    "size": 39376,
     "url": "https://berlin.devsitetest.how/monitoring/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -1831,28 +1831,28 @@
     "filename": "monitoring_release-notes.md",
     "size": 3610,
     "url": "https://berlin.devsitetest.how/monitoring/docs/release-notes",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-10"
   },
   "/monitoring/docs/tpc-differences": {
     "title": "Monitoring in Google Cloud Dedicated versus Google Cloud",
     "filename": "monitoring_tpc-differences.md",
     "size": 4421,
     "url": "https://berlin.devsitetest.how/monitoring/docs/tpc-differences",
-    "last_updated": "2026-12-04"
+    "last_updated": "2026-12-10"
   },
   "/nat/docs": {
     "title": "Cloud NAT documentation",
     "filename": "nat.md",
     "size": 2377,
     "url": "https://berlin.devsitetest.how/nat/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/nat/docs/tpc-differences": {
     "title": "Cloud NAT in Google Cloud Dedicated versus Google Cloud",
     "filename": "nat_tpc-differences.md",
     "size": 5209,
     "url": "https://berlin.devsitetest.how/nat/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/network-connectivity/docs": {
     "title": "Network Connectivity",
@@ -1866,63 +1866,63 @@
     "filename": "network-connectivity_interconnect.md",
     "size": 4840,
     "url": "https://berlin.devsitetest.how/network-connectivity/docs/interconnect",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/network-connectivity/docs/interconnect/tpc-differences": {
     "title": "Cloud Interconnect in Google Cloud Dedicated versus Google Cloud",
     "filename": "network-connectivity_interconnect_tpc-differences.md",
     "size": 4365,
     "url": "https://berlin.devsitetest.how/network-connectivity/docs/interconnect/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/network-connectivity/docs/router": {
     "title": "Cloud Router documentation",
     "filename": "network-connectivity_router.md",
     "size": 4102,
     "url": "https://berlin.devsitetest.how/network-connectivity/docs/router",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/network-connectivity/docs/router/tpc-differences": {
     "title": "Cloud Router in Google Cloud Dedicated versus Google Cloud",
     "filename": "network-connectivity_router_tpc-differences.md",
     "size": 5009,
     "url": "https://berlin.devsitetest.how/network-connectivity/docs/router/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/network-connectivity/docs/vpn": {
     "title": "Cloud VPN documentation",
     "filename": "network-connectivity_vpn.md",
     "size": 3476,
     "url": "https://berlin.devsitetest.how/network-connectivity/docs/vpn",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/network-connectivity/docs/vpn/concepts/tpc-differences": {
     "title": "Cloud VPN in Google Cloud Dedicated versus Google Cloud",
     "filename": "network-connectivity_vpn_concepts_tpc-differences.md",
     "size": 3755,
     "url": "https://berlin.devsitetest.how/network-connectivity/docs/vpn/concepts/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/network-tiers/docs": {
     "title": "Network Service Tiers documentation",
     "filename": "network-tiers.md",
     "size": 1850,
     "url": "https://berlin.devsitetest.how/network-tiers/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/network-tiers/docs/tpc-differences": {
     "title": "Network Service Tiers in Google Cloud Dedicated versus Google Cloud",
     "filename": "network-tiers_tpc-differences.md",
     "size": 3287,
     "url": "https://berlin.devsitetest.how/network-tiers/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs": {
     "title": "Pub/Sub documentation",
     "filename": "pubsub.md",
     "size": 3984,
     "url": "https://berlin.devsitetest.how/pubsub/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/access-control": {
     "title": "Access control with Identity and Access Management",
@@ -1943,21 +1943,21 @@
     "filename": "pubsub_monitoring.md",
     "size": 29153,
     "url": "https://berlin.devsitetest.how/pubsub/docs/monitoring",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/publish-receive-messages-console": {
     "title": "Quickstart: Publish and receive messages in Pub/Sub using the Google Cloud Dedicated console",
     "filename": "pubsub_publish-receive-messages-console.md",
     "size": 8385,
     "url": "https://berlin.devsitetest.how/pubsub/docs/publish-receive-messages-console",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/publish-receive-messages-gcloud": {
     "title": "Quickstart: Publish and receive messages in Pub/Sub by using the gcloud CLI",
     "filename": "pubsub_publish-receive-messages-gcloud.md",
     "size": 4494,
     "url": "https://berlin.devsitetest.how/pubsub/docs/publish-receive-messages-gcloud",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/publisher": {
     "title": "Publish messages to topics",
@@ -1971,21 +1971,21 @@
     "filename": "pubsub_release-notes.md",
     "size": 3416,
     "url": "https://berlin.devsitetest.how/pubsub/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/resource-location-restriction": {
     "title": "Configure message storage policies",
     "filename": "pubsub_resource-location-restriction.md",
     "size": 18814,
     "url": "https://berlin.devsitetest.how/pubsub/docs/resource-location-restriction",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/tpc-differences": {
     "title": "Pub/Sub in Google Cloud Dedicated versus Google Cloud",
     "filename": "pubsub_tpc-differences.md",
     "size": 5032,
     "url": "https://berlin.devsitetest.how/pubsub/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/pubsub/docs/troubleshooting": {
     "title": "General troubleshooting",
@@ -1999,49 +1999,49 @@
     "filename": "resource-manager.md",
     "size": 3008,
     "url": "https://berlin.devsitetest.how/resource-manager/docs",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/authorizing": {
     "title": "Authorize requests",
     "filename": "resource-manager_authorizing.md",
     "size": 6484,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/authorizing",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/creating-managing-folders": {
     "title": "Create folders",
     "filename": "resource-manager_creating-managing-folders.md",
     "size": 19890,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/creating-managing-folders",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/creating-managing-projects": {
     "title": "Create projects",
     "filename": "resource-manager_creating-managing-projects.md",
     "size": 13822,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/creating-managing-projects",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/limits": {
     "title": "Quotas and usage limits",
     "filename": "resource-manager_limits.md",
     "size": 4936,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/limits",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/listing-all-resources": {
     "title": "List all projects and folders in your hierarchy",
     "filename": "resource-manager_listing-all-resources.md",
     "size": 8872,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/listing-all-resources",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/manage-google-cloud-resources": {
     "title": "Quickstart: Create your Google Cloud Dedicated in Germany resource hierarchy",
     "filename": "resource-manager_manage-google-cloud-resources.md",
     "size": 14067,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/manage-google-cloud-resources",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/reference/essentialcontacts/rest": {
     "title": "Essential Contacts API",
@@ -2055,7 +2055,7 @@
     "filename": "resource-manager_release-notes.md",
     "size": 2383,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/release-notes",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/resource-manager/docs/tags/tags-creating-and-managing": {
     "title": "Create and manage tags",
@@ -2069,7 +2069,7 @@
     "filename": "resource-manager_tpc-differences.md",
     "size": 4110,
     "url": "https://berlin.devsitetest.how/resource-manager/docs/tpc-differences",
-    "last_updated": "2026-12-03"
+    "last_updated": "2026-12-10"
   },
   "/service-usage/docs": {
     "title": "Service Usage documentation",
@@ -2146,14 +2146,14 @@
     "filename": "sql_release-notes.md",
     "size": 68057,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-15"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
     "filename": "sql_tpc-differences.md",
     "size": 7997,
     "url": "https://berlin.devsitetest.how/sql/docs/tpc-differences",
-    "last_updated": "2026-12-07"
+    "last_updated": "2026-12-15"
   },
   "/storage/docs": {
     "title": "Cloud Storage documentation",

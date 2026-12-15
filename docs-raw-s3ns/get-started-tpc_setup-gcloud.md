@@ -1,7 +1,7 @@
 # Set up the Google Cloud CLI for Cloud de Confiance
 
 Source: https://documentation.s3ns.fr/docs/get-started-tpc/setup-gcloud
-Last updated: 2026-12-11
+Last updated: 2026-12-15
 
 - 
 
@@ -172,8 +172,8 @@ Linux 64-bit
 (x86_64) 
 | 
 [google-cloud-cli-linux-x86_64.tar.gz](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-linux-x86_64.tar.gz) | 
-95.8 MB | 
-f753f7f907002d1af745f53751e016b96f240e756bb27d939274e018d58d0b2d | 
+87.9 MB | 
+c64d50ea75c37c62eff280e5915f39b53603426759b5fdcc53c24c3f86ff472d | 
 |
 
 | 
@@ -182,8 +182,8 @@ Linux 64-bit
 (Arm) 
 | 
 [google-cloud-cli-linux-arm.tar.gz](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-linux-arm.tar.gz) | 
-91.8 MB | 
-5d4921995f09a83eddd3bb96ac3d5d074d22d204fb7d5a3c6992c1e9163a2af4 | 
+85.7 MB | 
+43464c3e8c0b8884bd4ff92c2d12d90b65afc074ab63dd0279fd8fd2bb8aca25 | 
 |
 
 | 
@@ -192,8 +192,8 @@ Linux 32-bit
 (x86) 
 | 
 [google-cloud-cli-linux-x86.tar.gz](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-linux-x86.tar.gz) | 
-55.4 MB | 
-511a9774349500501791769172787905e9401eda4420dec50ea2c47e8e5606e0 | 
+55.6 MB | 
+019f9186e02332a9a039900f2cee953b876662f605ddcbd9060edb8ba6a71cbb | 
 |
 
 
@@ -310,9 +310,9 @@ macOS 64-bit
 ](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-darwin-x86_64.tar.gz)
 
 | 
-55.5 MB | 
+55.7 MB | 
 
-eb7deb91ba7bf61581db1f04b92979ee6c17efda2f68af9bfcfbb777e9feb5d1 
+898f41fd1828a4ad4cc740b1f5ed1695edc70748afa518a297d06c803480bf58 
 | 
 |
 
@@ -330,9 +330,9 @@ macOS 64-bit
 ](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-darwin-arm.tar.gz)
 
 | 
-55.4 MB | 
+55.6 MB | 
 
-5c77ef90cd8c785285065e390c18e8c49f9646959badb6f2f27e8e65cb2b9610 
+6edb3924c76513b00700145e0d669bfa33b7ff9b771be73f68934c689ca83b35 
 | 
 |
 
@@ -350,9 +350,9 @@ macOS 32-bit
 ](https://storage.s3nsapis.fr/cloud-sdk-release/google-cloud-cli-darwin-x86.tar.gz)
 
 | 
-53.8 MB | 
+54.1 MB | 
 
-5e3e4731f67a7e91bee1fc6f9d4ae2a21aaf442c843e34448ca8d35be36ff347 
+ef35380ffce7d0e131d946b03a4d97aee9016d677187e1821f25a669845d0694 
 | 
 |
 

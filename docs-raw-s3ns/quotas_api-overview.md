@@ -1,7 +1,7 @@
 # Cloud Quotas API overview
 
 Source: https://documentation.s3ns.fr/docs/quotas/api-overview
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -161,7 +161,7 @@ Quota adjustment requests are subject to Cloud de Confiance by S3NS approval.
 - 
 
 **Serve customer quota requests**: If you are a SaaS provider integrated with
-Cloud de Confiance by S3NS, you might receive quota increase requests through a
+Cloud de Confiance by S3NS, then you might receive quota adjustment requests through a
 customer-facing portal other than the Cloud de Confiance console. These requests must be
 forwarded to Cloud de Confiance by S3NS for processing. The Cloud Quotas API can automatically
 forward customer requests.
@@ -548,7 +548,7 @@ particular quota. The current value for a particular quota is based on:
 
 - 
 
-Approved quota increase requests by Cloud de Confiance by S3NS.
+Approved quota adjustment requests by Cloud de Confiance by S3NS.
 
 - 
 
@@ -572,8 +572,8 @@ information such as the metadata, container type, and dimensions.
 
 #### Set different quota values by region
 
-The following `QuotaInfo` resource example shows that the CPU quota for the
-project is 200 for region `us-central1` and 100 for all other regions.
+The following `QuotaInfo` resource example shows that the CPU quota value for
+the project is 200 for region `us-central1` and 100 for all other regions.
 
 
 ```

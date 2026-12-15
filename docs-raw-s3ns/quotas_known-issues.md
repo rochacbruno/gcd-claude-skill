@@ -1,7 +1,7 @@
 # Known issues
 
 Source: https://documentation.s3ns.fr/docs/quotas/known-issues
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -130,7 +130,11 @@ Guides
 
 
 
-The following are known issues within Cloud Quotas.
+Known issues for Cloud Quotas include delayed quota value updates
+during rollouts and `QuotaPreference` requirements in the
+Cloud Quotas API. You might also encounter limitations in the
+Cloud de Confiance console for quota adjustments and per-user usage monitoring, along
+with available workarounds.
 
 ## Quota values during rollouts 
 

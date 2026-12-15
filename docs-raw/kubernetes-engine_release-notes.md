@@ -133,6 +133,7 @@ Resources
 - On this page 
 - [ Current versions ](#current_versions)
 - [ Other resources ](#other_resources)
+- [ December 14, 2026 ](#December_14_2026)
 - [ December 11, 2026 ](#December_11_2026)
 - [ December 10, 2026 ](#December_10_2026)
 - [ December 09, 2026 ](#December_09_2026)
@@ -547,6 +548,20 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 14, 2026
+
+
+Feature 
+
+
+The `reconcileConnections` field on the ServiceAttachment custom resource is
+generally available in Standard and Autopilot clusters that run GKE version
+1.36.0-gke.2459000 or later. Use this field to control whether updates to the
+Private Service Connect consumer allow and reject lists apply to existing
+connections as well as new ones. For more information, see [ServiceAttachment fields](https://berlin.devsitetest.how/kubernetes-engine/docs/how-to/internal-load-balancing-across-vpc-net#fields).
 
 
 

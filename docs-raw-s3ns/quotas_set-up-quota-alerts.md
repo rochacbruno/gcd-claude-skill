@@ -1,7 +1,7 @@
 # Set up quota alerts and monitoring
 
 Source: https://documentation.s3ns.fr/docs/quotas/set-up-quota-alerts
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -496,8 +496,8 @@ The response is similar to the following:
 ```
 
 
-In the APIs Explorer panel, you can click **Fullscreen**
-fullscreen to display an extra pane
+In the APIs Explorer panel, you can click fullscreen **Fullscreen**
+to display an extra pane
 containing code samples, JSON responses, and HTTP requests. For example, you
 can view the comparable `curl` command:
 

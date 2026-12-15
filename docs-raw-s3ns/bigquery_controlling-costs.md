@@ -1,7 +1,7 @@
 # Estimate and control costs
 
 Source: https://documentation.s3ns.fr/bigquery/docs/controlling-costs
-Last updated: 2026-12-10
+Last updated: 2026-12-14
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -1533,7 +1533,7 @@ A similar scenario will be observed for non-autoscaling reservations—billing i
 
 There can be multiple reasons for the actual billing to be less than the calculated bytes processed:
 
-- Each project is provided with 1 TB of free tier querying per month for no extra charge.
+- Each project is provided with 1 TiB of free tier querying per month for no extra charge.
 
 - `SCRIPT` type jobs were not excluded from the calculation, which could lead to some values being counted twice.
 
@@ -1553,13 +1553,13 @@ Queries over row-level security tables
 
 Performing ML operations in BigQuery
 
-- BigQuery ML pricing for on-demand queries depends on the type of model being created. Some of these model operations are charged at a higher rate than non-ML queries. Therefore, if you just add up all of the `total_billed_bytes` for the project and use the standard on-demand pricing per-TB rate, this won't be a correct pricing aggregation—you need to account for the pricing difference per-TB.
+- BigQuery ML pricing for on-demand queries depends on the type of model being created. Some of these model operations are charged at a higher rate than non-ML queries. Therefore, if you just add up all of the `total_billed_bytes` for the project and use the standard on-demand pricing per-TiB rate, this won't be a correct pricing aggregation—you need to account for the pricing difference per-TiB.
 
 - 
 
 Incorrect pricing amounts
 
-- Confirm that the correct per-TB pricing values are used in the calculations - make sure to choose the correct region as prices are location-dependent. See the [Pricing documentation](https://documentation.s3ns.fr/bigquery/pricing?e=48754805#bigquery-pricing).
+- Confirm that the correct per-TiB pricing values are used in the calculations - make sure to choose the correct region as prices are location-dependent. See the [Pricing documentation](https://documentation.s3ns.fr/bigquery/pricing?e=48754805#bigquery-pricing).
 
 The general advice is following the recommended way of calculating the on-demand job usage for billing in our [public documentation](/bigquery/docs/information-schema-jobs#compare_on-demand_job_usage_to_billing_data).
 

@@ -1,7 +1,7 @@
 # Implement common use cases
 
 Source: https://documentation.s3ns.fr/docs/quotas/implement-common-use-cases
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -341,13 +341,13 @@ PATCH projects/ PROJECT_NUMBER /locations/global/quotaPreferences/compute_google
 
 Replace the following:
 
-- ` PROJECT_NUMBER `: The unique identifier for your
+- ` PROJECT_NUMBER `: the unique identifier for your
 project.
 
-- ` JUSTIFICATION `: An optional string that explains
+- ` JUSTIFICATION `: an optional string that explains
 your request.
 
-- ` EMAIL `: An email address that can be used as a
+- ` EMAIL `: an email address that can be used as a
 contact, in case Cloud de Confiance by S3NS needs more information before additional quota
 can be granted.
 
@@ -488,13 +488,13 @@ POST projects/ PROJECT_NUMBER /locations/global/quotaPreferences?quotaPreference
 
 Replace the following:
 
-- ` PROJECT_NUMBER `: The unique identifier for your
+- ` PROJECT_NUMBER `: the unique identifier for your
 project.
 
-- ` JUSTIFICATION `: An optional string that explains
+- ` JUSTIFICATION `: an optional string that explains
 your request.
 
-- ` EMAIL `: An email address that can be used as a
+- ` EMAIL `: an email address that can be used as a
 contact, in case Cloud de Confiance by S3NS needs more information before additional quota
 can be granted.
 
@@ -557,7 +557,7 @@ GET projects/ PROJECT_NUMBER1 /locations/global/quotaPreferences
 ```
 
 
-PROJECT_NUMBER1 is the project number for the source project. The
+` PROJECT_NUMBER1 ` is the project number for the source project. The
 response contains all quota preferences for the source project.
 
 - 
@@ -568,8 +568,8 @@ define the following fields:
 - 
 
 `name` - The updated name field is taken from the response, and the source
-project number ( PROJECT_NUMBER1 ) is replaced with the destination
-project number ( PROJECT_NUMBER2 ).
+project number (` PROJECT_NUMBER1 `) is replaced with the destination
+project number (` PROJECT_NUMBER2 `).
 
 - 
 
@@ -737,13 +737,13 @@ POST projec ts / PROJECT_NUMBER /loca t io ns /global/quo ta Pre feren ces?quo t
 
 Replace the following:
 
-- ` PROJECT_NUMBER `: The unique identifier for your
+- ` PROJECT_NUMBER `: the unique identifier for your
 project.
 
-- ` JUSTIFICATION `: An optional string that explains your
+- ` JUSTIFICATION `: an optional string that explains your
 request.
 
-- ` EMAIL `: An email address that can be used as a
+- ` EMAIL `: an email address that can be used as a
 contact, in case Cloud de Confiance by S3NS needs more information before additional
 quota can be granted.
 
@@ -863,13 +863,13 @@ POST projects/ PROJECT_NUMBER /locations/global/quotaPreferences?quotaPreference
 
 Replace the following:
 
-- ` PROJECT_NUMBER `: The unique identifier for your
+- ` PROJECT_NUMBER `: the unique identifier for your
 project.
 
-- ` JUSTIFICATION `: An optional string that explains your
+- ` JUSTIFICATION `: an optional string that explains your
 request.
 
-- ` EMAIL `: An email address that can be used as a
+- ` EMAIL `: an email address that can be used as a
 contact, in case Cloud de Confiance by S3NS needs more information before additional
 quota can be granted.
 

@@ -1,7 +1,7 @@
 # View and manage quotas
 
 Source: https://berlin.devsitetest.how/docs/quotas/view-manage
-Last updated: 2026-12-11
+Last updated: 2026-12-15
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -131,6 +131,9 @@ Guides
 - [ Reset a quota value ](#reset_quota)
 
 - [ Manage quotas using the Cloud Quotas API ](#managing_your_quota_api)
+
+- [ Denials and partial approvals ](#denials-and-partial-approvals)
+
 - [ Manage quotas using the gcloud CLI ](#managing_your_quota_gcloud)
 - [ Request project quota ](#request_project_quota)
 - [ View dimensions ](#view_dimensions)
@@ -810,6 +813,12 @@ requests for all projects within the organization or folder.
 
 
 
+If part of a quota adjustment request is fulfilled, the **Increase Requests**
+tab displays a status of **Pending partially approved** (while review continues)
+or **Partially approved** (after review finishes). For information about
+checking partial approvals in Cloud Quotas API and gcloud CLI
+responses, see [Denials and partial approvals](#denials-and-partial-approvals).
+
 
 
 ### Create a quota override
@@ -883,6 +892,19 @@ see the following:
 - For examples that show how to use the Cloud Quotas API to adjust quotas and
 automate quota adjustments in your Google Cloud Dedicated projects, folders, or
 organization, see [Implement common use cases](/docs/quotas/implement-common-use-cases).
+
+### Denials and partial approvals
+
+When you view a `QuotaPreference` resource by using the Cloud Quotas API or
+the gcloud CLI, the `quotaConfig.grantedValue` field shows the quota
+value granted for your request. If your request is denied or partially
+approved, the optional `quotaConfig.stateDetail` field describes the request
+state—for example, a denial reason or a partial approval.
+
+To check whether `grantedValue` is the final value, inspect the `reconciling`
+field on the `QuotaPreference` resource. If your request is still under
+evaluation, `reconciling` is set to `true`. If `reconciling` is set to `false`
+or is omitted, the request is resolved and `grantedValue` is the final value.
 
 ## Manage quotas using the gcloud CLI
 

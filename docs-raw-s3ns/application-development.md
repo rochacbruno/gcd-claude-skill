@@ -1,7 +1,7 @@
 # Application development
 
 Source: https://documentation.s3ns.fr/docs/application-development
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 - 
 
@@ -54,6 +54,27 @@ Documentation
 Application development
 
 ](https://documentation.s3ns.fr/docs/application-development)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

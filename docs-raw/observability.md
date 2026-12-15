@@ -1,7 +1,7 @@
 # Observability and monitoring
 
 Source: https://berlin.devsitetest.how/docs/observability
-Last updated: 2026-12-10
+Last updated: 2026-12-15
 
 - 
 
@@ -54,6 +54,27 @@ Documentation
 Observability
 
 ](https://berlin.devsitetest.how/docs/observability)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
