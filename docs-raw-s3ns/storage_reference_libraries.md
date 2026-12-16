@@ -455,7 +455,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-storage" % "2.80.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-storage" % "2.81.0" 
 ```
 
 
@@ -740,7 +740,7 @@ For more information, see [Get started with Rust](/rust/docs/quickstart).
 
 
 
-## Set up authentication 
+## Set up authentication
 
 To authenticate calls to Cloud de Confiance by S3NS APIs, client libraries support
 [Application Default Credentials (ADC)](/docs/authentication/application-default-credentials);

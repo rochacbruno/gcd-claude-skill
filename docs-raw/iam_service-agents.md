@@ -1,7 +1,7 @@
 # Service agents
 
 Source: https://berlin.devsitetest.how/iam/docs/service-agents
-Last updated: 2026-12-14
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/iam/docs/tpc-differences) for more details.
 
@@ -1865,33 +1865,6 @@ Granted on the project.
 [Binary Authorization Service Agent](/iam/docs/roles-permissions/binaryauthorization#binaryauthorization.serviceAgent)
 
 (`roles/binaryauthorization.serviceAgent`)
-
-
-
-
-Granted on the project.
-
-
-| 
-|
-
-| 
-
-
-#### Blockchain Node Engine Service Account
-
-[Primary service agent](/iam/docs/service-account-types#primary) for `blockchainnodeengine.googleapis.com`. 
-
-
-`service- PROJECT_NUMBER @gcp-sa-bne.eu0-system.iam.gserviceaccount.com`
-
-| 
-
-
-
-[Blockchain Node Engine Service Agent](/iam/docs/roles-permissions/blockchainnodeengine#blockchainnodeengine.serviceAgent)
-
-(`roles/blockchainnodeengine.serviceAgent`)
 
 
 
@@ -4129,6 +4102,22 @@ Granted on the project.
 | 
 
 
+#### Database Center Service Agent
+
+[Primary service agent](/iam/docs/service-account-types#primary) for `databasecenter.googleapis.com`. 
+
+
+`service- PROJECT_NUMBER @gcp-sa-databasecenter.eu0-system.iam.gserviceaccount.com`
+
+| 
+
+None
+| 
+|
+
+| 
+
+
 #### Database Insights Service Agent
 
 [Primary service agent](/iam/docs/service-account-types#primary) for `databaseinsights.googleapis.com`. 
@@ -4986,6 +4975,22 @@ Service agent for `storage.googleapis.com`.
 
 
 `service- PROJECT_NUMBER @gcp-sa-storage-search.eu0-system.iam.gserviceaccount.com`
+
+| 
+
+None
+| 
+|
+
+| 
+
+
+#### GDC Hardware Management Service Agent
+
+[Primary service agent](/iam/docs/service-account-types#primary) for `gdchardwaremanagement.googleapis.com`. 
+
+
+`service- PROJECT_NUMBER @gcp-sa-gdchardwaremanagement.eu0-system.iam.gserviceaccount.com`
 
 | 
 
@@ -5860,7 +5865,7 @@ None
 | 
 
 
-#### Lakehouse Service Agent
+#### Lakehouse Project-level Service Agent
 
 Service agent for `biglake.googleapis.com`. 
 
@@ -6885,33 +6890,6 @@ None
 | 
 
 
-#### Serverless Integrations Service Account
-
-[Primary service agent](/iam/docs/service-account-types#primary) for `runapps.googleapis.com`. 
-
-
-`service- PROJECT_NUMBER @gcp-sa-runapps.eu0-system.iam.gserviceaccount.com`
-
-| 
-
-
-
-[Serverless Integrations Service Agent](/iam/docs/roles-permissions/runapps#runapps.serviceAgent)
-
-(`roles/runapps.serviceAgent`)
-
-
-
-
-Granted on the project.
-
-
-| 
-|
-
-| 
-
-
 #### Serverless VPC Access Service Agent
 
 [Primary service agent](/iam/docs/service-account-types#primary) for `vpcaccess.googleapis.com`. 
@@ -7132,33 +7110,6 @@ Service agent for `storagetransfer.googleapis.com`.
 | 
 
 None
-| 
-|
-
-| 
-
-
-#### Stream Service Account
-
-[Primary service agent](/iam/docs/service-account-types#primary) for `stream.googleapis.com`. 
-
-
-`service- PROJECT_NUMBER @gcp-sa-stream.eu0-system.iam.gserviceaccount.com`
-
-| 
-
-
-
-[Stream Service Agent](/iam/docs/roles-permissions/stream#stream.serviceAgent)
-
-(`roles/stream.serviceAgent`)
-
-
-
-
-Granted on the project.
-
-
 | 
 |
 

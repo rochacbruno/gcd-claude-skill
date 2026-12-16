@@ -1,7 +1,7 @@
 # Configure log buckets
 
 Source: https://documentation.s3ns.fr/logging/docs/buckets
-Last updated: 2026-12-11
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/logging/docs/tpc-differences) for more details.
 
@@ -1110,10 +1110,15 @@ You can't delete a log bucket in any of the following situations:
 - The log bucket is locked.
 
 After you issue the delete command, the log bucket transitions to the
-[`DELETE_REQUESTED` state](/logging/docs/reference/v2/rest/v2/LifecycleState), and it stays in that state
-for 7 days. During this time period, Logging continues to
-route logs to the log bucket. You can stop routing logs to the log bucket
-by deleting or modifying the log sinks that route log entries to the bucket.
+[`DELETE_REQUESTED` state](/logging/docs/reference/v2/rest/v2/LifecycleState), and it stays in that state for
+7 days. During this time period, Logging continues to route logs
+to the log bucket without reporting a sink error. You can't query those logs
+unless you [restore the bucket](#restore-logs-bucket), and they're deleted when
+the bucket is permanently deleted.
+
+After the 7-day period, the bucket is permanently deleted and log entries routed
+to it by a log sink are dropped. To prevent lost logs or sink configuration
+errors, delete or update any log sinks that route log entries to the bucket.
 
 You can't create a new log bucket that uses the same name as a log bucket
 that is in the `DELETE_REQUESTED` state.

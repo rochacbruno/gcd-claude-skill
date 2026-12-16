@@ -1,7 +1,7 @@
 # Access control with IAM
 
 Source: https://berlin.devsitetest.how/artifact-registry/docs/access-control
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/artifact-registry/docs/tpc-differences) for more details.
 
@@ -295,6 +295,152 @@ account to provide repository access.
 
 Configure your third-party client to authenticate with
 Artifact Registry.
+
+
+- Container images: [Docker](/artifact-registry/docs/docker/authentication),
+[Helm](/artifact-registry/docs/helm/authentication)
+
+
+
+
+
+
+
+- OS packages: [Debian](/artifact-registry/docs/os-packages/debian/configure),
+[RPM](/artifact-registry/docs/os-packages/rpm/configure)
+
+#### GitHub Actions
+
+You can use [Workload Identity Federation](/iam/docs/workload-identity-federation) and the
+[`google-github-actions/auth`](https://github.com/google-github-actions/auth) GitHub Action to authenticate
+GitHub Actions workflows to Artifact Registry without service account keys.
+
+- Set up Workload Identity Federation for GitHub Actions. For instructions, see
+[Configure Workload Identity Federation with deployment pipelines](/iam/docs/workload-identity-federation-with-deployment-pipelines).
+
+- [Grant the required role on your target repository](#grant-repo), rather
+than at the project level, so both the principal and the resource follow the
+principle of least privilege. Choose the appropriate
+[Artifact Registry role](#roles), such as Artifact Registry Reader
+(`roles/artifactregistry.reader`) or Artifact Registry Writer
+(`roles/artifactregistry.writer`), and grant it to the impersonated service
+account or to a direct resource access principal. For the principle of least
+privilege with direct resource access, scope the binding to an immutable
+numeric repository ID or subject identifier (for example,
+`principalSet://.../attribute.repository_id/ REPOSITORY_ID `)
+rather than the entire workload identity pool. To use
+`attribute.repository_id`, map the `repository_id` claim on your workload
+identity pool provider. For the full principal format, see
+[Configure Workload Identity Federation with deployment pipelines](/iam/docs/workload-identity-federation-with-deployment-pipelines).
+
+- 
+
+In your GitHub Actions workflow YAML file, configure the job with
+`id-token: write` and `contents: read` permissions so it can fetch an OIDC
+ID token, and add the `google-github-actions/auth` step to authenticate to
+Google Cloud Dedicated:
+
+
+```
+jobs : 
+build : 
+permissions : 
+id-token : write 
+contents : read 
+
+runs-on : ubuntu-latest 
+
+steps : 
+- uses : actions/checkout@v4 
+
+- id : 'auth' 
+name : 'Authenticate to Google Cloud' 
+uses : 'google-github-actions/auth@v2' 
+with : 
+create_credentials_file : true 
+workload_identity_provider : 'projects/ PROJECT_NUMBER /locations/global/workloadIdentityPools/ POOL_ID /providers/ PROVIDER_ID ' 
+service_account : ' SERVICE_ACCOUNT_EMAIL ' 
+```
+
+
+Replace the following:
+
+- ` PROJECT_NUMBER `: the project number of the
+project that contains the workload identity pool.
+
+- ` POOL_ID `: the ID of the workload identity pool.
+
+- ` PROVIDER_ID `: the ID of the workload identity
+pool provider.
+
+- ` SERVICE_ACCOUNT_EMAIL `: the email address of
+the service account, if you use service account impersonation. If you
+use direct resource access, omit `service_account`.
+
+- 
+
+Configure your build or package client to authenticate to
+Artifact Registry using the credentials from the
+`google-github-actions/auth` action. For example, for Docker, perform one of
+the following actions:
+
+- 
+
+To allow the use of the credential helper, run the following command
+before configuring Docker:
+
+
+```
+gcloud config set artifacts/allow_unrecognized_registry True
+```
+
+
+Run the `gcloud auth configure-docker` command with your regional
+registry hostname and the `--quiet` flag for CI usage:
+
+
+```
+gcloud auth configure-docker \ 
+LOCATION -docker.pkg-berlin-build0.goog --quiet
+```
+
+
+Replace ` LOCATION ` with the regional location of
+your repository.
+
+If the gcloud CLI isn't installed on the runner, set it up
+first (for example, using the `google-github-actions/setup-gcloud`
+action).
+
+- 
+
+Pass an access token to the `docker login` command using the
+`oauth2accesstoken` username. Using the
+`steps.auth.outputs.access_token` output requires setting the
+`token_format: 'access_token'` and `service_account` parameters on the
+`google-github-actions/auth` step (so it can't be used when
+`service_account` is omitted for direct resource access). Otherwise,
+obtain an access token from the credential configuration file by running
+the `gcloud auth print-access-token` or
+`gcloud auth application-default print-access-token` command.
+
+An access token from `steps.auth.outputs.access_token` or
+`gcloud auth print-access-token` is static and expires after 60 minutes
+by default, so long-running jobs that push at the end can fail with an
+HTTP `401 Unauthorized` status code. The `gcloud auth configure-docker`
+credential helper refreshes tokens automatically and is preferred for
+long-running jobs. Alternatively, refresh the token right before
+pushing, or configure the `access_token_lifetime` parameter on
+`google-github-actions/auth` (which applies only when you set
+`token_format: 'access_token'` and `service_account`). To extend the
+access token lifetime of a service account beyond 60 minutes, add the
+email address of the service account to the allowed values of the
+`constraints/iam.allowServiceAccountCredentialLifetimeExtension` list
+constraint in an
+[organization policy](/organization-policy/apply-policies) on the
+project, folder, or organization that owns the service account.
+
+For format-specific authentication instructions, see the following guides:
 
 
 - Container images: [Docker](/artifact-registry/docs/docker/authentication),

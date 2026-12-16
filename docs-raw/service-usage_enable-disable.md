@@ -1,7 +1,7 @@
 # Enable and disable services
 
 Source: https://berlin.devsitetest.how/service-usage/docs/enable-disable
-Last updated: 2026-12-03
+Last updated: 2026-12-11
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/service-usage/docs/tpc-differences) for more details.
 
@@ -584,7 +584,7 @@ command enables a service with the name specified for the current project.
 
 
 
-Before using any of the command data below,
+Before using any of the command data,
 make the following replacements:
 
 
@@ -1176,7 +1176,7 @@ command disables a service with the name specified for the current project.
 
 
 
-Before using any of the command data below,
+Before using any of the command data,
 make the following replacements:
 
 
