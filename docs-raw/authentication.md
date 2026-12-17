@@ -1,7 +1,7 @@
 # Authentication for Google Cloud Dedicated in Germany APIs and services
 
 Source: https://berlin.devsitetest.how/docs/authentication
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/authentication/tpc-differences) for more details.
 
@@ -470,7 +470,7 @@ service account ([Preview](https://berlin.devsitetest.how/products#product-launc
 For more information about API
 keys, see [API keys](/docs/authentication/api-keys). For more
 information about API keys that are bound to a service account, see the
-[Google Cloud express mode FAQ](https://berlin.devsitetest.how/resources/cloud-express-faqs).
+[Gemini platform in express mode overview](/gemini/platform/models/start/express-mode#api-keys).
 
 
 

@@ -1,7 +1,7 @@
 # GKE release notes
 
 Source: https://berlin.devsitetest.how/kubernetes-engine/docs/release-notes
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/kubernetes-engine/docs/tpc-differences) for more details.
 
@@ -133,6 +133,7 @@ Resources
 - On this page 
 - [ Current versions ](#current_versions)
 - [ Other resources ](#other_resources)
+- [ December 16, 2026 ](#December_16_2026)
 - [ December 14, 2026 ](#December_14_2026)
 - [ December 11, 2026 ](#December_11_2026)
 - [ December 10, 2026 ](#December_10_2026)
@@ -548,6 +549,131 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 16, 2026
+
+
+Change 
+
+#### (2026-R54) Version updates
+
+GKE cluster versions have been updated.
+
+**New versions available for upgrades and new clusters.**
+
+The following versions are now available for new GKE clusters, and for
+manual control plane upgrades and node upgrades for existing clusters. For more
+information about versioning and upgrades, see [GKE versioning and
+support](https://berlin.devsitetest.how/kubernetes-engine/versioning) and [About GKE
+cluster upgrades](https://berlin.devsitetest.how/kubernetes-engine/upgrades).
+
+
+
+[Rapid channel](#rapid-channel) [Regular channel](#regular-channel) [Stable channel](#stable-channel) 
+More 
+
+[Extended channel](#extended-channel) [No channel (deprecated)](#no-channel-deprecated) 
+
+
+
+
+
+- The following versions are now available in the Rapid channel:
+
+- [1.34.13-gke.1419000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+- [Alpha version](https://berlin.devsitetest.how/kubernetes-engine/versioning#alpha-versions) 1.38.0-gke.6318000+preview is now available for GKE alpha clusters in the Rapid channel.
+
+- Alpha version 1.38.0-gke.5695000+preview is no longer available in the Rapid channel.
+
+
+
+
+
+
+
+- The following versions are now available in the Regular channel:
+
+- [1.34.13-gke.1260000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1260000)
+
+- [1.35.11-gke.1059000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-11-gke-1059000)
+
+- [1.36.6-gke.1403000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-6-gke-1403000)
+
+- [1.37.3-gke.1094000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-3-gke-1094000)
+
+
+
+
+
+
+
+There are no new releases in the Stable channel.
+
+
+
+
+
+
+
+- The following versions are now available in the Extended channel:
+
+- [1.32.13-gke.3519000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3519000)
+
+- [1.33.13-gke.2792000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2792000)
+
+
+
+
+
+
+
+- The following versions are now available:
+
+- [1.34.13-gke.1419000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+- The following node versions are now available:
+
+- [1.32.13-gke.3519000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3519000)
+
+- [1.33.13-gke.2792000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2792000)
+
+- [1.34.13-gke.1419000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://berlin.devsitetest.how/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+
+
+
+
+
+Change 
+
+
+This is an update to the release note about GKE 1.36 availability in the Stable
+channel published on November 30, 2026.
+
+GKE version 1.36 (1.36.5-gke.2262002 and 1.36.5-gke.2370002) is now available in
+the Stable channel. To see the versions that are available, run the `gcloud
+container get-server-config` command. For more information, see [Check available and default versions](/kubernetes-engine/versioning#available_versions).
 
 
 

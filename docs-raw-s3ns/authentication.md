@@ -1,7 +1,7 @@
 # Authentication for Cloud de Confiance by S3NS APIs and services
 
 Source: https://documentation.s3ns.fr/docs/authentication
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/authentication/tpc-differences) for more details.
 
@@ -470,7 +470,7 @@ service account ([Preview](https://documentation.s3ns.fr/products#product-launch
 For more information about API
 keys, see [API keys](/docs/authentication/api-keys). For more
 information about API keys that are bound to a service account, see the
-[Google Cloud express mode FAQ](https://documentation.s3ns.fr/resources/cloud-express-faqs).
+[Gemini platform in express mode overview](/gemini/platform/models/start/express-mode#api-keys).
 
 
 

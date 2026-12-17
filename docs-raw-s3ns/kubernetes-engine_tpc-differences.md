@@ -1,7 +1,7 @@
 # GKE in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/kubernetes-engine/docs/tpc-differences
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 - 
 
@@ -432,7 +432,7 @@ The following security features are unavailable:
 
 - Policy Controller
 
-- Agent Identity for GKE (Preview)
+- Agent Identity for GKE
 
 
 | 

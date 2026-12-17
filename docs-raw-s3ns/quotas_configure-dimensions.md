@@ -1,7 +1,7 @@
 # Quota dimensions
 
 Source: https://documentation.s3ns.fr/docs/quotas/configure-dimensions
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -197,6 +197,11 @@ all service-specific dimensions.
 You can have configurations *without any* dimensions. Such configurations
 apply to all locations and all service-specific dimensions, except the ones
 explicitly configured.
+
+You can omit location or service-specific dimensions only when decreasing a
+quota. When you request a quota increase, you must specify values for all
+dimensions defined for the quota, except `user` and `resource`. Quota
+preferences apply across all `user` and `resource` values.
 
 ## What's next
 

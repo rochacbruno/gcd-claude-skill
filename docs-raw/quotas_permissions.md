@@ -1,7 +1,7 @@
 # Quota permissions
 
 Source: https://berlin.devsitetest.how/docs/quotas/permissions
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -149,39 +149,54 @@ can assign the Quota Administrator role at the organization level.
 
 ## Permissions for viewing quota
 
-To view your project quota in the Google Cloud Dedicated console or to access your project
-quota programmatically using the Cloud Quotas API, you must have the
-following IAM permissions:
+To view your project quota in the Google Cloud Dedicated console, you must have the following
+IAM permissions:
 
-- `resourcemanager.projects.get`
+- [`resourcemanager.projects.get`](/iam/docs/roles-permissions/resourcemanager#resourcemanager.projects.get)
 
-- `resourcemanager.folders.get` if you want to view quota for an entire
+- [`resourcemanager.folders.get`](/iam/docs/roles-permissions/resourcemanager#resourcemanager.folders.get)
+if you want to view quota for an entire
 [Folder.](/resource-manager/docs/cloud-platform-resource-hierarchy#folders) 
 
-- `resourcemanager.organizations.get` if you want to view quota for an entire
+- [`resourcemanager.organizations.get`](/iam/docs/roles-permissions/resourcemanager#resourcemanager.organizations.get)
+if you want to view quota for an entire
 [Organization.](/resource-manager/docs/cloud-platform-resource-hierarchy#organizations) 
 
 - [`monitoring.timeSeries.list`](/iam/docs/roles-permissions/monitoring#monitoring.timeSeries.list) 
 
 - [`serviceusage.services.list`](/iam/docs/roles-permissions/serviceusage#serviceusage.services.list) 
 
+- [`serviceusage.quotas.get`](/iam/docs/roles-permissions/serviceusage#serviceusage.quotas.get) 
+
 - [`cloudquotas.quotas.get`](/iam/docs/roles-permissions/cloudquotas#cloudquotas.quotas.get) 
 
-To learn which [roles](/iam/docs/roles-overview) include
-these permissions by default, see the
-[IAM permissions reference](/iam/docs/roles-permissions).
+To view quotas programmatically, you must have the following IAM
+permission, depending on the interface:
 
-Cloud Quotas can also be viewed programmatically by using the
-[Service Usage API](/service-usage/docs/reference/rest).
+- If you use the Cloud Quotas API or the Google Cloud CLI
+(`gcloud quotas`), then you need `cloudquotas.quotas.get`. You don't need
+`serviceusage.quotas.get`.
+
+- If you use the [Service Usage API](/service-usage/docs/reference/rest), then
+you need `serviceusage.quotas.get`. You don't need `cloudquotas.quotas.get`.
 
 ## Permissions for changing quota
 
 To change your quota at the project level, folder level, or organization level,
-you must have the following IAM permissions:
+you must have the following IAM permissions, depending on the
+interface:
 
-- [`serviceusage.quotas.update`](/iam/docs/roles-permissions/serviceusage#serviceusage.quotas.update) 
+- If you use the Google Cloud Dedicated console, then you need both
+[`serviceusage.quotas.update`](/iam/docs/roles-permissions/serviceusage#serviceusage.quotas.update) 
+and
+[`cloudquotas.quotas.update`](/iam/docs/roles-permissions/cloudquotas#cloudquotas.quotas.update).
 
-- [`cloudquotas.quotas.update`](/iam/docs/roles-permissions/cloudquotas#cloudquotas.quotas.update) 
+- If you use the Cloud Quotas API or the gcloud CLI
+(`gcloud quotas`), then you need `cloudquotas.quotas.update`. You don't need
+`serviceusage.quotas.update`.
+
+- If you use the Service Usage API, then you need
+`serviceusage.quotas.update`. You don't need `cloudquotas.quotas.update`.
 
 These permissions are included by default for the following
 [roles](/iam/docs/roles-overview): Owner, Editor, Quota
@@ -190,20 +205,27 @@ Administrator, and Service Usage Admin.
 ## Permissions for viewing quota increase requests
 
 To view quota increase requests in the Google Cloud Dedicated console, you must have the
-following [IAM permissions](/iam/docs/roles-permissions):
+following IAM permissions:
 
-- `resourcemanager.projects.get`
+- [`resourcemanager.projects.get`](/iam/docs/roles-permissions/resourcemanager#resourcemanager.projects.get)
 
 - [`serviceusage.services.list`](/iam/docs/roles-permissions/serviceusage#serviceusage.services.list) 
 
 - [`serviceusage.quotas.get`](/iam/docs/roles-permissions/serviceusage#serviceusage.quotas.get) 
+
+To view quota adjustment requests as `QuotaPreference` resources, you must have
+the following IAM permissions:
+
+- If you use the Cloud Quotas API or the gcloud CLI
+(`gcloud quotas preferences`), then you need `cloudquotas.quotas.get`. You
+don't need `serviceusage.quotas.get`.
 
 ## Permissions for creating an alert policy for a quota
 
 To [set up quota alerts](/docs/quotas/set-up-quota-alerts), you must have the
 following permission:
 
-- `monitoring.alertPolicies.create`
+- [`monitoring.alertPolicies.create`](/iam/docs/roles-permissions/monitoring#monitoring.alertPolicies.create)
 
 ## What's next
 

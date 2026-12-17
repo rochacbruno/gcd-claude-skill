@@ -1,7 +1,7 @@
 # Authenticate with client libraries
 
 Source: https://documentation.s3ns.fr/docs/authentication/client-libraries
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/authentication/tpc-differences) for more details.
 
@@ -577,7 +577,7 @@ require "google/cloud/storage"
 # *NOTE*: Replace the client created below with the client required for your application. 
 # Note that the credentials are not specified when constructing the client. 
 # Hence, the client library will look for credentials using ADC. 
-storage = Google :: Cloud :: [ Storage ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage-control-v2/latest/Google-Cloud-Storage.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html) project_id : project_id 
+storage = Google :: Cloud :: [ Storage ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html) project_id : project_id 
 buckets = storage . buckets 
 puts "Buckets: " 
 buckets . [ each ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage-Policy-Bindings.html) do | bucket | 
@@ -599,4 +599,4 @@ keys. In addition, the API key must not have an API restriction that prevents it
 from being used for the API.
 
 For more information about API keys created in express mode, see the
-[Google Cloud express mode FAQ](https://documentation.s3ns.fr/resources/cloud-express-faqs).
+[Gemini platform in express mode overview](/gemini/platform/models/start/express-mode#api-keys).

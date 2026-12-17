@@ -1,7 +1,7 @@
 # View and manage quotas
 
 Source: https://documentation.s3ns.fr/docs/quotas/view-manage
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -283,6 +283,33 @@ The tasks in this document require Identity and Access Management (IAM) roles.
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 To get the permissions that
 you need to request quota adjustments,
 
@@ -350,13 +377,27 @@ The following permissions are required to request quota adjustments:
 
 
 
+- 
+Request quota adjustments in the Cloud de Confiance console:
+
+
+
 
 - 
 `serviceusage.quotas.update`
 
 
+- 
+`cloudquotas.quotas.update`
+
+
+
+
+
+
 
 - 
+Request quota adjustments using the Cloud Quotas API or gcloud CLI (`gcloud quotas`):
 `cloudquotas.quotas.update`
 
 

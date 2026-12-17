@@ -1,7 +1,7 @@
 # Manage API keys
 
 Source: https://documentation.s3ns.fr/docs/authentication/api-keys
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/authentication/tpc-differences) for more details.
 
@@ -221,9 +221,10 @@ request can't use Identity and Access Management (IAM) to check whether the call
 authorized to perform the requested operation.
 
 Standard API keys can be used with any API that accepts API keys, unless API
-restrictions have been added to the key. Standard API keys can't be used with
-services that don't accept API keys, including in
-[express mode](https://documentation.s3ns.fr/resources/cloud-express-faqs).
+restrictions have been added to the key. You can't use standard API keys with
+services that don't accept them, including the
+[Gemini platform in express mode](/gemini/platform/models/start/express-mode),
+which uses API keys bound to a service account.
 
 ### Authorization keys
 

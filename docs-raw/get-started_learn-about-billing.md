@@ -1,7 +1,7 @@
 # Learn about Cloud Billing
 
 Source: https://berlin.devsitetest.how/docs/get-started/learn-about-billing
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/get-started/tpc-differences) for more details.
 
@@ -156,7 +156,8 @@ Get started
 
 Cloud Billing is a collection of services and tools that helps you track,
 understand, pay for, and optimize your costs on Google Cloud Dedicated in Germany and
-Google Maps Platform.
+Google Maps Platform. Projects in the Google Workspace Scaled Tier
+need a linked Cloud Billing account.
 
 - 
 
@@ -189,7 +190,8 @@ and tax information.
 
 - Google Cloud Dedicated in Germany projects: Your resources (like virtual machines, storage,
 databases) are organized within projects. Each project must be linked to a
-Cloud Billing account to function. A single billing account can pay for
+Cloud Billing account to use Google Cloud Dedicated in Germany and Google Maps Platform
+services. A single billing account can pay for
 many projects.
 
 [Learn more about resource organization and access

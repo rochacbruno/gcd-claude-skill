@@ -1,7 +1,7 @@
 # Resource Manager documentation
 
 Source: https://documentation.s3ns.fr/resource-manager/docs
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/resource-manager/docs/tpc-differences) for more details.
 
@@ -115,6 +115,18 @@ Resource Manager
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+Security 
 
 
 

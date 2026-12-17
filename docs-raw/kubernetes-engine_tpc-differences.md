@@ -1,7 +1,7 @@
 # GKE in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/kubernetes-engine/docs/tpc-differences
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 - 
 
@@ -432,7 +432,7 @@ The following security features are unavailable:
 
 - Policy Controller
 
-- Agent Identity for GKE (Preview)
+- Agent Identity for GKE
 
 
 | 

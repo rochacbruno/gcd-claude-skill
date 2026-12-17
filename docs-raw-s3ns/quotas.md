@@ -1,7 +1,7 @@
 # Cloud Quotas documentation
 
 Source: https://documentation.s3ns.fr/docs/quotas
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -69,6 +69,9 @@ Documentation
 Cloud Quotas
 
 ](https://documentation.s3ns.fr/docs/quotas)
+
+
+
 
 
 
