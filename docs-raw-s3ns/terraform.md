@@ -66,9 +66,9 @@ Documentation
 
 [
 
-Developer tools
+Infrastructure as code
 
-](https://documentation.s3ns.fr/docs/costs-usage)
+](https://documentation.s3ns.fr/docs/iac)
 
 
 
@@ -126,7 +126,7 @@ Terraform on Google Cloud
 
 
 
-Cloud de Confiance SDK, languages, frameworks, and tools 
+Infrastructure as code 
 
 
 

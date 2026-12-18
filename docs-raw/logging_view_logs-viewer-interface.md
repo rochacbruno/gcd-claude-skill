@@ -1,7 +1,7 @@
 # View and analyze log entries
 
 Source: https://berlin.devsitetest.how/logging/docs/view/logs-viewer-interface
-Last updated: 2026-12-14
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/logging/docs/tpc-differences) for more details.
 
@@ -136,7 +136,7 @@ Guides
 - [ Logs Explorer interface ](#logs-viewer-interface)
 - [ Primary toolbar in the Logs Explorer ](#action-bar)
 
-- [ View recent, saved, and suggested queries ](#view-save-queries)
+- [ View recent, saved, and product-specific queries ](#view-save-queries)
 - [ Set preferences for viewing log data ](#preferences)
 - [ Filter log entries by time range ](#time-range)
 
@@ -156,8 +156,7 @@ Guides
 
 - [ View your query results ](#query-results)
 
-- [ Highlight search terms, monitor and download your log entries ](#actions)
-- [ Investigate a log entry by using Gemini Cloud Assist ](#explain-log-gemini)
+- [ Toolbar actions ](#actions)
 - [ View or hide log entries that match a field ](#log-entries-field-match)
 - [ Pin log entries ](#pin-logs)
 - [ Copy a link to a log entry ](#copy-link)
@@ -166,12 +165,12 @@ Guides
 - [ View Compute Engine log entries ](#compute-engine)
 - [ Troubleshoot logging issues ](#troubleshooting)
 
-- [ The all resources and all log name menus are disabled ](#resource-menu-disabled)
+- [ Some toolbar menus are disabled ](#resource-menu-disabled)
 - [ Download of logs fails ](#download-fails)
 - [ Can't find console logs for a VM instance ](#console-logs)
 - [ Get Google Cloud Dedicated project or organization ID ](#getting-project_organization_id)
 - [ Can't see log entries ](#no_log_entries)
-- [ My query is correct but I still don't see log entries ](#no_log_entries_with_query)
+- [ My query is correct, but I still don't see log entries ](#no_log_entries_with_query)
 - [ Query returns an error ](#invalid-query)
 - [ Query results time range doesn't match query ](#time-range-query)
 
@@ -185,15 +184,20 @@ Guides
 
 
 
-This document provides you with an overview of the Logs Explorer in the
-Google Cloud Dedicated console, which you can use to retrieve, view, and analyze log entries
-that are stored in [log buckets](/logging/docs/store-log-entries). Viewing and analyzing
-individual log entries and a sequence of log entries can help
-you troubleshoot problems and improve observability. You can also read log data by using the
-[Logging API](/logging/docs/reference/v2/rest/v2/entries/list) and the
+You can use the Logs Explorer in the Google Cloud Dedicated console to retrieve, view,
+and analyze log entries to troubleshoot issues and improve system
+observability. The Logs Explorer displays log entries stored in
+[log buckets](/logging/docs/store-log-entries). You can also read log data using the
+[Cloud Logging API](/logging/docs/reference/v2/rest/v2/entries/list) or the
 [Google Cloud CLI](/logging/docs/api/gcloud-logging#reading_log_entries).
 
 ## Before you begin 
+
+By default, the Logs Explorer queries the resources and log views in your
+default [log scope](/logging/docs/log-scope/create-and-manage), if accessible. It displays only
+the log entries you have permission to view. Because a log scope can
+span multiple resources and log views, you might need roles across multiple
+projects, folders, organizations, or log views.
 
 
 
@@ -333,9 +337,9 @@ on your project, folder, or organization.
 
 
 - 
-To view and download log entries stored in a [log view](/logging/docs/logs-views) on a log bucket:
+To view log entries stored in a [log view](/logging/docs/logs-views) on a log bucket:
 [Logs View Accessor ](/iam/docs/roles-permissions/logging#logging.viewAccessor) (`roles/logging.viewAccessor`)
-on the project, folder, or organization that contains the log bucket. For information about how to get access only to a specific log view, see [Control access to a log view](/logging/docs/logs-views#about-iam-policies).
+on the project, folder, or organization that contains the log bucket. For information about granting access only to a specific log view, see [Control access to a log view](/logging/docs/logs-views#about-iam-policies).
 
 
 
@@ -400,31 +404,28 @@ following:
 
 - Your Identity and Access Management (IAM) roles on the searched resources.
 
-- The filters applied to the search results.
-For example, adding the query `severity>=ERROR` results in
-the display listing only those log entries with a severity level of at
-least `ERROR`.
+- The query. For example, adding `severity>=ERROR` to the **Query** pane
+shows only log entries with a severity of at least `ERROR`.
 
 By default, the **Logs Explorer** page searches
 the resources listed in the default [log scope](/logging/docs/log-scope/create-and-manage)
 for log entries. When the default log scope isn't accessible,
 the page searches for the log entries that originate in your selected
 project, folder, or organization. For projects, the search results include
-the log entries that are routed to the project by a sink in another project,
-and then stored in a log bucket.
+log entries routed to the project from a sink in another project and stored
+in a log bucket.
 
 After the **Logs Explorer** page opens, you can
-[select which resources are searched for log entries](#refine_scope) by the
-Logs Explorer. However, your selection applies only to your
-current session.
+[select which resources to search for log entries](#refine_scope).
+However, your selection applies only to your current session.
 
 ## Logs Explorer interface
 
 The Logs Explorer interface lets you display log entries, parse and analyze
 them, and specify query parameters. The Logs Explorer contains the following
-sections, which are detailed on this page:
+sections, which are detailed in this document:
 
-- [Primary toolbar](#action-bar)
+- [**Primary toolbar**](#action-bar)
 
 - [**Query** pane](#query-builder)
 
@@ -440,216 +441,138 @@ sections, which are detailed on this page:
 
 Using the primary toolbar, you can do the following:
 
-- menu_book* **Query library**: View saved, recent, and suggested
-queries. For more information,
-see [Save and share queries](/logging/docs/view/building-queries#saved-queries).
+- menu_book* **Query library**: View recent, saved, and
+Google Cloud Dedicated in Germany-provided queries. For more information, see
+[Save and share queries](/logging/docs/view/building-queries#saved-queries).
 
-- *link* **Share link**: Create a shortened URL of the query and
-copy it to your clipboard, making it easier to share a query.
-The copied URL has the corresponding absolute time range represented by the
-time range of your query; for example, `7:49:37 PM - 8:49:37 PM`.
+- *link* **Share link**: Copy a URL of your valid query to the
+clipboard. For relative or preset
+time ranges, select **Copy with absolute time range** or **Copy with
+relative time range**.
 
 - *settings* **Preferences**: Adjust the view of the
-Logs Explorer page, and customize the format of your query results. For
-more information, see [Set preferences for viewing log data](#preferences).
+**Logs Explorer** page and customize the format of your query results. For
+more information, see
+[Set preferences for viewing log data](#preferences).
 
 - **Time-range selector**: Specify a time range for the log entries that you
 want to view. For more information, see
 [Use the time-range selector](/logging/docs/view/building-queries#time-range).
 
-- *school* **Learn**: View links to relevant documentation and topics.
+- *school* **Learn**: View links to relevant documentation.
 
-### View recent, saved, and suggested queries
+### View recent, saved, and product-specific queries
 
-To view queries that you have recently run, queries that you saved for
-future use, and suggested queries, click the *menu_book*
-**Query library** button.
+To view queries that you've run or saved, or queries that you can reuse for
+Google Cloud Dedicated services, click *menu_book* **Query library**. This
+library is available at the project and folder levels.
 
-In the **Query library** tab, you can view the following:
+In the **Query library** panel, the **Queries** menu displays these sections:
 
 - 
 
-Recent queries: View queries that you have recently run. For more
-information, see
+**Recent.** View queries that you've recently run. For more information, see
 [Use recent queries](/logging/docs/view/building-queries#recent-queries).
 
 - 
 
-Saved queries: View your saved queries and queries that other
-users of the Google Cloud Dedicated project have shared with you. For more
-information, see
+**Saved.** View your saved queries and queries that colleagues in the
+Google Cloud Dedicated project have shared with you. For more information, see
 [Save and share queries](/logging/docs/view/building-queries#saved-queries).
 
 - 
 
-Suggested queries: View suggested queries based on the resources in
-your Google Cloud Dedicated project. For more information, see
-[Use suggested queries](/logging/docs/view/building-queries#suggested_queries).
-
-- 
-
-Queries provided by Google Cloud Dedicated in Germany: View queries provided by Google Cloud Dedicated in Germany
-based on common use cases for various Google Cloud Dedicated services. For more
-information, see [Select queries from the library](/logging/docs/view/building-queries#library-queries).
+**Product categories.** View Google Cloud Dedicated in Germany-provided queries for common use
+cases. For more information, see
+[Select queries from the library](/logging/docs/view/building-queries#library-queries).
 
 ### Set preferences for viewing log data
 
-To customize how your log entries are presented in the query results, click the
-*settings* **Preferences** button, and select **View**, **Format**, or
+To customize how log entries appear in the query results, click
+*settings* **Preferences** and select **View**, **Format**, or
 **Manage summary fields**:
 
-- 
+- **View.** Use this menu to control sorting order and to hide or show the
+timeline, fields, frequent fields, and summary chips.
 
-To show or hide the **Timeline** and **Fields** panes, to hide summary
-chips in your query results, or to change the sorting order of your
-log entries, select **View**.
-
-- 
-
-To configure the **Time** column of your query results, select
-**Format**. For more information, see [Configure the **Time** column](#customize-time).
+- **Format.** Use this menu to configure the **Time** column and whether
+lines are wrapped instead of truncated to fit on one line. If you enable
+wrapping, then the Logs Explorer shows up to 10 lines for each log entry.
 
 - 
 
-To show up to 10 lines for each log entry, select **Format** and click
-**Wrap lines**. By default, the content of each log entry is truncated to
-fit into one line. Blank spaces are preserved in each log entry.
+**Manage summary fields.** Use this menu
+to configure and manage summary fields.
 
-- 
+Summary fields appear as chips at the beginning of each line of a log entry.
+Default summary fields depend on your current query results, and custom
+summary fields let you select any field in a [`LogEntry`](/logging/docs/reference/v2/rest/v2/LogEntry) object.
 
-To find patterns in your log entries by using summary fields, select
-**Manage summary fields**. For more information, see
-[Find patterns in your log entries by using summary fields](#add_summary_fields).
+The **Manage summary fields** dialog supports the following options:
 
-#### Configure the **Time** column
+- Add any custom field names to **Custom summary fields**.
 
-The **Time** column in the **Query results** pane displays the timestamps of
-your log entries. You can customize the **Time** column so that only certain
-parts of the timestamp are visible. This creates more horizontal space so that
-you can view more information in the log entry.
+The summary field supports autocompletion and automatically quotes
+special characters. For example, if you enter `jsonPayload.id-field`, then
+the Logs Explorer formats it as `jsonPayload."id-field"`.
 
-To select which parts of the timestamp to display, click the
-*settings* **Preferences** menu, select **Format**, and then select
-one of the following options:
-
-- 
-
-Date, time, and timezone
-
-- 
-
-Date and time (default)
-
-- 
-
-Time only
-
-#### Find patterns in your log entries by using summary fields
-
-Suppose you're looking through the log entries in your query results and want to
-quickly skim the results by a certain [`LogEntry`](/logging/docs/reference/v2/rest/v2/LogEntry) field. Or perhaps
-you want to group your log entries by a certain field-value pair. You can add
-summary fields to your results, which appear as chips at the beginning of each
-log entry line.
-
-The Logs Explorer offers default summary fields and custom summary fields.
-Default summary fields depend on your current query results, and custom summary
-fields let you select any field in the [`LogEntry`](/logging/docs/reference/v2/rest/v2/LogEntry).
-
-To show or hide all summary field chips in your query results, click
-*settings* **Preferences** , select **View**, and then
-**Show summary chips**. When this option is enabled, the results are
-displayed in raw-text format.
-
-To hide specific summary fields, enable **Summary fields**, and then click
-**Hide summary field**.
-To modify summary fields, do the following:
-
-- 
-
-Click the *settings* **Preferences** button, and select
-**Manage summary fields**.
-
-- 
-
-In the **Manage summary fields** dialog, you can do the following:
-
-- 
-
-Add any custom field names to **Custom summary fields**.
-
-The summary field supports auto-completion and field correction for
-legal characters within quotes. For example, if you type
-`jsonPayload.id-field`, it gets changed to `jsonPayload."id-field"`.
-
-You can also select any [`LogEntry`](/logging/docs/reference/v2/rest/v2/LogEntry) field, regardless of
-whether it is suggested to you with the autocomplete function.
+You can also select any [`LogEntry`](/logging/docs/reference/v2/rest/v2/LogEntry) field, even if autocomplete
+doesn't suggest it.
 
 To remove an existing custom summary field, click the `X` in its chip.
 
-- 
+- Turn truncation on and off for your summary fields.
 
-Turn truncation on and off for your custom summary fields.
+To shorten summary field chip values, turn on
+*toggle_off* **Truncate summary fields**. You can set a limit from
+`3` to `64` characters and choose **Beginning** or **End** truncation.
+Truncation applies to both default and custom summary fields.
 
-To shorten the display of the summary field values, use the
-*toggle_off* toggle next to **Truncate custom summary fields**.
-You can choose how many characters to display before the field is
-truncated, and whether the beginning or the end of the field is
-displayed.
-
-- 
-
-Hide or show default summary fields:
-
-To customize which default summary fields are shown in your query results,
-expand the **Hide or show default summary fields** menu.
-
-- 
-
-Click **Apply**.
-
-Your summary fields are now updated in your query results.
+- Hide or show default summary fields in your query results by expanding
+**Hide or show default summary fields (*X* of *Y* hidden)**.
 
 ### Filter log entries by time range
 
 To specify a time range for the log entries that you want to view, use
 the [time-range selector](/logging/docs/view/building-queries#time-range).
 
-To perform a forced refresh of your query results to include the current time,
-click keyboard_tab **Jump to now**.
+To force a refresh of your query results to include the current time, click
+keyboard_tab **Jump to now**.
 
-## **Query** pane
+## Query pane
 
-To build a query in the Logs Explorer, use the query pane. In the query
-pane, you can build and refine queries by using the following features:
-
-- 
-
-[Select which resources are searched for log entries](#refine_scope).
-Queries that you write filter the log entries returned by the search.
+To build and refine queries in the Logs Explorer, use the **Query** pane:
 
 - 
 
-Search all fields: Find log entries that match your search terms or phrases.
-Any search terms added to the **Search all fields** field are added to
-the query-editor field and are evaluated as part of your query expression.
-For more information, see [Search for text across log fields](/logging/docs/view/building-queries#query-builder-menus).
+**Scope selector**: [Select which resources are searched for log
+entries](#refine_scope). Queries that you write filter the log entries
+returned by the search.
 
 - 
 
-Filter menus: Build queries by using various menus to select resources,
-log names, severity levels, and correlation to other log entries.
-For more information, see [Use filter menus](/logging/docs/view/building-queries#query-builder-menus).
+**Search all fields**: Find log entries that match your search terms or
+phrases. Any search terms entered in **Search all fields** appear in the
+**Query** editor and are evaluated as part of your query expression. For more
+information, see [Search for text across log fields](/logging/docs/view/building-queries#query-builder-menus).
 
 - 
 
-Query-editor field: Build advanced queries by using the
-Logging query language. If you don't see the query-editor field, enable
-**Show query**. For more information, see
-[Write advanced queries using the Logging query language](/logging/docs/view/building-queries#queries-by-expression).
+**Filter menus**: Use menus to select resources, log names, and severity
+levels, and to configure log correlation. For more information, see
+[Use filter menus](/logging/docs/view/building-queries#query-builder-menus).
 
-After you review your query, click **Run query**. Log entries that match
-your query are listed under the [**Query results**](#query-results) pane. The
+- 
+
+**Query editor**: Use the Logging query language to create queries.
+If you don't see the **Query** editor, then enable **Show query**. For more
+information, see
+[Write advanced queries using the
+Logging query language](/logging/docs/view/building-queries#queries-by-expression).
+
+After you review your query, click **Run query**. While the query runs, the
+button changes to **Stop query** so you can cancel the search. Log entries that
+match your query appear in the [**Query results**](#query-results) pane. The
 [**Timeline**](#histogram-panel) and [**Fields**](#logs-field-panel) panes
 also adjust according to the query expression.
 
@@ -657,143 +580,135 @@ also adjust according to the query expression.
 
 This section describes how to view or change which resources are searched for
 log entries. If you enter a query, then the Logs Explorer displays only the
-fetched log entries which also match the query.
-For example, adding the query `severity>=ERROR` results in
-the display listing only those log entries with a severity level of at
-least `ERROR`.
+fetched log entries that also match the query.
+For example, adding the query `severity>=ERROR` filters the display to show
+only those log entries with a severity level of at least `ERROR`.
 
 To determine which log entries to display, the **Logs Explorer** page
 searches the resources listed in the
 default [log scope](/logging/docs/log-scope/create-and-manage).
-When the default log scope isn't accessible,
-the page searches for the log entries that originate in your selected
-project, folder, or organization. When projects are searched, the search results
-include the log entries that are routed to the project by a sink in another
-project, and then stored in a log bucket.
+When the default log scope isn't accessible, the page searches for log
+entries originating in your selected project, folder, or organization. When you
+search a project, the results include log entries routed to it from a sink in
+another project and stored in a log bucket.
 
 For your current session, you can configure which resources the
 Logs Explorer searches for log entries. For example, when troubleshooting,
-you might want to examine only those log entries that are included in a
-[log view](/logging/docs/logs-views) or that originate in a specific
-Google Cloud Dedicated project.
+you might want to examine only log entries in a [log view](/logging/docs/logs-views)
+or a specific Google Cloud Dedicated project.
 
 The toolbar in the **Query** pane displays the resources searched for
 log entries:
 
 - 
 
-* **Project logs** and **_Default**:
-Log entries that originate in the selected project, folder, or organization
-are returned. For projects, these log entries include those that are routed
-to the project by a sink in another project.
+* **Project logs** (or **Folder logs** or **Organization
+logs**): Returns log entries originating in the selected project, folder, or
+organization. This label also applies when your default log scope is
+`_Default`. For projects, results include entries routed from sinks in other
+projects.
 
 - 
 
-**N log view**: Log entries included in the **N** log views
-are returned. You can expand the menu to list the log views.
+***N* log views** (or **1 log view**, or **no log
+views**): Returns log entries included in the selected log views. You can
+expand the menu to list the log views.
 
 - 
 
-**my-custom-scope**, where "my-custom-scope" is the name of
-a custom log scope: If a log scope lists log views, then the
-log entries in those log views are returned. If a log scope lists
-other resources, like projects, then log entries that originate in those
-resources are returned. For more information, see
+**my-custom-scope**, where `my-custom-scope` is the name
+of a custom log scope: If a log scope lists log views, then
+the Logs Explorer returns entries in those views. If it lists other
+resources, such as projects, then the Logs Explorer returns entries from
+those resources. For more information, see
 [Create and manage log scopes](/logging/docs/log-scope/create-and-manage).
 
-When you want to change which resources are searched for log entries, do the
-following:
+To change which resources are searched for log entries, do the following:
 
 - 
 
-Go to the toolbar of the **Query** pane. This toolbar displays a menu that
-is labeled like one of the following:
+In the **Query** pane toolbar, select the scope menu, which is labeled like
+one of the following:
 
-- **Project logs**
+- **Project logs** (or **Folder logs** or **Organization
+logs**)
 
-- **N log view**
+- ***N* log views** (or **1 log view**, or **no
+log views**)
 
 - **my-custom-scope**
 
-Select the menu.
+- 
+
+In the **Refine scope** panel, select a tab, and then apply your selections.
+
+The following information might help you make selections:
 
 - 
 
-In the **Refine scope** flyout, select the storage location, and then
-complete the dialog.
-
-The following information might help you complete the dialog:
-
-- 
-
-When you want to view log entries routed by an
-[aggregated sink](/logging/docs/export/aggregated_sinks_overview), select
-**Log view** as the storage location. Be sure to
-then select all log views that store log entries that you want to view.
+To view log entries routed by an
+[aggregated sink](/logging/docs/export/aggregated_sinks_overview), select **Log view**, and then
+select up to 100 log views.
 
 - 
 
-For folders and organizations, the log view menu lists all
-log views that store log entries that originated in those resources.
+For folders and organizations, the **Log view** tab lists log views
+queried within a 30-day retention window.
 
 - 
 
-For projects, the log view menu lists the log views on log buckets stored
-by the selected project.
+For projects, the **Log view** tab lists the log views on log buckets
+stored by the selected project.
 
 - 
 
-To modify the log-view menu to include log views on log buckets
-stored in a specific project,
-click  add_circle* **Import project**, and then select
-the project.
+To include log views on log buckets stored in another project, click
+add_circle* **Import project**, and then select the project.
 
-## **Fields** pane
+## Fields pane
 
 The **Fields** pane offers a high-level summary of log entries and provides an
 efficient way to refine a query.
 
 The entries in this pane show exact counts of matching log entries unless the
-query volume is too large to complete within the latency target without
-sampling. When sampling is required, the entries show estimated counts and an
-indicator appears next to the **Fields** title.
+query volume exceeds the latency target without sampling. When sampling is
+required, the entries show estimated counts, and an **Estimated** chip appears
+next to the **Fields** title.
 
-After you execute a query in the query-editor field, the **Fields** pane is
-populated based on the results of the query. The pane is divided into the
-following sections:
-
-- 
-
-**Pinned**: Shows fields that you pinned for quick access. If this section
-isn't shown, then you haven't pinned any fields.
+After you run a query in the **Query** editor, the Logs Explorer
+populates the **Fields** pane based on the results of the query. The pane is
+divided into the following sections:
 
 - 
 
-**System metadata**: Shows log entries broken down by different dimensions,
-corresponding to fields in the log entries.
+**Pinned**: This section shows fields that you pinned. If this section isn't
+shown, then you haven't pinned any fields.
 
 - 
 
-**Frequent fields**: Shows the most frequent `json_payload`
+**System Metadata**: Shows log entries broken down by dimensions corresponding
+to standardized log fields.
+
+- 
+
+**JSON payload (most frequent)**: Shows the most frequent `jsonPayload`
 fields in the current query results.
 
-For the **System metadata** section, the following dimensions are always
+For the **System Metadata** section, the following dimensions are always
 available:
 
 - 
 
-Resource type
+**Resource type**
 
-If you use BindPlane to write on-premise and hybrid cloud log data,
-then select the resource type
-[**Generic Node**](/logging/docs/api/v2/resource-list#tag_generic_node).
+If you use Bindplane to write on-premises and hybrid cloud log data, then
+select the resource type [**Generic Node**](/logging/docs/api/v2/resource-list#tag_generic_node).
 
 - 
 
-Severity
+**Severity**
 
-If you want your query to filter
-by multiple severity levels, then use the **Severity** menu.
+To filter your query by multiple severity levels, use the **Severity** menu.
 
 Some dimensions are dynamically populated based on the labels in your
 log entries. For example, you might see a **Workload / Service** or
@@ -803,52 +718,29 @@ log entries. For example, you might see a **Workload / Service** or
 
 The **Workload / Service** dimension is shown in the following scenarios:
 
-- 
+- Your query returns [**Kubernetes Container**](/logging/docs/api/v2/resource-list#tag_k8s_container) log entries
+containing the `labels."k8s-pod/app"` label.
 
-You have log entries whose resource type is
-[**Kubernetes Container**](/logging/docs/api/v2/resource-list#tag_k8s_container)
-and you haven't filtered your log entries by resource type.
-The values in the `labels.k8s-pod/app` label contribute to the
-entries in the **Workload / Service** dimension.
-
-For example, if a log entry similar to the following is displayed as a result
-of your query, then the service menu includes the service named `myservice`:
+For example, if your query returns a log entry similar to the following,
+then the **Workload / Service** menu includes `myservice`:
 
 
 ```
 {
-...
-labels: {
-compute.googleapis.com/resource_name: "mycluster1"
-**k8s-pod/app: "myservice"**
-k8s-pod/pod-template-hash: "5ffcd94fdd"
-}
-logName: "projects/my-project/logs/stdout"
-resource: {
-labels: {6}
-type: "k8s_container"
-}
-...
-}
-```
-
-
-- 
-
-You have log data with labels for an [App Hub](/app-hub/docs/overview)
-service or workload. These labels are of the form `apphub.workload.id` or
-`apphub.service.id`. In your log entry, they are shown in the `apphub`
-entry. For example, a log entry might contain something like the
-following:
-
-
-```
-apphub: {
-application: {3}
-workload: {
-criticalityType: "MEDIUM"
-environmentType: "STAGING"
-**id: "my-workload-id"**
+"labels": {
+"compute.googleapis.com/resource_name": "mycluster1",
+"k8s-pod/app": "myservice",
+"k8s-pod/pod-template-hash": "5ffcd94fdd"
+},
+"logName": "projects/my-project/logs/stdout",
+"resource": {
+"labels": {
+"cluster_name": "mycluster1",
+"container_name": "mycontainer",
+"namespace_name": "default",
+"project_id": "my-project"
+},
+"type": "k8s_container"
 }
 }
 ```
@@ -856,53 +748,32 @@ environmentType: "STAGING"
 
 - 
 
-You filter your log data by the resource type of
-[**Audited Resource**](/logging/docs/api/v2/resource-list#tag_audited_resource).
-The values in the `resource.labels.service` label contribute to the
-entries in the **Workload / Service** dimension.
+You filter your log data by the
+[**Audited Resource**](/logging/docs/api/v2/resource-list#tag_audited_resource) resource type. The values in the
+`resource.labels.service` label contribute to the entries in the
+**Workload / Service** dimension.
 
 - 
 
-You have log data that contains the `resource.labels.namespace_name`
-or the `labels.service.name` label.
+Your log data contains `resource.labels.namespace_name`, `labels.service`,
+or `labels."service.name"`.
 
-- 
-
-The **Application** dimension is shown when
-your log data contains an [App Hub](/app-hub/docs/overview) application ID label,
-which is of the form `apphub.application.id`. In your log entry,
-this label is shown in the `apphub` entry:
-
-
-```
-apphub: {
-application: {
-container: "projects/my-project"
-**id: "my-app"**
-location: "my-app-location"
-}
-workload: {3}
-}
-```
-
-
-Other dimensions, like **Project ID**, are listed based on your
-selections. For example, the **Project ID** dimension is listed when your
-query restricts the log entries to those whose resource type is
-**Kubernetes Container**, or when you've
-selected [a log view](#refine_scope).
+Other dimensions, such as **Project ID**, appear based on your selections.
+For example, **Project ID** appears when you search a log scope or
+[log views](#refine_scope). It also appears when you filter to a single
+resource type that defines a `project_id` label.
 
 ### Refine your query
 
 To refine your query, select a value from the **Fields** pane. For example,
-if you select **Error** in the **Severity** heading, then the
-query pane is updated to include `severity=ERROR`.
+if you select **Error** under **Severity**, then the **Query** pane updates
+to include `severity=ERROR`.
 
-To remove a selection, click the **Clear** button.
+To remove a selection, click its **X** close button.
 
-### Add fields to the **Fields** pane
+### Add fields to the Fields pane
 
-You can add certain [`LogEntry`](/logging/docs/reference/v2/rest/v2/LogEntry) key-value pairs to the **Logs field**
+You can add certain [`LogEntry`](/logging/docs/reference/v2/rest/v2/LogEntry) key-value pairs to the **Fields**
 pane from the log entries populated in the **Query results** pane. For example,
 if you frequently filter by the value of the `jsonPayload.message` field, then
 add it to the **Fields** pane.
@@ -911,49 +782,49 @@ To add a field to the **Fields** pane, do the following:
 
 - 
 
-Select a log entry and click *chevron_right* **Expand**.
+Select a log entry and
+click *chevron_right* **Expand this log entry**.
 
 - 
 
-Find the field that you want to add to the panel, select the value, and in
-the menu, select **Pin to Fields pane**.
+Find the field that you want to add to the pane, select its value, and then
+select **Pin to Fields pane** from the menu.
 
 The custom field appears in the **Fields** pane as a list of
 key-value pairs.
 
-If the **Pin to Fields pane** entry isn't listed in the menu, then you can't
-add the field to the **Fields** pane. For example, you can't add the
-`insertID` field to the **Fields** pane.
+If the **Pin to Fields pane** option isn't listed in the menu, then you
+can't add the field to the **Fields** pane. For example, you can't add the
+`insertId` field to the **Fields** pane.
 
-To remove a custom field from the **Fields** pane, click **Remove** next to
-the field.
+To unpin a custom field from the **Fields** pane, hold the pointer over the
+field in the **Pinned** section, and then click
+*push_pin* **Unpin field**.
 
-Note that the following types of fields can't be added to the **Fields**
-pane:
+You can't pin the following fields to the **Fields** pane:
 
-- Fields related to time; for example, `receiveTimestamp` and
-`protoPayload.startTime`.
-
-- Fields with high cardinality; for example, `insertId` and
-`protoPayload.latency`.
+- Fields formatted as timestamps or durations.
 
 - Fields with array indexes in their path; for example,
 `protoPayload.authorizationInfo[0].resource`.
 
+- Empty values, already-pinned fields, and system-reserved fields (`timestamp`,
+`receiveTimestamp`, `insertId`, `trace`, `protoPayload.startTime`,
+`protoPayload.endTime`, `protoPayload.cost`, and `protoPayload.latency`).
+
 ## Timeline
 
-With the **Timeline** pane, you can visualize the distribution of log entries
-over time. The timeline regenerates when you run a query, making it easier to
-see trends in your log entries and troubleshoot problems.
+Use the **Timeline** pane to visualize the distribution of log entries over
+time. The timeline regenerates when you run a query, making it easier to see
+trends in your log entries and troubleshoot problems.
 
-The **Timeline** pane shows
-exact counts of log entries received in a time interval unless the query volume
-is too large to complete within the latency target without sampling. When
-sampling is required, Logging estimates the counts by taking
-samples of your log data and displays an indicator next to the **Timeline**
-title. Estimates from samples are accurate for log data that has consistent
-patterns; however, sampling can miss rare events and overestimate counts when
-log data is bursty.
+The **Timeline** pane shows exact counts of log entries per time interval
+unless sampling is required to meet the latency target. When sampling is
+required, Logging estimates the counts by taking samples of
+your log data and displays an **Estimated** chip next to the **Timeline**
+title. Click **Estimated** for details about sampled counts. Sampled estimates
+are accurate for log data with consistent patterns; however, sampling can miss
+rare events and overestimate bursty log data.
 
 To hide the **Timeline** pane, click keyboard_capslock 
 **Collapse timeline**. To show a collapsed **Timeline** pane, click the
@@ -963,17 +834,19 @@ To hide the **Timeline** pane, click keyboard_capslock
 
 ### Timeline features
 
+The **Timeline** pane includes the following features:
+
 - 
 
 **Timeline bars**: Each timeline bar represents a time range and displays a
-three-color breakdown of the log-severity levels captured in that range:
+three-color breakdown of the severity levels captured in that range:
 
-- Blue: Low severities, which are **Default**, **Debug**, **Info**,
-and **Notice**.
+- Blue: low severities, which are **Default**, **Debug**, **Info**, and
+**Notice**.
 
-- Yellow: Medium severity, which is **Warning**.
+- Yellow: medium severity, which is **Warning**.
 
-- Red: High severities, which are **Error**, **Critical**, **Alert**, and
+- Red: high severities, which are **Error**, **Critical**, **Alert**, and
 **Emergency**.
 
 When you hold the pointer over a bar in the **Timeline** pane, a summary
@@ -988,9 +861,9 @@ options, see
 
 - 
 
-**Time range**: The timeline's time axis shows the time range of the
-log entries represented by the histogram bars and helps orient you to the
-log entries you're viewing within the larger time range of your query.
+**Time range**: The time axis shows the time range of the timeline bars. It
+orients you to the entries you're viewing within the larger time range of
+your query.
 
 ### Analyze log entries using time controls
 
@@ -1004,90 +877,83 @@ the Logs Explorer:
 
 - 
 
-**Time handles**: Drag the timeline's handles to adjust the selected time
+**Adjust time handles**: Drag the timeline handles to adjust the selected time
 range, and then click **Run query**.
 
 - 
 
 **Slide the timeline forward and backward**: Click
-*chevron_right* **Forward**
-to slide the timeline to a later time. Click
-*chevron_left* **Backward**
-to slide the timeline to an earlier time.
+*chevron_right* **Forward** to shift the timeline later, or click
+*chevron_left* **Backward** to shift it earlier. Clicking **Forward**
+or **Backward** reruns the query after a 2-second countdown.
 
 - 
 
-**Zoom in and out**: Click
-*zoom_out* **Zoom out**
-to broaden the data shown in the timeline. Click
-*zoom_in* **Zoom in**
-to narrow the data shown in the timeline.
+**Zoom in and out**: Click *zoom_out* **Zoom out** to broaden the
+time range, or click *zoom_in* **Zoom in** to narrow it. Clicking
+**Zoom out** or **Zoom in** reruns the query after a 2-second countdown.
 
 - 
 
-**Hide timeline**: Click keyboard_capslock **Collapse timeline** to
-hide the timeline.
+**Hide timeline**: To hide the timeline, click keyboard_capslock 
+**Collapse timeline**.
 
-Timeline modifications are restricted to the past 30 days, ending at the
-current time. Time controls are disabled if your query expression already
-contains `timestamp` filters.
+You can't pan **Backward** earlier than 30 days ago, though **Zoom out** and
+**Forward** remain enabled. Time controls are disabled if your query expression
+already contains `timestamp` filters.
 
 #### Scroll or zoom to time
 
-In addition to the time controls described in
-[Adjust time controls](#quick-time-controls), the **Timeline** pane provides the
-**Scroll to time** and **Zoom to time** features to give you finer control over
-the timeline and the data displayed in other panes in the Logs Explorer.
-If a particular bar in the timeline interests you based on its relative size or
-severity levels, you can use these features to adjust the log entries displayed
-in the Logs Explorer.
+In addition to [Adjust time controls](#quick-time-controls), the **Timeline**
+pane includes **Scroll to time** and **Zoom to time**. If a timeline bar's size
+or severity levels interest you, use these features to adjust the displayed log
+entries.
 
-You can use the **Scroll to time** feature to browse your log entries without
-changing the values in the **Timeline** and **Fields** panes. When you click
-**Scroll to time**, the following happens:
+You can use **Scroll to time** to browse your log entries without changing the
+values in the **Timeline** and **Fields** panes. **Scroll to time** remains
+enabled even if your query expression contains `timestamp` filters. When you
+click **Scroll to time**, the following happens:
 
 - 
 
 The log entries displayed in the **Query results** pane adjust
 according to the time range captured by the selected timeline bar.
 
-The query isn't run, but a partial reload of the data might occur to ensure
-you're seeing log entries in the **Query results** pane that correspond with
-the selected timeline bar's time range.
+The Logs Explorer doesn't rerun the query. However, a partial reload might
+update the **Query results** pane to match that time range.
 
 - 
 
-The console URL updates to contain the `timestamp` of the most recent log
-entry captured by the time range of the selected timeline bar.
+The console URL updates the `cursorTimestamp` parameter to the end timestamp
+of the selected timeline bar.
 
 To use the **Scroll to time** feature, do the following:
 
 - 
 
 Hold the pointer over a bar in the timeline.
-A summary pane with information about the log entries for that time range
-appears.
+A summary pane appears with information about the log entries for that time
+range.
 
-Optional: Click the bar to lock the summary pane in place.
+Optional: To lock the summary pane in place, click the bar.
 
 - 
 
 In the summary pane, click **Scroll to time**.
 
-The **Zoom to time** feature is similar to **Scroll to time**, but it runs a
-query on your log entries based on the time range captured by the selected
-timeline bar. **Zoom to time** is disabled if your query expression already
-contains `timestamp` filters. When you click **Zoom to time**, the following
-happens:
+**Zoom to time** works like **Scroll to time**, except it reruns your query for
+the time range captured by the selected timeline bar. **Zoom to time** is
+disabled if your query expression already contains `timestamp` filters. When
+you click **Zoom to time**, the following happens:
 
 - The log entries displayed in the **Query results** pane reload and
 narrow according to the time-range restriction of the selected timeline
 bar.
 
-- The console URL updates to contain the `timestamp` of the most recent log
-entry captured by the time range of the selected timeline bar.
+- The console URL updates the `startTime` and `endTime` parameters to match the
+time range of the selected timeline bar.
 
-- The timeline updates to show only log entries with a `timestamp` value in
+- The timeline updates to show only log entries whose `timestamp` value is in
 the time range of the selected timeline bar.
 
 - The data in the **Fields** pane adjusts according to the time range
@@ -1098,10 +964,10 @@ To use the **Zoom to time** feature, do the following:
 - 
 
 Hold the pointer over a bar in the timeline.
-A summary pane with information about the log entries for that time range
-appears.
+A summary pane appears with information about the log entries for that time
+range.
 
-Optional: Click the bar to lock the summary pane in place.
+Optional: To lock the summary pane in place, click the bar.
 
 - 
 
@@ -1109,24 +975,28 @@ In the summary pane, click **Zoom to time**.
 
 ## View your query results
 
-The **Query results** pane displays the result of your query. This pane also
+The **Query results** pane displays the results of your query. This pane also
 includes features that help you troubleshoot your applications. For example,
-you can view more details for each log entry, and search for patterns and
+you can view more details for each log entry and search for patterns and
 strings in your log entries.
 
-### Highlight search terms, monitor and download your log entries
+### Toolbar actions
 
-There are various options to analyze your log entries by selecting the
-**Actions** menu of the **Query results** toolbar:
+On the **Query results** toolbar, you can perform additional actions using
+these controls:
 
-- ink_highlighter **Highlight in results**: Enter text to be
-highlighted in your query results.
+- 
 
-- *call_merge* **Create sink**: Create a log sink that auto-populates
-the sink's inclusion filter with the current query expression.
+**Actions** menu:
 
-- *download* **Download**: Download your log entries in CSV or
-JSON format. For more information, see [Download log entries](#download_logs).
+- ink_highlighter **Highlight in results**: Enter text to highlight
+in your query results.
+
+- *call_merge* **Create sink**: Create a log sink whose inclusion
+filter automatically populates with the current query expression.
+
+- *download* **Download**: Download your log entries in JSON or CSV
+format. For more information, see [Download log entries](#download_logs).
 
 #### Download log entries
 
@@ -1180,10 +1050,10 @@ For more information about granting roles, see [Manage access to projects, folde
 
 
 
-This role contains the `logging.logEntries.download` permission.
-You can also grant a role that contains the
-`logging.logEntries.list` permission, which lets
-a principal view and download log entries.
+This role contains the `logging.logEntries.download` permission. If
+you have an IAM role that includes the
+`logging.logEntries.list` permission, then you can download
+log entries.
 
 
 
@@ -1207,81 +1077,38 @@ To download your log entries, do the following:
 
 - 
 
-In the **Actions** menu of the **Query results** pane, click **Download**.
+On the **Query results** toolbar, click **Actions**, and then select
+*download* **Download**.
 
 - 
 
-In the **Download logs** dialog, select CSV or JSON format, and then
-click **Download**.
+In the **Download logs** dialog, configure **Maximum log entries** (defaults
+to `500`, up to 10,000) and select **JSON** (default)
+or **CSV**.
 
 - 
 
-Select what to do with the log entries. You have the following options:
+Click one of the following options:
 
-- Download the data to your computer.
+- **Download**: Downloads the log entries to your computer.
 
-- Download the data to Google Drive.
-
-- View the data in a new tab.
-
-When you save a CSV and select Google Drive, you can open the file in
-Google Sheets.
+- **View in New Tab**: Opens the formatted log entries in a new browser tab.
 
 For troubleshooting information, see
 [Download of log entries fails](#download-fails).
 
-### Investigate a log entry by using Gemini Cloud Assist
-
-You can use Gemini Cloud Assist to convert a log entry into
-natural language. For example, for an audit log,
-Gemini Cloud Assist displays a summary, information about who
-initiated the action, the action they attempted, whether the action was allowed,
-and when the action was performed. For a log entry with a severity of at least
-`ERROR`, Gemini Cloud Assist might summarize the issue, provide
-a list of potential causes, and suggest remediation steps.
-
-To have Gemini Cloud Assist generate a summary of a log entry,
-do the following:
-
-- 
-
-Select the log entry you want to summarize, and click
-*chevron_right* **Expand**.
-
-- 
-
-In the toolbar for the log entry, click
-**Investigate log**.
-
-Cloud Logging sends the text of the log entry to
-Gemini Cloud Assist with a prompt to summarize the
-contents of the log entry.
-Gemini Cloud Assist responds with a generated summary in the
-**Cloud Assist** pane. The summary is based only on the
-text of the log entry without any additional context.
-
-For more information about using Gemini Cloud Assist investigations,
-see the following documents:
-
-- [Troubleshoot issues with Gemini Cloud Assist investigations](/cloud-assist/investigations)
-
-- [Create a Gemini Cloud Assist investigation](/cloud-assist/create-investigation)
-
-- [Manage Gemini Cloud Assist investigations](/cloud-assist/manage-investigations)
-
-- [Summarize log entries with Gemini assistance](/logging/docs/view/summarize-log-entries-gemini)
-
 ### View or hide log entries that match a field
 
-You can view or hide log entries that match a field in a log entry, which lets
-you focus on entries that contain the same field content.
+You can view or hide log entries that match a specific field so you can focus
+on entries with the same content.
 
 To view or hide log entries that match a specific field in a log entry, do the
 following:
 
 - 
 
-Select a log entry and click *chevron_right* **Expand**.
+Select a log entry and
+click *chevron_right* **Expand this log entry**.
 
 - 
 
@@ -1292,94 +1119,103 @@ which is a `serviceName`.
 
 From the menu, select **Show matching entries** or **Hide matching entries**.
 
-The query updates with a query that shows or hides similar entries, and the
-**Query results** reload with new results.
+The query updates to show or hide similar entries, and the
+**Query results** pane reloads.
 
 ### Pin log entries
 
 After you run a query, you can highlight a log entry by pinning it. The pinned
 log entry stays centered in the **Query results** pane. If you run a new query
-and the pinned log entry isn't included, then you are prompted to unpin the log
+and the pinned log entry isn't included, then you're prompted to unpin the log
 entry.
 
 To pin a log entry, do the following:
 
 - Hold the pointer over the log entry that you want to pin.
 
-- Click *push_pin* **Pin**.
+- Click *push_pin* **Pin this log entry**.
 
-After you pin a log entry, its background is darkened, and a
-*push_pin* **Pin** icon is shown. A pin icon
-also appears on the **Timeline** pane based on the pinned log entry's
-`timestamp`.
+After you pin a log entry, its background darkens, and
+*push_pin* **Unpin or scroll to pinned log entry** stays visible on
+the entry. A pin icon also appears on the **Timeline** pane at the pinned log
+entry's `timestamp`.
 
-To unpin a log entry, click the pin icon again.
+To unpin a log entry, click *push_pin* **Unpin or scroll to pinned
+log entry** on the pinned log entry, and then select **Unpin**.
 
 #### Show log entries that match the resource of a pinned log entry
 
-After you pin a log entry, you can run a new query that displays log entries
-that match the resource type or resource labels of the pinned log.
+From any pinnable log entry, you can pin the entry and rerun your query to view
+entries matching its resource, trace, or all entries.
 
-To pin a log entry and display log entries that match the same resource type or
-resource labels, do the following:
-
-- 
-
-Click *arrow_drop_down* **Down arrow**
-next to the pinned log to expand the pin menu.
+To pin a log entry and filter by its context, do the following:
 
 - 
 
-Make a selection from the pin menu:
+Hold the pointer over the log entry, and click
+*arrow_drop_down* **Pin and show in context**.
 
 - 
 
-To rerun the query with the same
-[`resource.type`](/logging/docs/reference/v2/rest/v2/LogEntry) as the
-pinned log, select **Same resource.type**.
-
-For example, suppose you pin a log entry with a `resource.type` of
-`k8s_node`. If you select **Same resource.type**, then the query is
-rerun to display all log entries with `resource.type="k8s_node"`.
+Select an option from the **Pin and show in context** menu:
 
 - 
 
-To rerun the query with the same
-[`resource.labels`](/logging/docs/reference/v2/rest/v2/LogEntry) as the
-pinned log, select **Same resource.labels**.
+**Show entries from this *RESOURCE_TYPE***: Pins the log entry
+and reruns the query with the entry's [`resource.type`](/logging/docs/reference/v2/rest/v2/LogEntry) and
+[`resource.labels`](/logging/docs/reference/v2/rest/v2/LogEntry).
 
-- To clear the query and show all log entries, select **Show all**.
+For example, suppose you select a `k8s_container` log entry. If you choose
+**Show entries from this Kubernetes Container**, then the query reruns with
+that container's `resource.type` and `resource.labels`.
 
-#### View a pinned log entry in the **Timeline**
+- 
 
-You can use the **Timeline** to highlight, scroll to, and further examine
+**Show entries from all *RESOURCE_TYPES***: Pins the log entry
+and reruns the query with the entry's [`resource.type`](/logging/docs/reference/v2/rest/v2/LogEntry).
+
+For example, suppose you select a `k8s_container` log entry. If you choose
+**Show entries from all Kubernetes Containers**, then the query reruns for
+`resource.type="k8s_container"`.
+
+For log entries with a `global` resource type, a single
+**Show all global entries** option replaces the resource type and label
+options.
+
+- **Show all entries**: Pins the log entry, clears the query filter, and
+displays all log entries.
+
+#### View a pinned log entry in the Timeline
+
+You can use the **Timeline** pane to highlight, scroll to, and further examine
 a pinned log entry.
 
-Using the **Timeline**, click *push_pin* **Pin**,
+In the **Timeline** pane, click *push_pin* **Pinned log options**,
 and then choose from the following menu options:
 
-- **Scroll to log entry**: Bring the log entry into the current
-**Query results** pane and view the pinned log entry in the
-context of nearby log entries.
+- **Scroll to log entry**: Scrolls the **Query results** pane to the pinned log
+entry to view it in the context of nearby entries.
 
-- **Zoom to log entry**: Narrow the time range that the
-**Timeline** pane displays and refine your query to isolate the
-log entries near the pinned log.
+- **Zoom to log entry**: Narrows the **Timeline** time range and refines your
+query to isolate log entries near the pinned entry.
 
-- **Unpin**: Unpin a log entry.
+- **Unpin**: Unpins the log entry.
 
 ### Copy a link to a log entry
 
-To share a link to a log, expand a log entry, and then select
-*content_copy* **Copy**. You can choose to copy a log in JSON, or a
-link to the log. The link is copied to your clipboard. You can send the link to
-users who have access to the Google Cloud Dedicated project. When a user pastes the
-link into a browser or selects it, Logging pins the log entry in
-their **Query results** pane.
+To share a link to a log entry, expand the entry, click
+*content_copy* **Copy**, and then select **Copy link**. You can also
+select **Copy as JSON** to copy the log entry in JSON format.
+
+The link is copied to your clipboard, and you can send it to colleagues who
+have access to the Google Cloud Dedicated project. When you open the link, the
+Logs Explorer automatically queries log data by the values of the
+entry's `timestamp` and `insertId` fields, and then displays the entry in
+the **Query results** pane.
 
 ## Example Logs Explorer queries
 
-For suggested queries, arranged by Google Cloud Dedicated product and use case, see
+For suggested queries organized by Google Cloud Dedicated product and use case, see
 [Sample queries using the Logs Explorer](/logging/docs/view/query-library).
 For example, you can run
 [Kubernetes-related queries](/logging/docs/view/query-library#kubernetes-filters) to find
@@ -1388,65 +1224,71 @@ Google Kubernetes Engine log entries.
 ## View Compute Engine log entries
 
 For certain Compute Engine resource types, such as `gce_instance` and
-`gce_network`, you see the resource name with the resource ID as subtext in
-several places in the Logs Explorer. For example, for the `gce_instance`
-resource type, you see the VM name alongside the VM ID. The resource names help
-you identify the correct resource ID, on which you can build queries.
+`gce_network`, the Logs Explorer displays resource names alongside or in
+place of resource IDs. For example, for a `gce_instance` resource, you might
+see the VM name with or instead of the VM ID. These resource names help you
+identify resources when building queries and reviewing results.
 
-You might see Compute Engine resource names in the following places:
+Where Compute Engine resource names appear depends on the resource type
+and query:
 
-- [**Query** pane filter menus](#query-builder): Compute Engine
-resource types show resource names, with their corresponding resource IDs as
-subtext.
+- [**Query** pane resource filter menu](#query-builder): In the **All
+resources** filter menu, supported Compute Engine resource types show
+resource names with their corresponding resource IDs as subtext.
 
-- [Fields](#logs-field-panel): Compute Engine resource types
-show the resource name, rather than the resource ID, in the field dimensions.
+- [**Fields** pane](#logs-field-panel): Field dimensions show resource names
+instead of resource IDs only when your query filters to a single supported
+Compute Engine resource type. This mapping excludes
+`gce_instance_group`, `gce_subnetwork`, `gce_ssl_certificate`,
+`gce_instance_group_manager`, and `gce_instance_template`.
 
-- [Query results](#query-results): For Compute Engine VM instance
-log entries, the
-`resource.labels` field shows metadata with the corresponding resource name.
+- [**Query results** pane](#query-results): Available only for `gce_instance`
+VM instance log entries. The `resource.labels` field shows metadata with the
+corresponding VM name.
 
-- [Summary fields](#add_summary_fields): For Compute Engine VM instance
-log entries, the chip shows the resource name instead of the resource ID.
+- [Summary fields](#add_summary_fields): Available only for `gce_instance` VM
+instance log entries. The summary chip shows the VM name instead of the VM
+ID.
 
 ## Troubleshoot logging issues
 
 This section provides instructions for troubleshooting common issues when
 using the Logs Explorer.
 
-If you're experiencing issues when trying to view log entries in sink
-destinations, see [Troubleshoot routing and sinks](/logging/docs/export/troubleshoot).
+For information about troubleshooting log entries in sink destinations, see
+[Troubleshoot routing and sinks](/logging/docs/export/troubleshoot).
 
-### The all resources and all log name menus are disabled
+### Some toolbar menus are disabled
 
-You open the Logs Explorer page, and the **All resources** and
+You open the **Logs Explorer** page, and the **All resources** and
 **All log names** menus are disabled.
 
-This is expected behavior when the Logs Explorer page is searching
+This is expected behavior when the **Logs Explorer** page is searching
 a log view that contains a [flexible filter](/logging/docs/logs-views#view-filter).
 These filters use an extended set of
-[Logging query language](/logging/docs/view/logging-query-language) such as disjunctive clauses.
+[Logging query language](/logging/docs/view/logging-query-language), such as disjunctive clauses.
 
 ### Download of logs fails
 
-You are using the Logs Explorer and click
+You're using the Logs Explorer and click
 *download* **Download**.
-The command starts but then fails to complete or reports an error.
+The command starts, but then it fails to complete or reports an error.
 
-To resolve this issue, reduce the time it takes for the command to execute
+To resolve this issue, reduce the time it takes for the command to run
 by trying the following:
 
 - In the **Download logs** dialog, reduce the value of **Maximum log entries**.
 
 - Reduce the time period over which logs are queried.
 
-- In the query results toolbar, click **Hide similar entries** before you
-begin the download.
+- If an inline pattern banner appears above your log entries in the
+**Query results** pane, click **Hide similar entries** before you begin the
+download.
 
 ### Can't find console logs for a VM instance
 
-Logs written to the console of a Compute Engine instance might not be available in the Logs Explorer.
-To view these logs, do the following:
+Logs written to the console of a Compute Engine instance might not be
+available in the Logs Explorer. To view these logs, do the following:
 
 - 
 
@@ -1466,9 +1308,8 @@ Select the instance, and then select **Serial port 1 (console)** in the
 ### Get Google Cloud Dedicated project or organization ID
 
 To get a Google Cloud Dedicated project or organization ID from anywhere in the
-Google Cloud Dedicated console, expand the list of Google Cloud Dedicated projects from the
-Google Cloud Dedicated project and organization selector and find the
-Google Cloud Dedicated project ID in the **ID** column.
+Google Cloud Dedicated console, expand the list of Google Cloud Dedicated projects from the resource
+selector and find the Google Cloud Dedicated project ID in the **ID** column.
 
 ### Can't see log entries
 
@@ -1476,16 +1317,15 @@ If you don't see any log entries, check the following:
 
 - 
 
-Verify that the correct Google Cloud Dedicated project is selected.
+Verify that you selected the correct Google Cloud Dedicated project.
 
 - 
 
-Verify that your Google Cloud Dedicated project is using resources that generate
-logs and that there
-is activity on those resources. Even if the Google Cloud Dedicated project is
-new, it should have audit logs recording the fact that it was created.
-For information about how to verify that
-you're using a resource that generates logs, see
+Verify that your Google Cloud Dedicated project uses resources that generate
+logs and has activity on those resources. Even a newly created
+Google Cloud Dedicated project has audit logs recording its creation. For
+information about verifying that you're using a resource that generates
+logs, see
 [Mapping services to resource types](/logging/docs/api/v2/resource-list#resource-mappings).
 
 - 
@@ -1501,61 +1341,69 @@ to ensure that the logs you're looking for aren't accidentally excluded.
 - 
 
 Ensure that you have permission to view the log entries in the projects and
-log views referenced by setting of the **Refine scope** menu.
-For information about how to adjust the scope of your search, see
+log views referenced by the **Refine scope** menu. For information about
+adjusting the scope of your search, see
 [Refine scope](/logging/docs/view/logs-explorer-interface#refine_scope).
 
-### My query is correct but I still don't see log entries
+### My query is correct, but I still don't see log entries
+
+If your query is correct but returns no entries, consider the following causes:
 
 - 
 
 You can't see log entries that are older than the Logging
 retention period. See
 [Log retention periods](/logging/quotas#logs_retention_periods) for the
-logs retention period in effect.
+retention period in effect.
 
 - 
 
-During periods of heavy load, there could be delays in sending logs to
+During periods of heavy load, delays might occur in sending logs to
 Logging or in receiving and displaying the logs.
 
 - 
 
 The Logs Explorer doesn't show log entries that have timestamps in the
-future until the current time has "caught up" with them. This is an unusual
+future until the current time catches up with them. This is an unusual
 situation, probably caused by a time skew in the application sending the
 logs.
 
 - 
 
 The query scope was set too large and couldn't complete within a reasonable
-amount of time. You might see this as "deadline expired before
-operation could complete". Try making your query more specific or reducing
-the time range.
+amount of time. You might see the error message
+`deadline expired before operation could complete`. Try making your query
+more specific or reducing the time range.
 
 ### Query returns an error
 
-If you issue a query over a resource without specifying a bucket, then
-Cloud Logging uses the history of the sinks in the Google Cloud Dedicated project to
-determine where entries might have been written for that resource. If
-Cloud Logging identifies more than 200 buckets where entries
-might have been written, then the query fails with the message
-`Error: Invalid query`.
+If you query a project, folder, or organization—or a log scope
+containing them—without specifying log views, then Logging
+checks the sink-routing history. If Logging
+identifies more than 200 log views where log entries might
+have been written, then the query fails with the following message:
 
-To resolve this issue, refine the scope of your query to a subset of the
-storage. For more information, see
+`Request included NUM_VIEWS log views, which exceeds
+the maximum of 200. Please change the scope to reduce the
+number of log views requested.`
+
+In this message, ` NUM_VIEWS ` is the number of log views
+included in your query.
+
+To resolve this issue, refine the scope of your query to specific log views. For
+more information, see
 [Refine scope](/logging/docs/view/logs-explorer-interface#refine_scope).
 
 ### Query results time range doesn't match query
 
-The logs data you see in the **Query results** and **Fields** pane adjusts
-according to the time range captured by the histogram timeline. You adjust the
-histogram timeline using the histogram's time controls or the
+The log data in the **Query results** and **Fields** panes adjusts to match
+the time range captured by the **Timeline** pane. You adjust the **Timeline**
+pane using the timeline controls or the
 [time-range selector](/logging/docs/view/building-queries#time-range).
-Adjusting these time controls doesn't alter
-the query expression in the **Query** pane.
+Adjusting these time controls doesn't alter the query expression in the
+**Query** pane.
 
-When you have a query with a timestamp, the time-range selector is disabled.
-The query uses the timestamp expression as its time-range restriction.
-If a query doesn't use a timestamp expression, then the query uses the
-time-range selector as its time-range restriction.
+When your query contains a `timestamp` expression, the time-range selector is
+disabled. The query uses the `timestamp` expression as its time-range
+restriction. If a query doesn't use a `timestamp` expression, then the query
+uses the time-range selector as its time-range restriction.

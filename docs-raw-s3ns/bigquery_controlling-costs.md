@@ -1,7 +1,7 @@
 # Estimate and control costs
 
 Source: https://documentation.s3ns.fr/bigquery/docs/controlling-costs
-Last updated: 2026-12-14
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -184,16 +184,14 @@ Guides
 
 
 
-This page describes best practices for estimating and controlling costs in BigQuery.
-
-The primary costs in BigQuery are compute, used for query processing,
-and storage, for data that is stored in BigQuery.
-BigQuery offers two types of pricing models for query processing,
-[on-demand](https://documentation.s3ns.fr/bigquery/pricing#on_demand_pricing) and [capacity-based](https://documentation.s3ns.fr/bigquery/pricing#capacity_compute_analysis_pricing) pricing. Each model offers different
-best practices for cost control. For
-[data stored in BigQuery](https://documentation.s3ns.fr/bigquery/pricing#storage), costs
-depend on the [storage billing model](/bigquery/docs/datasets-intro#dataset_storage_billing_models)
-configured for each dataset.
+Estimating and controlling BigQuery costs helps you manage spend
+across query processing ([on-demand](https://documentation.s3ns.fr/bigquery/pricing#on_demand_pricing)
+and
+[capacity-based](https://documentation.s3ns.fr/bigquery/pricing#capacity_compute_analysis_pricing)
+pricing) and
+[storage](/bigquery/docs/datasets-intro#dataset_storage_billing_models).
+This document covers best practices for reducing query, workload, and
+storage costs, as well as troubleshooting unexpected charges.
 
 ## Understand compute pricing for BigQuery
 

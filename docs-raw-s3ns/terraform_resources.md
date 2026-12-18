@@ -65,9 +65,9 @@ Documentation
 
 [
 
-Developer tools
+Infrastructure as code
 
-](https://documentation.s3ns.fr/docs/costs-usage)
+](https://documentation.s3ns.fr/docs/iac)
 
 
 

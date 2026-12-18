@@ -1,7 +1,7 @@
 # Best practices on dependency management
 
 Source: https://berlin.devsitetest.how/docs/terraform/best-practices/dependency-management
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/terraform/tpc-differences) for more details.
 
@@ -66,9 +66,9 @@ Documentation
 
 [
 
-Developer tools
+Infrastructure as code
 
-](https://berlin.devsitetest.how/docs/costs-usage)
+](https://berlin.devsitetest.how/docs/iac)
 
 
 
@@ -145,8 +145,10 @@ Guides
 
 
 
-This document provides recommendations for expressing dependencies between
-resources in your Terraform configuration.
+Terraform dependencies control the order in which Google Cloud Dedicated in Germany resources are
+created, updated, and replaced. Managing these dependencies with implicit
+references and explicit `depends_on` meta-arguments helps you prevent race
+conditions and avoid provisioning errors from uncreated upstream resources.
 
 ## Favor implicit dependencies over explicit dependencies 
 

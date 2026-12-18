@@ -1775,7 +1775,7 @@ series . [ resource ](https://documentation.s3ns.fr/ruby/docs/reference/google-c
 point = Google :: Cloud :: [ Monitoring ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-monitoring/latest/Google-Cloud-Monitoring.html) :: [ V3 ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-monitoring-v3/latest/Google-Cloud-Monitoring-V3.html) :: Point . new 
 point . value = Google :: Cloud :: [ Monitoring ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-monitoring/latest/Google-Cloud-Monitoring.html) :: [ V3 ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-monitoring-v3/latest/Google-Cloud-Monitoring-V3.html) :: TypedValue . new double_value : 3 . 14 
 now = Time . now 
-end_time = Google :: Protobuf :: [ Timestamp ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-secret_manager-v1beta1/latest/Google-Protobuf-Timestamp.html) . new seconds : now . to_i , nanos : now . nsec 
+end_time = Google :: Protobuf :: [ Timestamp ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-build-v2/latest/Google-Protobuf-Timestamp.html) . new seconds : now . to_i , nanos : now . nsec 
 point . interval = Google :: Cloud :: [ Monitoring ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-monitoring/latest/Google-Cloud-Monitoring.html) :: [ V3 ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-monitoring-v3/latest/Google-Cloud-Monitoring-V3.html) :: TimeInterval . new end_time : end_time 
 series . [ points ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-monitoring-v3/latest/Google-Cloud-Monitoring-V3-TimeSeries.html) point 
 

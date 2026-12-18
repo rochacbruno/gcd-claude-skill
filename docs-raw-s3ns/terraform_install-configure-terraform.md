@@ -66,9 +66,9 @@ Documentation
 
 [
 
-Developer tools
+Infrastructure as code
 
-](https://documentation.s3ns.fr/docs/costs-usage)
+](https://documentation.s3ns.fr/docs/iac)
 
 
 
@@ -291,7 +291,7 @@ Terraform.
 
 
 
-## What's next
+## What's next 
 
 - Work through the
 [Terraform for Cloud de Confiance quickstart](/docs/terraform/create-vm-instance)

@@ -1,7 +1,7 @@
 # Troubleshoot quota and limit errors
 
 Source: https://documentation.s3ns.fr/bigquery/docs/troubleshoot-quotas
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -936,8 +936,7 @@ In the log entry, you can find the method name under the property protoPayload.m
 ```
 
 
-For more information, see [BigQuery audit logs
-overview](/bigquery/docs/reference/auditlogs).
+For more information, see [Audit data access](/bigquery/docs/audit-data-access).
 
 #### Resolution
 
@@ -1814,8 +1813,7 @@ AND destination_table . table_id = "my_table"
 ```
 
 
-For more information, see [BigQuery audit logs
-overview](/bigquery/docs/reference/auditlogs).
+For more information, see [Audit data access](/bigquery/docs/audit-data-access).
 
 #### Resolution
 

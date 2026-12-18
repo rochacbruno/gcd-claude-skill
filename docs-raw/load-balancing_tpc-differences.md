@@ -1,7 +1,7 @@
 # Cloud Load Balancing in Google Cloud Dedicated versus Google Cloud
 
 Source: https://berlin.devsitetest.how/load-balancing/docs/tpc-differences
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 - 
 
@@ -385,6 +385,7 @@ Google Cloud Dedicated in Germany:
 - Frontend and backend mTLS
 
 - Global SSL policies
+
 
 | 
 |

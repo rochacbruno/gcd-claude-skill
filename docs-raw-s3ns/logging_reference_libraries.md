@@ -1,7 +1,7 @@
 # Logging client libraries
 
 Source: https://documentation.s3ns.fr/logging/docs/reference/libraries
-Last updated: 2026-12-11
+Last updated: 2026-12-16
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/logging/docs/tpc-differences) for more details.
 
@@ -1336,7 +1336,7 @@ const text = 'Hello, world!' ;
 const metadata = { 
 resource : { type : 'global' }, 
 // See: https://cloud.google.com/logging/docs/reference/v2/rest/v2/LogEntry#logseverity 
-severity : 'INFO' , 
+severity : '[INFO](https://documentation.s3ns.fr/nodejs/docs/reference/logging-api/latest/logging-api/protos.google.logging.type.logseverity.html)' , 
 }; 
 
 // Prepares a log entry 

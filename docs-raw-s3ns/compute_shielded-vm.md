@@ -143,6 +143,19 @@ Shielded VM
 
 
 
+
+
+
+
+
+
+
+
+Compute 
+
+
+
+
 # Shielded VM documentation 
 
 

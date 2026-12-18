@@ -1,7 +1,7 @@
 # Cloud Load Balancing in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/load-balancing/docs/tpc-differences
-Last updated: 2026-12-10
+Last updated: 2026-12-17
 
 - 
 
@@ -385,6 +385,10 @@ Cloud de Confiance by S3NS:
 - Frontend and backend mTLS
 
 - Global SSL policies
+
+
+- Post-quantum key exchange in SSL policies
+
 
 | 
 |
