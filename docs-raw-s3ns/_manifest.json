@@ -205,7 +205,7 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 81598,
+    "size": 81600,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
@@ -233,7 +233,7 @@
   "/bigquery/docs/quickstarts/quickstart-client-libraries": {
     "title": "Query a public dataset with the BigQuery client libraries",
     "filename": "bigquery_quickstarts_quickstart-client-libraries.md",
-    "size": 42884,
+    "size": 42886,
     "url": "https://documentation.s3ns.fr/bigquery/docs/quickstarts/quickstart-client-libraries",
     "last_updated": "2026-12-10"
   },
@@ -247,7 +247,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 161820,
+    "size": 161824,
     "url": "https://documentation.s3ns.fr/bigquery/docs/tables",
     "last_updated": "2026-12-10"
   },
@@ -317,42 +317,42 @@
   "/compute/docs/disks/hyperdisks": {
     "title": "Google Cloud Hyperdisk overview",
     "filename": "compute_disks_hyperdisks.md",
-    "size": 35012,
+    "size": 35005,
     "url": "https://documentation.s3ns.fr/compute/docs/disks/hyperdisks",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-18"
   },
   "/compute/docs/gpus": {
     "title": "GPU machine types",
     "filename": "compute_gpus.md",
     "size": 47448,
     "url": "https://documentation.s3ns.fr/compute/docs/gpus",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-17"
   },
   "/compute/docs/instances/create-start-instance": {
     "title": "Create and start a Compute Engine instance",
     "filename": "compute_instances_create-start-instance.md",
     "size": 23746,
     "url": "https://documentation.s3ns.fr/compute/docs/instances/create-start-instance",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-17"
   },
   "/compute/docs/instances/ssh": {
     "title": "About SSH connections",
     "filename": "compute_instances_ssh.md",
     "size": 5404,
     "url": "https://documentation.s3ns.fr/compute/docs/instances/ssh",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-17"
   },
   "/compute/docs/reference/rest/v1": {
     "title": "Compute Engine API",
     "filename": "compute_reference_rest_v1.md",
-    "size": 526570,
+    "size": 526511,
     "url": "https://documentation.s3ns.fr/compute/docs/reference/rest/v1",
     "last_updated": "2026-10-28"
   },
   "/compute/docs/release-notes": {
     "title": "Compute Engine release notes",
     "filename": "compute_release-notes.md",
-    "size": 36668,
+    "size": 36666,
     "url": "https://documentation.s3ns.fr/compute/docs/release-notes",
     "last_updated": "2026-12-17"
   },
@@ -361,7 +361,7 @@
     "filename": "compute_tpc-differences.md",
     "size": 14783,
     "url": "https://documentation.s3ns.fr/compute/docs/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-17"
   },
   "/compute/shielded-vm/docs": {
     "title": "Shielded VM documentation",
@@ -408,9 +408,9 @@
   "/dns/docs/records": {
     "title": "Add, update, and delete records",
     "filename": "dns_records.md",
-    "size": 25802,
+    "size": 25970,
     "url": "https://documentation.s3ns.fr/dns/docs/records",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-18"
   },
   "/dns/docs/release-notes": {
     "title": "Cloud DNS release notes",
@@ -513,21 +513,21 @@
   "/docs/authentication/client-libraries": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_client-libraries.md",
-    "size": 13655,
+    "size": 13666,
     "url": "https://documentation.s3ns.fr/docs/authentication/client-libraries",
     "last_updated": "2026-12-17"
   },
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
-    "size": 13678,
+    "size": 13689,
     "url": "https://documentation.s3ns.fr/docs/authentication/external/externally-sourced-credentials",
     "last_updated": "2026-12-17"
   },
   "/docs/authentication/get-id-token": {
     "title": "Get an ID token",
     "filename": "authentication_get-id-token.md",
-    "size": 19330,
+    "size": 19294,
     "url": "https://documentation.s3ns.fr/docs/authentication/get-id-token",
     "last_updated": "2026-12-16"
   },
@@ -555,9 +555,9 @@
   "/docs/authentication/rest": {
     "title": "Authenticate with REST",
     "filename": "authentication_rest.md",
-    "size": 16480,
+    "size": 16627,
     "url": "https://documentation.s3ns.fr/docs/authentication/rest",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-18"
   },
   "/docs/authentication/set-up-adc-attached-service-account": {
     "title": "Set up ADC for a resource with an attached service account",
@@ -583,9 +583,9 @@
   "/docs/authentication/set-up-adc-local-dev-environment": {
     "title": "Set up ADC for a local development environment",
     "filename": "authentication_set-up-adc-local-dev-environment.md",
-    "size": 7261,
+    "size": 7393,
     "url": "https://documentation.s3ns.fr/docs/authentication/set-up-adc-local-dev-environment",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-18"
   },
   "/docs/authentication/set-up-adc-on-premises": {
     "title": "Set up ADC for on-premises or another cloud provider",
@@ -970,12 +970,12 @@
     "filename": "quotas_custom-constraints.md",
     "size": 26890,
     "url": "https://documentation.s3ns.fr/docs/quotas/custom-constraints",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-17"
   },
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
     "filename": "quotas_development-environment.md",
-    "size": 2683,
+    "size": 2682,
     "url": "https://documentation.s3ns.fr/docs/quotas/development-environment",
     "last_updated": "2026-12-15"
   },
@@ -1626,9 +1626,9 @@
   "/iam/docs/permissions-change-log": {
     "title": "IAM permissions change log",
     "filename": "iam_permissions-change-log.md",
-    "size": 2421948,
+    "size": 2468516,
     "url": "https://documentation.s3ns.fr/iam/docs/permissions-change-log",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-18"
   },
   "/iam/docs/reference/rest": {
     "title": "Identity and Access Management (IAM) API",
@@ -2244,7 +2244,7 @@
     "filename": "sql_release-notes.md",
     "size": 67990,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-19"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
@@ -2305,9 +2305,9 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 40070,
+    "size": 40376,
     "url": "https://documentation.s3ns.fr/storage/docs/troubleshooting",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-18"
   },
   "/storage/docs/uploading-objects": {
     "title": "Upload objects from a file system",

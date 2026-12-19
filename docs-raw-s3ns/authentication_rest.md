@@ -1,7 +1,7 @@
 # Authenticate with REST
 
 Source: https://documentation.s3ns.fr/docs/authentication/rest
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/authentication/tpc-differences) for more details.
 
@@ -172,11 +172,13 @@ Guides
 
 
 
-This page describes how to authenticate when you make a REST request to a Google
-API.
+To send authenticated REST requests directly to Google APIs, you can include
+credentials such as access tokens or API keys with your HTTP requests. This
+document shows you how to obtain and use these credentials, and how to set a
+quota project when required.
 
-For information about how to authenticate when you use Google client libraries,
-see [Authenticate using client libraries](/docs/authentication/client-libraries).
+To authenticate when you use Google client libraries, see
+[Authenticate using client libraries](/docs/authentication/client-libraries).
 
 ## Before you begin 
 

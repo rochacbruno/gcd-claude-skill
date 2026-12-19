@@ -1,7 +1,7 @@
 # Google Cloud Hyperdisk overview
 
 Source: https://documentation.s3ns.fr/compute/docs/disks/hyperdisks
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/compute/docs/tpc-differences) for more details.
 
@@ -191,17 +191,17 @@ Guides
 
 
 
-This document describes the features of Google Cloud Hyperdisk.
-Hyperdisk is the fastest and most efficient durable disk for
-Compute Engine. If you need boot or data disks for your compute
-instances—virtual machine (VM) instances, containers, and bare metal
-instances—then Google recommends using Hyperdisk.
+If you need boot or data disks for your virtual machine (VM) instances,
+containers, and bare metal instances, then Google recommends using
+Google Cloud Hyperdisk. Hyperdisk provides high-performance durable
+block storage for Compute Engine. This document describes
+Hyperdisk features, disk types, and workload selection criteria.
 
-For information about the other block storage options in
-Compute Engine, see [Choose a disk type](/compute/docs/disks).
-
-To create a new Hyperdisk volume, see
+To create a Hyperdisk volume, see
 [Create a Hyperdisk volume](/compute/docs/disks/add-hyperdisk).
+
+For other Compute Engine block storage options, see
+[Choose a disk type](/compute/docs/disks).
 
 ## Hyperdisk features 
 

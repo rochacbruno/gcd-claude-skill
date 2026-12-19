@@ -272,7 +272,7 @@ Google Cloud-powered key. Adding a CMEK to an existing resource
 doesn't require downtime.
 
 For more information, see
-[Add CMEKs to resources that are protected with Google Cloud-powered keys](/compute/docs/disks/disk-encryption#add-cmek).
+[Add CMEKs to resources that are protected by Google Cloud-powered keys](/compute/docs/disks/disk-encryption#add-cmek).
 
 
 

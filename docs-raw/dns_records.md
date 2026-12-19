@@ -1,7 +1,7 @@
 # Add, update, and delete records
 
 Source: https://berlin.devsitetest.how/dns/docs/records
-Last updated: 2026-12-10
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/dns/docs/tpc-differences) for more details.
 
@@ -154,9 +154,11 @@ Guides
 
 
 
-This page describes how to add, update, change, and delete resource record sets.
-
-To view the list of supported resource record types, see [DNS records overview](/dns/docs/records-overview#supported_dns_record_types).
+To route domain traffic and configure DNS resolution for your applications, you
+can create, modify, and delete resource record sets in Cloud DNS. You can
+manage individual records or apply batch transactions across record types such
+as `A`, `CNAME`, and `TXT`. For a list of all supported record types, see
+[DNS records overview](/dns/docs/records-overview#supported_dns_record_types).
 
 
 #### Permissions required for this task 

@@ -1,7 +1,7 @@
 # Set up ADC for a local development environment
 
 Source: https://documentation.s3ns.fr/docs/authentication/set-up-adc-local-dev-environment
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/authentication/tpc-differences) for more details.
 
@@ -172,9 +172,10 @@ Guides
 
 
 
-You can provide either [your user credentials](#local-user-cred) or
-[service account credentials](#service-account) to ADC in a local development
-environment.
+To test code locally and authenticate to Cloud de Confiance by S3NS APIs, you can set up
+Application Default Credentials (ADC). In a local development environment, you
+can configure ADC by using either [user credentials](#local-user-cred) or
+[service account credentials](#service-account).
 
 ## User credentials 
 

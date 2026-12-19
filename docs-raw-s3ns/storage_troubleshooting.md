@@ -1,7 +1,7 @@
 # Troubleshooting
 
 Source: https://documentation.s3ns.fr/storage/docs/troubleshooting
-Last updated: 2026-12-14
+Last updated: 2026-12-18
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/storage/docs/tpc-differences) for more details.
 
@@ -145,6 +145,7 @@ Guides
 - [ 409: Conflict ](#bucket-name-conflict)
 - [ 412: Custom constraints violated ](#custom-constraint)
 - [ 429: Too Many Requests ](#rate-limit)
+- [ 500: Internal Server Error ](#internal-server-error)
 
 - [ Object context errors ](#object-context-errors)
 
@@ -540,7 +541,7 @@ extra_headers = {
 ```
 require "google/cloud/storage" 
 
-storage = Google :: Cloud :: [ Storage ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage-control-v2/latest/Google-Cloud-Storage.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html)
+storage = Google :: Cloud :: [ Storage ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html) . [ new ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage.html)
 
 storage . [ add_custom_headers ](https://documentation.s3ns.fr/ruby/docs/reference/google-cloud-storage/latest/Google-Cloud-Storage-Project.html) { 'X-Custom-Header' = > 'value' } 
 ```
@@ -881,6 +882,14 @@ sequential filenames.
 If your workload is potentially using 50 Gbps or more of network egress to
 specific locations, [check your bandwidth usage](/storage/docs/bandwidth-usage#bandwidth-monitoring) to ensure you're not
 encountering a bandwidth quota.
+
+### 500: Internal Server Error
+
+**Issue**: My requests are failing with a `500 Internal Server Error` (or an XML
+API `InternalError`) response.
+
+**Solution**: Retry the request by using
+[exponential backoff](/storage/docs/retry-strategy#exponential-backoff).
 
 ## Object context errors
 
