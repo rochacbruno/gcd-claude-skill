@@ -413,7 +413,7 @@ the following to your dependencies:
 
 
 ```
-libraryDependencies += "com.google.cloud" % "google-cloud-cloudquotas" % "0.73.0" 
+libraryDependencies += "com.google.cloud" % "google-cloud-cloudquotas" % "0.74.0" 
 ```
 
 
