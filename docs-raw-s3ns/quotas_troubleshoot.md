@@ -1,7 +1,7 @@
 # Troubleshoot quota errors
 
 Source: https://documentation.s3ns.fr/docs/quotas/troubleshoot
-Last updated: 2026-12-15
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -198,6 +198,9 @@ enforced for each user, per-region quota is enforced for each region, and per-IP
 address is enforced for each IP address. Per-user quotas don't show usage in
 Cloud Quotas. For more details, see [per-user quota usage doesn't
 appear](/docs/quotas/known-issues#per-user_quota_usage_doesnt_appear).
+
+The following scenarios can cause HTTP `429` errors even when project-level
+quota usage appears low:
 
 - **Per-user quota exhaustion**: For per-user rate quotas, the quota value is
 enforced separately for each authenticated principal (such as a user account

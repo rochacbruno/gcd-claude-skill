@@ -163,7 +163,7 @@
   "/bigquery/docs/controlling-costs": {
     "title": "Estimate and control costs",
     "filename": "bigquery_controlling-costs.md",
-    "size": 53505,
+    "size": 53504,
     "url": "https://berlin.devsitetest.how/bigquery/docs/controlling-costs",
     "last_updated": "2026-12-17"
   },
@@ -177,9 +177,9 @@
   "/bigquery/docs/custom-quotas": {
     "title": "Create custom query quotas",
     "filename": "bigquery_custom-quotas.md",
-    "size": 7699,
+    "size": 7880,
     "url": "https://berlin.devsitetest.how/bigquery/docs/custom-quotas",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-21"
   },
   "/bigquery/docs/dataframes-quickstart": {
     "title": "Try BigQuery DataFrames",
@@ -198,9 +198,9 @@
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 139903,
+    "size": 140289,
     "url": "https://berlin.devsitetest.how/bigquery/docs/loading-data-cloud-storage-csv",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-21"
   },
   "/bigquery/docs/quickstarts/load-data-bq": {
     "title": "Use the bq tool",
@@ -233,9 +233,9 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 162498,
+    "size": 163278,
     "url": "https://berlin.devsitetest.how/bigquery/docs/tables",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-21"
   },
   "/bigquery/docs/tpc-differences": {
     "title": "BigQuery in Google Cloud Dedicated versus Google Cloud",
@@ -247,9 +247,9 @@
   "/bigquery/docs/troubleshoot-quotas": {
     "title": "Troubleshoot quota and limit errors",
     "filename": "bigquery_troubleshoot-quotas.md",
-    "size": 88122,
+    "size": 88158,
     "url": "https://berlin.devsitetest.how/bigquery/docs/troubleshoot-quotas",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-21"
   },
   "/billing/docs": {
     "title": "Cloud Billing documentation",
@@ -289,7 +289,7 @@
   "/compute/docs/reference/rest/v1": {
     "title": "Compute Engine API",
     "filename": "compute_reference_rest_v1.md",
-    "size": 515405,
+    "size": 538199,
     "url": "https://berlin.devsitetest.how/compute/docs/reference/rest/v1",
     "last_updated": "2026-10-28"
   },
@@ -865,7 +865,7 @@
     "filename": "quotas_api-overview.md",
     "size": 15780,
     "url": "https://berlin.devsitetest.how/docs/quotas/api-overview",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/apis": {
     "title": "APIs and reference",
@@ -914,28 +914,28 @@
     "filename": "quotas_gcloud-cli-examples.md",
     "size": 23978,
     "url": "https://berlin.devsitetest.how/docs/quotas/gcloud-cli-examples",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
     "filename": "quotas_help_request_increase.md",
     "size": 26765,
     "url": "https://berlin.devsitetest.how/docs/quotas/help/request_increase",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/implement-common-use-cases": {
     "title": "Implement common use cases",
     "filename": "quotas_implement-common-use-cases.md",
     "size": 23584,
     "url": "https://berlin.devsitetest.how/docs/quotas/implement-common-use-cases",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/known-issues": {
     "title": "Known issues",
     "filename": "quotas_known-issues.md",
     "size": 6472,
     "url": "https://berlin.devsitetest.how/docs/quotas/known-issues",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/monitor": {
     "title": "Set up quota alerts and monitoring",
@@ -947,23 +947,23 @@
   "/docs/quotas/overview": {
     "title": "Cloud Quotas overview",
     "filename": "quotas_overview.md",
-    "size": 10648,
+    "size": 10650,
     "url": "https://berlin.devsitetest.how/docs/quotas/overview",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/permissions": {
     "title": "Quota permissions",
     "filename": "quotas_permissions.md",
     "size": 5576,
     "url": "https://berlin.devsitetest.how/docs/quotas/permissions",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/quota-adjuster": {
     "title": "Use the quota adjuster",
     "filename": "quotas_quota-adjuster.md",
     "size": 26613,
     "url": "https://berlin.devsitetest.how/docs/quotas/quota-adjuster",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/quota-project": {
     "title": "Quota project overview",
@@ -982,7 +982,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 135349,
+    "size": 135651,
     "url": "https://berlin.devsitetest.how/docs/quotas/reference/libraries",
     "last_updated": "2026-12-15"
   },
@@ -1222,21 +1222,21 @@
     "filename": "quotas_tpc-differences.md",
     "size": 3588,
     "url": "https://berlin.devsitetest.how/docs/quotas/tpc-differences",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/troubleshoot": {
     "title": "Troubleshoot quota errors",
     "filename": "quotas_troubleshoot.md",
-    "size": 17119,
+    "size": 17221,
     "url": "https://berlin.devsitetest.how/docs/quotas/troubleshoot",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/view-manage": {
     "title": "View and manage quotas",
     "filename": "quotas_view-manage.md",
     "size": 26751,
     "url": "https://berlin.devsitetest.how/docs/quotas/view-manage",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-21"
   },
   "/docs/quotas/view-ongoing-rollouts": {
     "title": "View ongoing rollouts",
@@ -1409,7 +1409,7 @@
   "/docs/terraform/install-configure-terraform": {
     "title": "Install Terraform",
     "filename": "terraform_install-configure-terraform.md",
-    "size": 4846,
+    "size": 4845,
     "url": "https://berlin.devsitetest.how/docs/terraform/install-configure-terraform",
     "last_updated": "2026-12-10"
   },
@@ -1619,14 +1619,14 @@
   "/kms/docs/creating-keys": {
     "title": "Create a key",
     "filename": "kms_creating-keys.md",
-    "size": 166251,
+    "size": 166293,
     "url": "https://berlin.devsitetest.how/kms/docs/creating-keys",
     "last_updated": "2026-12-10"
   },
   "/kms/docs/destroy-restore": {
     "title": "Destroy and restore key versions",
     "filename": "kms_destroy-restore.md",
-    "size": 39621,
+    "size": 39635,
     "url": "https://berlin.devsitetest.how/kms/docs/destroy-restore",
     "last_updated": "2026-12-10"
   },
@@ -1654,7 +1654,7 @@
   "/kms/docs/retrieve-public-key": {
     "title": "Retrieve a public key",
     "filename": "kms_retrieve-public-key.md",
-    "size": 22569,
+    "size": 22576,
     "url": "https://berlin.devsitetest.how/kms/docs/retrieve-public-key",
     "last_updated": "2026-12-10"
   },
@@ -1710,9 +1710,9 @@
   "/kubernetes-engine/docs/reference/rest": {
     "title": "Kubernetes Engine API",
     "filename": "kubernetes-engine_reference_rest.md",
-    "size": 47818,
+    "size": 49345,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/reference/rest",
-    "last_updated": "2026-09-02"
+    "last_updated": "2026-12-21"
   },
   "/kubernetes-engine/docs/release-notes": {
     "title": "GKE release notes",
@@ -1724,9 +1724,9 @@
   "/kubernetes-engine/docs/tpc-differences": {
     "title": "GKE in Google Cloud Dedicated versus Google Cloud",
     "filename": "kubernetes-engine_tpc-differences.md",
-    "size": 14526,
+    "size": 14825,
     "url": "https://berlin.devsitetest.how/kubernetes-engine/docs/tpc-differences",
-    "last_updated": "2026-12-16"
+    "last_updated": "2026-12-21"
   },
   "/load-balancing/docs": {
     "title": "Cloud Load Balancing documentation",
@@ -1822,7 +1822,7 @@
   "/monitoring/docs/reference/libraries": {
     "title": "Monitoring client libraries",
     "filename": "monitoring_reference_libraries.md",
-    "size": 39368,
+    "size": 39446,
     "url": "https://berlin.devsitetest.how/monitoring/docs/reference/libraries",
     "last_updated": "2026-12-10"
   },
@@ -1927,14 +1927,14 @@
   "/pubsub/docs/access-control": {
     "title": "Access control with Identity and Access Management",
     "filename": "pubsub_access-control.md",
-    "size": 116575,
+    "size": 116593,
     "url": "https://berlin.devsitetest.how/pubsub/docs/access-control",
     "last_updated": "2026-12-10"
   },
   "/pubsub/docs/create-topic": {
     "title": "Create a topic",
     "filename": "pubsub_create-topic.md",
-    "size": 25610,
+    "size": 25613,
     "url": "https://berlin.devsitetest.how/pubsub/docs/create-topic",
     "last_updated": "2026-12-10"
   },
@@ -1962,7 +1962,7 @@
   "/pubsub/docs/publisher": {
     "title": "Publish messages to topics",
     "filename": "pubsub_publisher.md",
-    "size": 73639,
+    "size": 73648,
     "url": "https://berlin.devsitetest.how/pubsub/docs/publisher",
     "last_updated": "2026-12-10"
   },
@@ -2146,7 +2146,7 @@
     "filename": "sql_release-notes.md",
     "size": 68057,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-22"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
@@ -2256,9 +2256,9 @@
   "/vpc/docs/flow-logs": {
     "title": "VPC Flow Logs",
     "filename": "vpc_flow-logs.md",
-    "size": 15369,
+    "size": 15362,
     "url": "https://berlin.devsitetest.how/vpc/docs/flow-logs",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-21"
   },
   "/vpc/docs/shared-vpc": {
     "title": "Shared VPC",

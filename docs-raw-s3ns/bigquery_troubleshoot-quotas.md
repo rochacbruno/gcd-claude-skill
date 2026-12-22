@@ -1,7 +1,7 @@
 # Troubleshoot quota and limit errors
 
 Source: https://documentation.s3ns.fr/bigquery/docs/troubleshoot-quotas
-Last updated: 2026-12-17
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -1120,8 +1120,8 @@ concurrent requests.
 
 `Resources exceeded during query execution: Python user-defined function
 execution exceeded rate limits or capacity. Check
-https://docs.cloud.google.com/bigquery/docs/troubleshoot-quotas for more
-details.`
+https://docs.cloud.google.com/bigquery/docs/troubleshoot-quotas#ts-python-udf-execution-rate-limits
+for more details.`
 
 #### Resolution
 

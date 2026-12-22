@@ -1,7 +1,7 @@
 # Cloud Quotas overview
 
 Source: https://berlin.devsitetest.how/docs/quotas/overview
-Last updated: 2026-12-15
+Last updated: 2026-12-21
 
 - 
 
@@ -161,8 +161,9 @@ The following links provide additional information related to resource usage:
 
 
 
+
 - For other API usage metrics, see
-[Monitoring your API usage](/apis/docs/monitoring)
+[Monitoring your API usage](/apis/docs/monitoring).
 
 
 

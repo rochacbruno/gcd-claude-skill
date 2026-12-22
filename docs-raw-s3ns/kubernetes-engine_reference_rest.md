@@ -1,7 +1,7 @@
 # Kubernetes Engine API
 
 Source: https://documentation.s3ns.fr/kubernetes-engine/docs/reference/rest
-Last updated: 2026-09-02
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/kubernetes-engine/docs/tpc-differences) for more details.
 
@@ -138,6 +138,7 @@ Reference
 
 - [ REST Resource: v1beta1.projects.aggregated.usableSubnetworks ](#rest-resource:-v1beta1.projects.aggregated.usablesubnetworks)
 - [ REST Resource: v1beta1.projects.locations ](#rest-resource:-v1beta1.projects.locations)
+- [ REST Resource: v1beta1.projects.locations.acceleratorNetworkProfiles ](#rest-resource:-v1beta1.projects.locations.acceleratornetworkprofiles)
 - [ REST Resource: v1beta1.projects.locations.clusters ](#rest-resource:-v1beta1.projects.locations.clusters)
 - [ REST Resource: v1beta1.projects.locations.clusters.nodePools ](#rest-resource:-v1beta1.projects.locations.clusters.nodepools)
 - [ REST Resource: v1beta1.projects.locations.operations ](#rest-resource:-v1beta1.projects.locations.operations)
@@ -176,6 +177,8 @@ Builds and manages container-based applications, powered by the open source Kube
 - [REST Resource: v1beta1.projects.aggregated.usableSubnetworks](#v1beta1.projects.aggregated.usableSubnetworks)
 
 - [REST Resource: v1beta1.projects.locations](#v1beta1.projects.locations)
+
+- [REST Resource: v1beta1.projects.locations.acceleratorNetworkProfiles](#v1beta1.projects.locations.acceleratorNetworkProfiles)
 
 - [REST Resource: v1beta1.projects.locations.clusters](#v1beta1.projects.locations.clusters)
 
@@ -319,6 +322,55 @@ Returns configuration info about the Cloud de Confiance Kubernetes Engine servic
 
 Zonal clusters are not supported.
 Fetches locations that offer Cloud de Confiance Kubernetes Engine. | 
+|
+
+
+
+
+
+
+## REST Resource: [v1beta1.projects.locations.acceleratorNetworkProfiles](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles)
+
+
+
+
+
+
+
+
+
+| 
+Methods | 
+|
+
+
+
+| 
+
+`[create](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles/create)` | 
+
+The method `google.container.v1beta1.ClusterManager.CreateAcceleratorNetworkProfile` is not available in Cloud de Confiance by S3NS. | 
+|
+
+| 
+
+`[delete](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles/delete)` | 
+
+The method `google.container.v1beta1.ClusterManager.DeleteAcceleratorNetworkProfile` is not available in Cloud de Confiance by S3NS. | 
+|
+
+| 
+
+`[get](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles/get)` | 
+
+The method `google.container.v1beta1.ClusterManager.GetAcceleratorNetworkProfile` is not available in Cloud de Confiance by S3NS. | 
+|
+
+| 
+
+`[list](/kubernetes-engine/docs/reference/rest/v1beta1/projects.locations.acceleratorNetworkProfiles/list)` | 
+
+The method `google.container.v1beta1.ClusterManager.ListAcceleratorNetworkProfiles` is not available in Cloud de Confiance by S3NS. | 
 |
 
 

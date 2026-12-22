@@ -1,7 +1,7 @@
 # Create and use tables
 
 Source: https://berlin.devsitetest.how/bigquery/docs/tables
-Last updated: 2026-12-10
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -514,11 +514,14 @@ In the Google Cloud Dedicated console, go to the BigQuery** page.
 
 [Go to BigQuery](https://console.cloud.berlin-build0.goog/bigquery)
 
-- In the left pane, click explore **Explorer**.
+- In the left pane, click explore 
+**Explorer**. If you don't see the left pane, click
+last_page 
+**Expand left pane** to open the pane.
 
 - In the **Explorer** pane, expand your project, click **Datasets**, and then select a dataset.
 
-- In the **Dataset info** section, click add_box **Create table**.
+- In the dataset details pane, click add_box **Create Table**.
 
 - In the **Create table** pane, specify the following details: 
 
@@ -547,7 +550,7 @@ You can enter schema information manually by using one of
 the following methods:
 
 
-- Option 1: Click **Edit as text** and paste the schema in the form of a
+- Option 1: Click the **Edit as text** toggle and paste the schema in the form of a
 JSON array. When you use a JSON array, you generate the schema using the
 same process as [creating a JSON schema file](/bigquery/docs/schemas#specifying_a_json_schema_file).
 You can view the schema of an existing table in JSON format by entering the following
@@ -561,9 +564,9 @@ command:
 
 
 - Option 2: Click add_box 
-**Add field** and enter the table schema. Specify each field's **Name**,
+**Add field** and enter the table schema. Specify the **Field name**,
 [**Type**](/bigquery/docs/schemas#standard_sql_data_types),
-and [**Mode**](/bigquery/docs/schemas#modes).
+and [**Mode**](/bigquery/docs/schemas#modes) for each field.
 
 
 
@@ -571,7 +574,7 @@ and [**Mode**](/bigquery/docs/schemas#modes).
 
 
 
-- Optional: Specify **Partition and cluster settings**. For more information, see
+- Optional: Specify the **Partitioning settings** and **Cluster settings**. For more information, see
 [Creating partitioned tables](/bigquery/docs/creating-partitioned-tables) and
 [Creating and using clustered tables](/bigquery/docs/creating-clustered-tables).
 
@@ -579,9 +582,19 @@ and [**Mode**](/bigquery/docs/schemas#modes).
 
 
 
-- Optional: In the **Advanced options** section, if you want to use a
-customer-managed encryption key, then select the **Use a customer-managed
-encryption key (CMEK)** option. By default, BigQuery
+- Optional: To use a customer-managed encryption key, expand the
+**Advanced options** section and do the following:
+
+
+
+- For **Encryption**, select **Cloud KMS key**.
+
+- In the **Select a Cloud KMS key** list, select a key.
+
+
+
+
+By default, BigQuery
 [encrypts customer content stored at rest](/docs/security/encryption/default-encryption)
 by using a Google Cloud-powered encryption key.
 
@@ -705,7 +718,7 @@ enter the following:
 ```
 [bq mk](/bigquery/docs/reference/bq-cli-reference#bq_mk) \ 
 --table \ 
---expiration = ** INTEGER \ 
+--expiration = INTEGER \ 
 --description = DESCRIPTION \ 
 --label = KEY_1:VALUE_1 \ 
 --label = KEY_2:VALUE_2 \ 
@@ -1990,7 +2003,7 @@ variable to `apis-berlin-build0.goog`.
 require "google/cloud/bigquery" 
 
 def create_table dataset_id = "my_dataset" 
-bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-data_exchange/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
+bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-data_transfer/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
 dataset = bigquery . dataset dataset_id 
 table_id = "my_table" 
 
@@ -2237,7 +2250,7 @@ Select the **Set a destination table for query results** option.
 - 
 
 In the **Destination** section, select the **Dataset** in which you want
-to create the table, and then choose a **Table Id**.
+to create the table, and then enter a **Table Id**.
 
 - 
 
@@ -2269,8 +2282,8 @@ query results to the table you specified.
 
 Alternatively, if you forget to specify a destination table before running
 your query, you can copy the cached results table to a permanent table by
-clicking the [**Save Results**](#save-query-results)
-button above the editor.
+clicking **Save results** > **BigQuery table** in the query
+results pane.
 
 
 
@@ -3285,27 +3298,39 @@ More
 
 - 
 
-In the navigation panel, in the **Resources** section, expand your
-project, and then select a dataset.
+In the Google Cloud Dedicated console, go to the **BigQuery** page.
+
+[Go to BigQuery](https://console.cloud.berlin-build0.goog/bigquery) 
 
 - 
 
-Click the dataset name to expand it. The tables and views in the dataset
-appear.
+In the left pane, click
+explore 
+**Explorer**:
+
+
+
+If you don't see the left pane, click
+last_page 
+**Expand left pane** to open the pane.
 
 - 
 
-Click the table name.
+In the **Explorer** pane, expand your project, click **Datasets**, and
+then select a dataset.
 
 - 
 
-In the **Details** panel, click **Details** to display the table's
-description and table information.
+Click **Overview  > Tables**, and then select a table.
 
 - 
 
-Optionally, switch to the **Schema** tab to view the table's schema
-definition.
+Click the **Details** tab to display the table's description and table
+information.
+
+- 
+
+Optional: Click the **Schema** tab to view the table's schema definition.
 
 
 
@@ -6731,13 +6756,35 @@ More
 
 - 
 
-In the Google Cloud Dedicated console, in the navigation pane, click your dataset
-to expand it. This displays the tables and views in the dataset.
+In the Google Cloud Dedicated console, go to the **BigQuery** page.
+
+[Go to BigQuery](https://console.cloud.berlin-build0.goog/bigquery) 
+
+- 
+
+In the left pane, click
+explore 
+**Explorer**:
+
+
+
+If you don't see the left pane, click
+last_page 
+**Expand left pane** to open the pane.
+
+- 
+
+In the **Explorer** pane, expand your project, click **Datasets**, and
+then select a dataset.
+
+- 
+
+Click **Overview  > Tables**.
 
 - 
 
 Scroll through the list to see the tables in the dataset. Tables and
-views are identified by different icons.
+views are identified by the values in the **Type** column.
 
 
 
@@ -7710,7 +7757,7 @@ variable to `apis-berlin-build0.goog`.
 require "google/cloud/bigquery" 
 
 def list_tables dataset_id = "your_dataset_id" 
-bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-data_exchange/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
+bigquery = Google :: Cloud :: [ Bigquery ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery-data_transfer/latest/Google-Cloud-Bigquery.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-bigquery/latest/Google-Cloud-Bigquery.html)
 dataset = bigquery . dataset dataset_id 
 
 puts "Tables in dataset #{ dataset_id } :" 
@@ -7760,13 +7807,18 @@ filter shown in the following example can be used regardless of method used.
 
 - 
 
-In the Google Cloud Dedicated console, go to the Logging** page.
+In the Google Cloud Dedicated console, go to the **Logs Explorer** page.
 
-[Go to Logging](https://console.cloud.berlin-build0.goog/logs)
+[Go to Logs Explorer](https://console.cloud.berlin-build0.goog/logs/query) 
 
 - 
 
-Use the following query to access the audit data:
+If you don't see the query editor, click the **Show query** toggle.
+
+- 
+
+In the query editor, enter the following query, and then click
+**Run query**:
 
 
 ```

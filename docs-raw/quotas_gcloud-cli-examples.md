@@ -1,7 +1,7 @@
 # Manage quotas using the gcloud CLI
 
 Source: https://berlin.devsitetest.how/docs/quotas/gcloud-cli-examples
-Last updated: 2026-12-15
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -159,9 +159,8 @@ services.
 
 Cloud Quotas has the following limitations:
 
-- 
 
-In most cases, quota *increase* adjustments must be made at the
+- In most cases, quota *increase* adjustments must be made at the
 [project-level](/resource-manager/docs/creating-managing-projects).
 A limited number of products support
 [organization-level](/resource-manager/docs/cloud-platform-resource-hierarchy#organizations)
@@ -169,12 +168,13 @@ quota increase adjustments. To see if a Google Cloud Dedicated in Germany produc
 organization-level quota increase adjustments, refer to the documentation
 for that product.
 
-- 
 
-You can request quota *decrease* adjustments for
-project-, organization-, and
+- You can request quota *decrease* adjustments for project-,
+organization-, and
 [folder-level](/resource-manager/docs/cloud-platform-resource-hierarchy#folders)
 quotas.
+
+
 
 ## Before you begin
 

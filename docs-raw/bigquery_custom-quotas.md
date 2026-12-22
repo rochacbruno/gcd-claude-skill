@@ -1,7 +1,7 @@
 # Create custom query quotas
 
 Source: https://berlin.devsitetest.how/bigquery/docs/custom-quotas
-Last updated: 2026-12-10
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -127,6 +127,7 @@ Guides
 
 
 - On this page 
+- [ Overview ](#overview)
 - [ Required role ](#required_role)
 - [ Set or modify custom quotas ](#set-custom-quotas)
 - [ Returned error messages ](#error-messages)
@@ -148,9 +149,13 @@ Guides
 
 
 
-This document describes how to set or modify custom query quotas to control costs.
-To learn how BigQuery analysts can estimate and control costs,
-see [Estimate and control costs](/bigquery/docs/best-practices-costs).
+Custom query quotas in BigQuery let you cap daily on-demand data
+processed at the project or user level to help control costs. This document
+shows you how to set and modify custom quotas, as well as review error messages
+and configuration examples. For broader cost management guidance, see
+[Estimate and control costs](/bigquery/docs/best-practices-costs).
+
+## Overview 
 
 If you have multiple BigQuery projects and users, you can
 manage costs by requesting a custom quota that specifies a limit on the amount

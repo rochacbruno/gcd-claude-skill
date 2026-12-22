@@ -1,7 +1,7 @@
 # View and manage quotas
 
 Source: https://documentation.s3ns.fr/docs/quotas/help/request_increase
-Last updated: 2026-12-16
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -158,9 +158,8 @@ Cloud de Confiance console, Cloud Quotas API, and Google Cloud CLI
 
 Cloud Quotas has the following limitations:
 
-- 
 
-In most cases, quota *increase* adjustments must be made at the
+- In most cases, quota *increase* adjustments must be made at the
 [project-level](/resource-manager/docs/creating-managing-projects).
 A limited number of products support
 [organization-level](/resource-manager/docs/cloud-platform-resource-hierarchy#organizations)
@@ -168,12 +167,13 @@ quota increase adjustments. To see if a Cloud de Confiance by S3NS product suppo
 organization-level quota increase adjustments, refer to the documentation
 for that product.
 
-- 
 
-You can request quota *decrease* adjustments for
-project-, organization-, and
+- You can request quota *decrease* adjustments for project-,
+organization-, and
 [folder-level](/resource-manager/docs/cloud-platform-resource-hierarchy#folders)
 quotas.
+
+
 
 ## Before you begin
 
@@ -428,19 +428,21 @@ other [predefined roles](/iam/docs/roles-overview#predefined).
 
 ## View quotas in the Cloud de Confiance console
 
-You can view your current quota values in two different areas of the
+You can view your current quota values in the following areas of the
 [Cloud de Confiance console](https://console.cloud.s3nscloud.fr/):
 
-- 
 
-The [**Quotas & System Limits**](https://console.cloud.s3nscloud.fr/quotas?project=_) page, which lists
-all quota usage and values for your project.
+- The
+[**Quotas & System Limits**](https://console.cloud.s3nscloud.fr/quotas?project=_)
+page, which lists all quota usage and values for your project.
 
-- 
 
-The [**Cloud de Confiance console API dashboard**](https://console.cloud.s3nscloud.fr/apis/dashboard),
+- The
+[**Cloud de Confiance console API dashboard**](https://console.cloud.s3nscloud.fr/apis/dashboard),
 which lists quota information for a particular API, including resource
 usage over time.
+
+
 
 
 
@@ -786,7 +788,7 @@ the Compute Engine VM quotas.
 
 
 
-### View quota increase requests 
+### View quota increase requests
 
 You can see pending and past quota increase requests in the
 Cloud de Confiance console.
@@ -862,7 +864,7 @@ responses, see [Denials and partial approvals](#denials-and-partial-approvals).
 
 
 
-### Create a quota override 
+### Create a quota override
 
 To restrict usage of a particular resource, create a *quota override* by
 changing the quota value to a value less than the default quota value.
@@ -874,7 +876,7 @@ To create a quota override, follow the steps to
 Quota overrides are not available to all services. For service-specific
 information, check the quota and system limits documentation for your service.
 
-### Reset a quota value 
+### Reset a quota value
 
 To reset the quota value after an override has been applied, follow these steps:
 

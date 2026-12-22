@@ -1,7 +1,7 @@
 # View and manage quotas
 
 Source: https://berlin.devsitetest.how/docs/quotas/view-manage
-Last updated: 2026-12-16
+Last updated: 2026-12-21
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -158,9 +158,8 @@ Google Cloud Dedicated console, Cloud Quotas API, and Google Cloud CLI
 
 Cloud Quotas has the following limitations:
 
-- 
 
-In most cases, quota *increase* adjustments must be made at the
+- In most cases, quota *increase* adjustments must be made at the
 [project-level](/resource-manager/docs/creating-managing-projects).
 A limited number of products support
 [organization-level](/resource-manager/docs/cloud-platform-resource-hierarchy#organizations)
@@ -168,12 +167,13 @@ quota increase adjustments. To see if a Google Cloud Dedicated in Germany produc
 organization-level quota increase adjustments, refer to the documentation
 for that product.
 
-- 
 
-You can request quota *decrease* adjustments for
-project-, organization-, and
+- You can request quota *decrease* adjustments for project-,
+organization-, and
 [folder-level](/resource-manager/docs/cloud-platform-resource-hierarchy#folders)
 quotas.
+
+
 
 ## Before you begin
 
@@ -428,19 +428,21 @@ other [predefined roles](/iam/docs/roles-overview#predefined).
 
 ## View quotas in the Google Cloud Dedicated console
 
-You can view your current quota values in two different areas of the
+You can view your current quota values in the following areas of the
 [Google Cloud Dedicated console](https://console.cloud.berlin-build0.goog/):
 
-- 
 
-The [**Quotas & System Limits**](https://console.cloud.berlin-build0.goog/quotas?project=_) page, which lists
-all quota usage and values for your project.
+- The
+[**Quotas & System Limits**](https://console.cloud.berlin-build0.goog/quotas?project=_)
+page, which lists all quota usage and values for your project.
 
-- 
 
-The [**Google Cloud Dedicated console API dashboard**](https://console.cloud.berlin-build0.goog/apis/dashboard),
+- The
+[**Google Cloud Dedicated console API dashboard**](https://console.cloud.berlin-build0.goog/apis/dashboard),
 which lists quota information for a particular API, including resource
 usage over time.
+
+
 
 
 

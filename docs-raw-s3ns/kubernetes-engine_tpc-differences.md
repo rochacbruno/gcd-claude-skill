@@ -1,7 +1,7 @@
 # GKE in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/kubernetes-engine/docs/tpc-differences
-Last updated: 2026-12-16
+Last updated: 2026-12-21
 
 - 
 
@@ -620,7 +620,22 @@ All Google Cloud Observability integrations and dashboards are unavailable. |
 
 | 
 **Cluster notifications** | 
-Cluster notifications are unavailable. | 
+
+
+
+Direct
+[cluster
+notifications](/kubernetes-engine/docs/concepts/cluster-notifications) to Pub/Sub and log-based alerts in
+Cloud Logging are unavailable.
+
+
+
+GKE sends cluster notifications to Cloud Logging by
+default. To forward notification logs to Pub/Sub, configure a
+[Cloud Logging
+sink](/logging/docs/export/configure_export_v2).
+
+| 
 |
 
 | 
