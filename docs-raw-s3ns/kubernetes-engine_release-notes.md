@@ -133,6 +133,7 @@ Resources
 - On this page 
 - [ Current versions ](#current_versions)
 - [ Other resources ](#other_resources)
+- [ December 23, 2026 ](#December_23_2026)
 - [ December 22, 2026 ](#December_22_2026)
 - [ December 16, 2026 ](#December_16_2026)
 - [ December 14, 2026 ](#December_14_2026)
@@ -551,6 +552,24 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+## December 23, 2026
+
+
+Security 
+
+
+A local privilege escalation and container escape vulnerability
+(CVE-2026-145930) has been discovered in the Linux kernel `net/tls` subsystem.
+An attacker with code execution inside an unprivileged container can overwrite
+in-memory page-cache pages of read-only files, leading to privilege escalation
+within the container, cross-container compromise on shared nodes, or
+container breakout to host node root.
+
+For more information, see the
+[GCP-2026-102 security bulletin](https://documentation.s3ns.fr/kubernetes-engine/security-bulletins#gcp-2026-102).
 
 
 
