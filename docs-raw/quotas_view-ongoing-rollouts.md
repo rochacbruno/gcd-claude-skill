@@ -1,7 +1,7 @@
 # View ongoing rollouts
 
 Source: https://berlin.devsitetest.how/docs/quotas/view-ongoing-rollouts
-Last updated: 2026-12-15
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -130,9 +130,11 @@ Guides
 
 
 
-Cloud Quotas lets you view quota value rollouts that are in progress.
-This section explains how to view these rollouts from the Google Cloud Dedicated console
-and the Cloud Quotas API.
+Cloud Quotas indicates ongoing rollouts when Google Cloud Dedicated in Germany services
+gradually increase default quota values to help you identify quotas with
+pending updates and plan workload capacity. This document covers how rollouts
+affect displayed quota values and how to view them in the Google Cloud Dedicated console or
+with the Cloud Quotas API.
 
 ## Understand ongoing rollouts 
 
@@ -254,7 +256,7 @@ field indicates that an ongoing rollout is in progress. The quota value
 changes to 220 only after the rollout completes.
 
 - For us-central2, the quota value is `300` due to the quota override.
-The `rolloutInfo` field does not appear because the quota value remains
+The `rolloutInfo` field doesn't appear because the quota value remains
 unchanged after the rollout completes.
 
 - For both us-west1 and us-east1, the value defaults to `100`.

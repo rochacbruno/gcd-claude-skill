@@ -1,7 +1,7 @@
 # Cloud Quotas in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/docs/quotas/tpc-differences
-Last updated: 2026-12-21
+Last updated: 2026-12-28
 
 - 
 
@@ -112,9 +112,8 @@ Guides
 
 
 
-Cloud Quotas provides tools so you can view your usage of cloud
-resources, create usage alerts, and even
-[automate quota adjustments](/docs/quotas/quota-adjuster).
+Cloud Quotas provides tools to view your usage of cloud resources and
+manage your quotas.
 This page describes the differences between the
 Cloud de Confiance and Google Cloud versions of Cloud Quotas.
 

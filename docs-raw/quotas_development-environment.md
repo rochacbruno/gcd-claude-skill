@@ -1,7 +1,7 @@
 # Set up the Cloud Quotas API
 
 Source: https://berlin.devsitetest.how/docs/quotas/development-environment
-Last updated: 2026-12-15
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -124,8 +124,9 @@ Guides
 
 
 
-To use the Cloud Quotas API, you must first enable it for your
-Google Cloud Dedicated project. This document describes how to enable the Cloud Quotas API.
+The Cloud Quotas API lets you programmatically view quota values and manage quota
+preferences across your Google Cloud Dedicated in Germany resources. To use the Cloud Quotas API,
+you must first enable it for your Google Cloud Dedicated project.
 
 ## Enable the API 
 

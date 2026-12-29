@@ -177,7 +177,7 @@
   "/bigquery/docs/controlling-costs": {
     "title": "Estimate and control costs",
     "filename": "bigquery_controlling-costs.md",
-    "size": 53322,
+    "size": 53321,
     "url": "https://documentation.s3ns.fr/bigquery/docs/controlling-costs",
     "last_updated": "2026-12-17"
   },
@@ -254,9 +254,9 @@
   "/bigquery/docs/tpc-differences": {
     "title": "BigQuery in Cloud de Confiance versus Google Cloud",
     "filename": "bigquery_tpc-differences.md",
-    "size": 6272,
+    "size": 6236,
     "url": "https://documentation.s3ns.fr/bigquery/docs/tpc-differences",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-28"
   },
   "/bigquery/docs/troubleshoot-quotas": {
     "title": "Troubleshoot quota and limit errors",
@@ -345,7 +345,7 @@
   "/compute/docs/reference/rest/v1": {
     "title": "Compute Engine API",
     "filename": "compute_reference_rest_v1.md",
-    "size": 526570,
+    "size": 526511,
     "url": "https://documentation.s3ns.fr/compute/docs/reference/rest/v1",
     "last_updated": "2026-10-28"
   },
@@ -520,7 +520,7 @@
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
-    "size": 13690,
+    "size": 13689,
     "url": "https://documentation.s3ns.fr/docs/authentication/external/externally-sourced-credentials",
     "last_updated": "2026-12-17"
   },
@@ -933,9 +933,9 @@
   "/docs/quotas/api-overview": {
     "title": "Cloud Quotas API overview",
     "filename": "quotas_api-overview.md",
-    "size": 15705,
+    "size": 16028,
     "url": "https://documentation.s3ns.fr/docs/quotas/api-overview",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/apis": {
     "title": "APIs and reference",
@@ -961,9 +961,9 @@
   "/docs/quotas/configure-vpc-service-controls": {
     "title": "Configure VPC Service Controls for Cloud Quotas",
     "filename": "quotas_configure-vpc-service-controls.md",
-    "size": 3579,
+    "size": 3676,
     "url": "https://documentation.s3ns.fr/docs/quotas/configure-vpc-service-controls",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/custom-constraints": {
     "title": "Use custom organization policies",
@@ -975,16 +975,16 @@
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
     "filename": "quotas_development-environment.md",
-    "size": 2682,
+    "size": 2767,
     "url": "https://documentation.s3ns.fr/docs/quotas/development-environment",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/gcloud-cli-examples": {
     "title": "Manage quotas using the gcloud CLI",
     "filename": "quotas_gcloud-cli-examples.md",
-    "size": 23919,
+    "size": 23825,
     "url": "https://documentation.s3ns.fr/docs/quotas/gcloud-cli-examples",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
@@ -1003,9 +1003,9 @@
   "/docs/quotas/known-issues": {
     "title": "Known issues",
     "filename": "quotas_known-issues.md",
-    "size": 6412,
+    "size": 6411,
     "url": "https://documentation.s3ns.fr/docs/quotas/known-issues",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/monitor": {
     "title": "Set up quota alerts and monitoring",
@@ -1017,9 +1017,9 @@
   "/docs/quotas/overview": {
     "title": "Cloud Quotas overview",
     "filename": "quotas_overview.md",
-    "size": 10540,
+    "size": 10852,
     "url": "https://documentation.s3ns.fr/docs/quotas/overview",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/permissions": {
     "title": "Quota permissions",
@@ -1038,9 +1038,9 @@
   "/docs/quotas/quota-project": {
     "title": "Quota project overview",
     "filename": "quotas_quota-project.md",
-    "size": 6857,
+    "size": 6473,
     "url": "https://documentation.s3ns.fr/docs/quotas/quota-project",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/quotas": {
     "title": "Quotas and system limits",
@@ -1052,7 +1052,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 134951,
+    "size": 134950,
     "url": "https://documentation.s3ns.fr/docs/quotas/reference/libraries",
     "last_updated": "2026-12-15"
   },
@@ -1262,9 +1262,9 @@
   "/docs/quotas/set-quota-project": {
     "title": "Set the quota project",
     "filename": "quotas_set-quota-project.md",
-    "size": 9926,
+    "size": 9925,
     "url": "https://documentation.s3ns.fr/docs/quotas/set-quota-project",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/set-up-quota-alerts": {
     "title": "Set up quota alerts and monitoring",
@@ -1276,23 +1276,23 @@
   "/docs/quotas/terminology": {
     "title": "Quota and system limit terminology",
     "filename": "quotas_terminology.md",
-    "size": 4058,
+    "size": 4055,
     "url": "https://documentation.s3ns.fr/docs/quotas/terminology",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/terraform-support-for-cloud-quotas": {
     "title": "Terraform support for Cloud Quotas",
     "filename": "quotas_terraform-support-for-cloud-quotas.md",
-    "size": 3939,
+    "size": 3615,
     "url": "https://documentation.s3ns.fr/docs/quotas/terraform-support-for-cloud-quotas",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/tpc-differences": {
     "title": "Cloud Quotas in Cloud de Confiance versus Google Cloud",
     "filename": "quotas_tpc-differences.md",
-    "size": 3503,
+    "size": 3429,
     "url": "https://documentation.s3ns.fr/docs/quotas/tpc-differences",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-28"
   },
   "/docs/quotas/troubleshoot": {
     "title": "Troubleshoot quota errors",
@@ -1311,9 +1311,9 @@
   "/docs/quotas/view-ongoing-rollouts": {
     "title": "View ongoing rollouts",
     "filename": "quotas_view-ongoing-rollouts.md",
-    "size": 7287,
+    "size": 7452,
     "url": "https://documentation.s3ns.fr/docs/quotas/view-ongoing-rollouts",
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-28"
   },
   "/docs/security": {
     "title": "Security",
@@ -2004,14 +2004,14 @@
   "/pubsub/docs/access-control": {
     "title": "Access control with Identity and Access Management",
     "filename": "pubsub_access-control.md",
-    "size": 116282,
+    "size": 116264,
     "url": "https://documentation.s3ns.fr/pubsub/docs/access-control",
     "last_updated": "2026-12-10"
   },
   "/pubsub/docs/create-topic": {
     "title": "Create a topic",
     "filename": "pubsub_create-topic.md",
-    "size": 25562,
+    "size": 25559,
     "url": "https://documentation.s3ns.fr/pubsub/docs/create-topic",
     "last_updated": "2026-12-10"
   },
@@ -2244,7 +2244,7 @@
     "filename": "sql_release-notes.md",
     "size": 67990,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-28"
+    "last_updated": "2026-12-29"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
@@ -2284,7 +2284,7 @@
   "/storage/docs/reference/libraries": {
     "title": "Cloud Storage client libraries",
     "filename": "storage_reference_libraries.md",
-    "size": 23049,
+    "size": 23048,
     "url": "https://documentation.s3ns.fr/storage/docs/reference/libraries",
     "last_updated": "2026-12-14"
   },
@@ -2305,9 +2305,9 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 40387,
+    "size": 45084,
     "url": "https://documentation.s3ns.fr/storage/docs/troubleshooting",
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-28"
   },
   "/storage/docs/uploading-objects": {
     "title": "Upload objects from a file system",

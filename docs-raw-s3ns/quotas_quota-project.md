@@ -1,7 +1,7 @@
 # Quota project overview
 
 Source: https://documentation.s3ns.fr/docs/quotas/quota-project
-Last updated: 2026-12-15
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -129,22 +129,13 @@ Guides
 
 
 
-This document describes the *quota project* and how the quota project is
-determined. Make sure that your quota project is set correctly to help avoid
-errors and failed requests to the Cloud APIs.
-
-You must specify a quota project because every request to a Cloud de Confiance by S3NS API is
-counted against a quota and because quotas are enforced by project. For more
-information, see [How to set the quota
-project](/docs/quotas/set-quota-project) 
-.
-
-Note for gcloud CLI users: the *quota project* is sometimes referred
-to as the *billing project*. This is because the [`--billing-project`
-flag](/sdk/gcloud/reference#--billing-project) 
-takes precedence over the [`billing/quota_project`
-property](/sdk/gcloud/reference/config/set#quota_project) in your
-gcloud CLI configuration.
+Cloud de Confiance by S3NS uses a *quota project* for billing and quota. For client-based
+Cloud APIs, specify a quota project to help prevent requests from
+failing or falling back to another project for billing and quota. Learn how the
+quota project is determined, distinguish resource-based from client-based APIs,
+or follow
+[Set the quota project](/docs/quotas/set-quota-project) 
+for setup steps.
 
 ## How the quota project is determined 
 
@@ -152,7 +143,7 @@ How the quota project is determined depends on the type of API method that you
 use: *resource-based API* or *client-based API*. In rare cases, a service might
 have both types of API methods.
 
-### Resource-based APIs
+### Resource-based APIs 
 
 For resource-based Cloud APIs, the project that provides quota for
 an API call is also the project that contains the resource that is being
@@ -163,17 +154,17 @@ instance, the project that contains the instance provides the quota for the
 request. This applies regardless of whether you use the Google Cloud CLI, REST
 API, or client libraries.
 
-You cannot change the quota project used by a request to a resource-based API.
+You can't change the quota project used by a request to a resource-based API.
 The request always uses the project that contains the resource that the request
 is operating on.
 
 ### Client-based APIs
 
-If an API is not a resource-based API, it's a client-based API. For example, the
+If an API isn't a resource-based API, it's a client-based API. For example, the
 Cloud Translation API is a commonly used client-based API.
 
 Requests can fail if you make a request to a client-based API and the quota
-project cannot be identified. The quota project can be set in multiple ways and
+project can't be identified. The quota project can be set in multiple ways and
 is verified by checking the following options. They appear in the order of
 precedence:
 

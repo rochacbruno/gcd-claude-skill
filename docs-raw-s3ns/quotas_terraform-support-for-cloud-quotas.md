@@ -1,7 +1,7 @@
 # Terraform support for Cloud Quotas
 
 Source: https://documentation.s3ns.fr/docs/quotas/terraform-support-for-cloud-quotas
-Last updated: 2026-12-15
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -129,22 +129,11 @@ Guides
 
 
 
-[Terraform](https://www.terraform.io/)
-is an Infrastructure as code (IaC) tool that you can use to provision resources
-and permissions for Cloud Quotas. To learn how to use Terraform
-to provision infrastructure on Cloud de Confiance by S3NS, refer to the
-[Terraform on Cloud de Confiance by S3NS documentation](/docs/terraform).
-
-You can use Terraform to do the following with Cloud Quotas:
-
-- Retrieve the `QuotaInfo` data source of a quota for a project, folder or
-organization.
-
-- List `QuotaInfos` data source of all quotas for a given project, folder or
-organization.
-
-- Create a new, or update an existing, `QuotaPreference` quota configuration
-that specifies the preferred value for a quota.
+You can use [Terraform](https://www.terraform.io/) as an infrastructure
+as code (IaC) tool to manage Cloud Quotas declaratively across your
+Cloud de Confiance by S3NS resources. You can retrieve quota information and create or update
+quota preferences. To provision Cloud de Confiance infrastructure, see the
+[Terraform on Cloud de Confiance documentation](/docs/terraform).
 
 ## Before you begin 
 

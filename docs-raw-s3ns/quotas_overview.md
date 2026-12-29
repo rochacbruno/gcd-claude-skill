@@ -1,7 +1,7 @@
 # Cloud Quotas overview
 
 Source: https://documentation.s3ns.fr/docs/quotas/overview
-Last updated: 2026-12-21
+Last updated: 2026-12-28
 
 - 
 
@@ -96,6 +96,7 @@ Guides
 
 
 - On this page 
+- [ Key concepts ](#key-concepts)
 - [ Types of quotas ](#types-of-quota)
 - [ Quotas and the Cloud de Confiance hierarchy ](#gcp-hierarchy)
 - [ Regions and zones ](#regions_and_zones)
@@ -117,8 +118,15 @@ Guides
 
 
 
-Cloud de Confiance by S3NS uses quotas to help maintain fairness and reduce
-spikes in resource use and availability. A quota restricts how much of a
+Cloud Quotas monitors and restricts your Cloud de Confiance by S3NS resource usage
+to help maintain fairness and reduce spikes in resource use and availability.
+This document covers core concepts, including quota types, system limits, and
+hierarchy levels. It also explains how quota adjustments work and points to
+guidance for monitoring quota usage and requesting adjustments.
+
+## Key concepts 
+
+A quota restricts how much of a
 Cloud de Confiance resource your Cloud de Confiance project can use. Quotas
 apply to a range of resource types, including hardware, software, and network
 components. For example, quotas can restrict the number of API calls to a
@@ -148,7 +156,7 @@ your available quota in another project. Within a Cloud de Confiance project, qu
 are shared across all applications and IP addresses. 
 
 Many services also have system limits. System limits are fixed constraints,
-such as maximum file sizes or database schema limitations, which cannot be
+such as maximum file sizes or database schema limitations, which can't be
 increased or decreased.
 
 To learn about the quotas and system limits for a product, see the product's
@@ -219,7 +227,7 @@ organization doesn't affect your available quota.
 
 For example, the Compute Engine API has a project-level quota for the number of
 queries you can make per minute. If one project reaches the quota value in less
-than a minute, the project cannot make any more queries. Other projects can
+than a minute, the project can't make any more queries. Other projects can
 continue to make queries.
 
 Some quotas apply at the user level. For example, the number of
@@ -338,7 +346,7 @@ To request a quota increase adjustment, you must contact
 [Cloud de Confiance](https://https://support.s3ns.fr)
 support.
 
-Evaluation criteria for automated reviews is not disclosed to ensure
+Evaluation criteria for automated reviews isn't disclosed to ensure
 fairness for all customers and prevent attempts to manipulate the process.
 Sometimes quota adjustment requests are escalated to human reviewers, who also
 follow criteria, but can consider your unique circumstances.

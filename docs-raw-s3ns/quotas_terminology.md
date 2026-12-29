@@ -1,7 +1,7 @@
 # Quota and system limit terminology
 
 Source: https://documentation.s3ns.fr/docs/quotas/terminology
-Last updated: 2026-12-15
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -125,7 +125,7 @@ Guides
 Quotas and system limits restrict your use of Cloud de Confiance by S3NS resources to
 support resource availability for all Cloud de Confiance by S3NS users. Quotas have default
 values, and can typically be adjusted. System limits are fixed values that
-cannot be changed.
+can't be changed.
 
 The following table lists additional quota terminology and definitions.
 
@@ -220,7 +220,7 @@ Cloud Quotas obtains information from the quotas defined by Cloud de Confiance s
 
 
 
-**Note**: Because `QuotaInfo` is constructed by incorporating information from different sources, a default quota configuration exists even if you have not created a `QuotaPreference` resource. Until you express a preferred state through `quotaPreference.create` or `quotaPreference.update`, `QuotaInfo` relies on the default quota information available to determine what quota value to enforce.
+**Note**: Because `QuotaInfo` is constructed by incorporating information from different sources, a default quota configuration exists even if you haven't created a `QuotaPreference` resource. Until you express a preferred state through `quotaPreference.create` or `quotaPreference.update`, `QuotaInfo` relies on the default quota information available to determine what quota value to enforce.
 | 
 |
 
@@ -259,7 +259,7 @@ System limit
 | 
 
 
-A fixed value; typically, an architectural constraint. System limits cannot be adjusted.
+A fixed value; typically, an architectural constraint. System limits can't be adjusted.
 | 
 |
 

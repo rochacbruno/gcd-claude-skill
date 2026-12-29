@@ -1,7 +1,7 @@
 # Cloud Quotas API overview
 
 Source: https://berlin.devsitetest.how/docs/quotas/api-overview
-Last updated: 2026-12-21
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -111,6 +111,7 @@ Guides
 
 
 - On this page 
+- [ Use cases ](#use-cases)
 - [ Limitations ](#limitations)
 - [ Service endpoint ](#service_endpoint)
 - [ Required roles ](#required_roles)
@@ -138,10 +139,18 @@ Guides
 
 
 
-The Cloud Quotas API lets you programmatically adjust project-level
+The Cloud Quotas API lets you programmatically inspect
 [quotas](/docs/quotas/overview) 
-and automate project-level quota [adjustment requests](/docs/quotas/overview#about_increase_requests). For
-example, you can use the Cloud Quotas API to:
+with `QuotaInfo` and request quota decreases with `QuotaPreference` in your
+Google Cloud Dedicated in Germany projects, folders, or organizations to manage usage. For quota
+increase adjustments, see
+[Cloud Quotas differences](/docs/quotas/tpc-differences). This
+document introduces the Cloud Quotas API, including common use cases, its
+resource model, and resource naming conventions.
+
+## Use cases 
+
+You can use the Cloud Quotas API for tasks including the following:
 
 - 
 
@@ -554,7 +563,7 @@ Approved quota adjustment requests by Google Cloud Dedicated in Germany.
 
 Changes to quotas initiated by Google Cloud Dedicated in Germany.
 
-The ability to delete a `QuotaPreference` is not supported. However, you can set
+The ability to delete a `QuotaPreference` isn't supported. However, you can set
 a preferred quota value lower than the Google Cloud Dedicated in Germany approved value to add further guardrails.
 
 For more information on the `QuotaPreference` resource, see the [Cloud Quotas API Reference](/docs/quotas/reference/rest).

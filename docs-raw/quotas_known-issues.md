@@ -1,7 +1,7 @@
 # Known issues
 
 Source: https://berlin.devsitetest.how/docs/quotas/known-issues
-Last updated: 2026-12-21
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -155,7 +155,7 @@ For troubleshooting steps, see
 ## Quota preference `contact Email` field is required
 
 To update the `QuotaPreference` value through the Cloud Quotas API,
-the `contactEmail` field is required. This email address cannot be a group
+the `contactEmail` field is required. This email address can't be a group
 email.
 
 For examples of using `QuotaPreference` in the API, see

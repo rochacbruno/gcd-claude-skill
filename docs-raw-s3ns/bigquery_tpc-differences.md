@@ -1,7 +1,7 @@
 # BigQuery in Cloud de Confiance versus Google Cloud
 
 Source: https://documentation.s3ns.fr/bigquery/docs/tpc-differences
-Last updated: 2026-12-10
+Last updated: 2026-12-28
 
 - 
 
@@ -169,7 +169,7 @@ BigQuery Connection API and BigQuery Omni
 (AWS and Azure connections), and Lakehouse APIs
 
 - Certain advanced query features are unavailable. These include saved
-queries and notebooks, Gemini in BigQuery features,
+queries and notebooks, Gemini features,
 and BigQuery ML external models.
 
 
@@ -313,8 +313,8 @@ BigQuery ML supports only [internal models.](/bigquery/docs/bqml-introduction#in
 |
 
 | 
-**Gemini in BigQuery** | 
-Gemini in BigQuery is unavailable. | 
+**Gemini** | 
+Gemini is unavailable. | 
 |
 
 | 

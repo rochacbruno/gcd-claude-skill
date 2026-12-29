@@ -1,7 +1,7 @@
 # Terraform support for Cloud Quotas
 
 Source: https://berlin.devsitetest.how/docs/quotas/terraform-support-for-cloud-quotas
-Last updated: 2026-12-15
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -129,24 +129,13 @@ Guides
 
 
 
-[Terraform](https://www.terraform.io/)
-is an Infrastructure as code (IaC) tool that you can use to provision resources
-and permissions for Cloud Quotas. To learn how to use Terraform
-to provision infrastructure on Google Cloud Dedicated in Germany, refer to the
-[Terraform on Google Cloud Dedicated in Germany documentation](/docs/terraform).
+You can use [Terraform](https://www.terraform.io/) as an infrastructure
+as code (IaC) tool to manage Cloud Quotas declaratively across your
+Google Cloud Dedicated in Germany resources. You can retrieve quota information and create or update
+quota preferences. To provision Google Cloud Dedicated infrastructure, see the
+[Terraform on Google Cloud Dedicated documentation](/docs/terraform).
 
-You can use Terraform to do the following with Cloud Quotas:
-
-- Retrieve the `QuotaInfo` data source of a quota for a project, folder or
-organization.
-
-- List `QuotaInfos` data source of all quotas for a given project, folder or
-organization.
-
-- Create a new, or update an existing, `QuotaPreference` quota configuration
-that specifies the preferred value for a quota.
-
-## Before you begin
+## Before you begin 
 
 Before you begin, you need access to Terraform:
 

@@ -1,7 +1,7 @@
 # Manage quotas using the gcloud CLI
 
 Source: https://documentation.s3ns.fr/docs/quotas/gcloud-cli-examples
-Last updated: 2026-12-21
+Last updated: 2026-12-28
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -144,16 +144,11 @@ Guides
 
 
 
-The following sections contain example
-[`gcloud quotas info`](/sdk/gcloud/reference/quotas/info)
-and
-[`gcloud quotas preferences`](/sdk/gcloud/reference/quotas/preferences)
-commands. These commands allow you to view and manage `QuotaInfo` and
-`QuotaPreference` resources.
-
-You can use the Google Cloud CLI (gcloud CLI) to get current
-quotas values and specify quota preferences for some Cloud de Confiance by S3NS APIs and
-services.
+To inspect quota values and automate quota management from the command line, you
+can use the Google Cloud CLI in Cloud de Confiance by S3NS projects, folders, and
+organizations. This document covers gcloud CLI tasks such as using
+[`gcloud quotas` commands](/sdk/gcloud/reference/quotas) to view quota details
+and manage quota preferences.
 
 ## Limitations 
 
