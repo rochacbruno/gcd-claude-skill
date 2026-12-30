@@ -1,7 +1,7 @@
 # Troubleshoot quota errors
 
 Source: https://documentation.s3ns.fr/docs/quotas/troubleshoot
-Last updated: 2026-12-21
+Last updated: 2026-12-29
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -139,11 +139,11 @@ Guides
 
 
 
-You might receive quota errors for a number of reasons, such as exceeding quota
-values or not setting the quota on a project correctly. If you want to be
-alerted when errors happen, you can create custom alerts for specific quota
-errors, as described in [Set up quota
-alerts](/docs/quotas/set-up-quota-alerts).
+Requests to Cloud de Confiance by S3NS can fail with quota errors when you exceed quota values
+or don't set a quota project correctly. This document helps you diagnose and
+resolve common issues, including exceeded rate quotas, API error messages, and
+Google Cloud CLI errors. To create custom alerts for specific quota errors, see
+[Set up quota alerts and monitoring](/docs/quotas/set-up-quota-alerts).
 
 ## Exceeding rate quotas 
 

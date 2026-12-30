@@ -1,7 +1,7 @@
 # Implement common use cases
 
 Source: https://documentation.s3ns.fr/docs/quotas/implement-common-use-cases
-Last updated: 2026-12-21
+Last updated: 2026-12-29
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -133,17 +133,17 @@ Guides
 
 
 
-This document describes how to implement common use cases using the
-Cloud Quotas API.
-This API lets you programmatically adjust
+To reduce manual updates, you can inspect
 [quotas](/docs/quotas/overview) 
-and automate
-[quota adjustments](/docs/quotas/overview#about_increase_requests) 
-in your Cloud de Confiance by S3NS projects, folders, or organization.
-
-To learn more, see the Cloud Quotas API
-[overview](/docs/quotas/api-overview) and
-[reference](/docs/quotas/reference/rest).
+and request decreases with the Cloud Quotas API. This document covers
+workflows across Cloud de Confiance by S3NS projects, folders, and organizations, including
+decreasing quotas and viewing service-specific dimension quotas. For quota
+increase adjustments, see
+[Cloud Quotas differences](/docs/quotas/tpc-differences); for API details,
+see the
+[Cloud Quotas API overview](/docs/quotas/api-overview) 
+and
+[REST API reference](/docs/quotas/reference/rest).
 
 ## Limitations 
 

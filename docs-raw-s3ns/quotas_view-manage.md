@@ -1,7 +1,7 @@
 # View and manage quotas
 
 Source: https://documentation.s3ns.fr/docs/quotas/view-manage
-Last updated: 2026-12-21
+Last updated: 2026-12-29
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -149,10 +149,11 @@ Guides
 
 
 
-This document describes how you can view quota values in the
-Cloud de Confiance console. You can also manage quotas from the
-Cloud de Confiance console, Cloud Quotas API, and Google Cloud CLI
-(gcloud CLI).
+To plan capacity and control usage, you can view quota values and manage quotas
+by using the Cloud de Confiance console, the Cloud Quotas API, or the Google Cloud CLI
+(gcloud CLI). This document shows you how to perform tasks such as
+filtering project quotas, requesting quota adjustments, and creating quota
+overrides.
 
 ## Limitations 
 

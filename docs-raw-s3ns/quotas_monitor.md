@@ -1,7 +1,7 @@
 # Set up quota alerts and monitoring
 
 Source: https://documentation.s3ns.fr/docs/quotas/monitor
-Last updated: 2026-12-15
+Last updated: 2026-12-29
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -129,11 +129,12 @@ Guides
 
 
 
-You can set up usage alerts and monitoring for your quotas. The
-Cloud Quotas dashboard is integrated with
-[Cloud Monitoring](/monitoring/docs/monitoring-overview) for convenience.
-This document describes how to set up alerts, create charts, and find more
-information about using Cloud Monitoring for Cloud Quotas.
+Cloud Quotas integrates with
+[Cloud Monitoring](/monitoring/docs/monitoring-overview) to help you track
+quota usage and receive alerts when your usage approaches a quota value. This
+document shows you how to use Monitoring with
+Cloud Quotas for tasks such as setting up usage alerts, creating
+charts, and querying quota metrics.
 
 ## Set up basic quota usage alerts 
 

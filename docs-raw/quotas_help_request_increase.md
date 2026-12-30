@@ -1,7 +1,7 @@
 # View and manage quotas
 
 Source: https://berlin.devsitetest.how/docs/quotas/help/request_increase
-Last updated: 2026-12-21
+Last updated: 2026-12-29
 
 Some or all of the information on this page might not apply to Google Cloud Dedicated. See [Differences from Google Cloud](/docs/quotas/tpc-differences) for more details.
 
@@ -149,10 +149,11 @@ Guides
 
 
 
-This document describes how you can view quota values in the
-Google Cloud Dedicated console. You can also manage quotas from the
-Google Cloud Dedicated console, Cloud Quotas API, and Google Cloud CLI
-(gcloud CLI).
+To plan capacity and control usage, you can view quota values and manage quotas
+by using the Google Cloud Dedicated console, the Cloud Quotas API, or the Google Cloud CLI
+(gcloud CLI). This document shows you how to perform tasks such as
+filtering project quotas, requesting quota adjustments, and creating quota
+overrides.
 
 ## Limitations
 
