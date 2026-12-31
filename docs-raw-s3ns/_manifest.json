@@ -65,9 +65,9 @@
   "/api-keys/docs/quotas": {
     "title": "Quotas and limits",
     "filename": "api-keys_quotas.md",
-    "size": 1466,
+    "size": 2159,
     "url": "https://documentation.s3ns.fr/api-keys/docs/quotas",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/api-keys/docs/reference/rest": {
     "title": "API Keys API Documentation",
@@ -205,7 +205,7 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 81600,
+    "size": 81609,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
@@ -520,7 +520,7 @@
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
-    "size": 13689,
+    "size": 13690,
     "url": "https://documentation.s3ns.fr/docs/authentication/external/externally-sourced-credentials",
     "last_updated": "2026-12-29"
   },
@@ -597,9 +597,9 @@
   "/docs/authentication/token-types": {
     "title": "Token types",
     "filename": "authentication_token-types.md",
-    "size": 31858,
+    "size": 30783,
     "url": "https://documentation.s3ns.fr/docs/authentication/token-types",
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
   },
   "/docs/authentication/tokens": {
     "title": "Tokens overview",
@@ -989,7 +989,7 @@
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
     "filename": "quotas_help_request_increase.md",
-    "size": 26663,
+    "size": 26666,
     "url": "https://documentation.s3ns.fr/docs/quotas/help/request_increase",
     "last_updated": "2026-12-29"
   },
@@ -1052,7 +1052,7 @@
   "/docs/quotas/reference/libraries": {
     "title": "Cloud Quotas client libraries",
     "filename": "quotas_reference_libraries.md",
-    "size": 135252,
+    "size": 134950,
     "url": "https://documentation.s3ns.fr/docs/quotas/reference/libraries",
     "last_updated": "2026-12-15"
   },
@@ -1612,7 +1612,7 @@
   "/iam/docs/granting-changing-revoking-access": {
     "title": "Manage access to projects, folders, and organizations",
     "filename": "iam_granting-changing-revoking-access.md",
-    "size": 90925,
+    "size": 91069,
     "url": "https://documentation.s3ns.fr/iam/docs/granting-changing-revoking-access",
     "last_updated": "2026-12-29"
   },
@@ -1626,7 +1626,7 @@
   "/iam/docs/permissions-change-log": {
     "title": "IAM permissions change log",
     "filename": "iam_permissions-change-log.md",
-    "size": 2468516,
+    "size": 2478245,
     "url": "https://documentation.s3ns.fr/iam/docs/permissions-change-log",
     "last_updated": "2026-12-29"
   },
@@ -1705,7 +1705,7 @@
     "filename": "kms_importing-a-key.md",
     "size": 95067,
     "url": "https://documentation.s3ns.fr/kms/docs/importing-a-key",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/kms/docs/reference/rest": {
     "title": "Cloud Key Management Service (KMS) API",
@@ -1787,7 +1787,7 @@
   "/kubernetes-engine/docs/release-notes": {
     "title": "GKE release notes",
     "filename": "kubernetes-engine_release-notes.md",
-    "size": 1605119,
+    "size": 1608687,
     "url": "https://documentation.s3ns.fr/kubernetes-engine/docs/release-notes",
     "last_updated": "2026-12-22"
   },
@@ -1836,7 +1836,7 @@
   "/logging/docs/reference/libraries": {
     "title": "Logging client libraries",
     "filename": "logging_reference_libraries.md",
-    "size": 28016,
+    "size": 27970,
     "url": "https://documentation.s3ns.fr/logging/docs/reference/libraries",
     "last_updated": "2026-12-16"
   },
@@ -1880,7 +1880,7 @@
     "filename": "logging_write-query-log-entries-gcloud.md",
     "size": 12303,
     "url": "https://documentation.s3ns.fr/logging/docs/write-query-log-entries-gcloud",
-    "last_updated": "2026-12-18"
+    "last_updated": "2026-12-30"
   },
   "/monitoring/docs": {
     "title": "Cloud Monitoring documentation",
@@ -2027,19 +2027,19 @@
     "filename": "pubsub_publish-receive-messages-console.md",
     "size": 8273,
     "url": "https://documentation.s3ns.fr/pubsub/docs/publish-receive-messages-console",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/pubsub/docs/publish-receive-messages-gcloud": {
     "title": "Quickstart: Publish and receive messages in Pub/Sub by using the gcloud CLI",
     "filename": "pubsub_publish-receive-messages-gcloud.md",
     "size": 4478,
     "url": "https://documentation.s3ns.fr/pubsub/docs/publish-receive-messages-gcloud",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/pubsub/docs/publisher": {
     "title": "Publish messages to topics",
     "filename": "pubsub_publisher.md",
-    "size": 73460,
+    "size": 73451,
     "url": "https://documentation.s3ns.fr/pubsub/docs/publisher",
     "last_updated": "2026-12-10"
   },
@@ -2181,7 +2181,7 @@
     "filename": "service-usage_enable-disable.md",
     "size": 18085,
     "url": "https://documentation.s3ns.fr/service-usage/docs/enable-disable",
-    "last_updated": "2026-12-11"
+    "last_updated": "2026-12-30"
   },
   "/service-usage/docs/list-services": {
     "title": "List services",
@@ -2223,7 +2223,7 @@
     "filename": "service-usage_set-up-development-environment.md",
     "size": 4570,
     "url": "https://documentation.s3ns.fr/service-usage/docs/set-up-development-environment",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/service-usage/docs/tpc-differences": {
     "title": "Service Usage in Cloud de Confiance versus Google Cloud",
@@ -2244,7 +2244,7 @@
     "filename": "sql_release-notes.md",
     "size": 67990,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-30"
+    "last_updated": "2026-12-31"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
@@ -2272,7 +2272,7 @@
     "filename": "storage_discover-object-storage-console.md",
     "size": 8815,
     "url": "https://documentation.s3ns.fr/storage/docs/discover-object-storage-console",
-    "last_updated": "2026-12-14"
+    "last_updated": "2026-12-30"
   },
   "/storage/docs/json_api": {
     "title": "Cloud Storage JSON API overview",
@@ -2305,7 +2305,7 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 45084,
+    "size": 45073,
     "url": "https://documentation.s3ns.fr/storage/docs/troubleshooting",
     "last_updated": "2026-12-28"
   },

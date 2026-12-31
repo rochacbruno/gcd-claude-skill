@@ -133,6 +133,7 @@ Resources
 - On this page 
 - [ Current versions ](#current_versions)
 - [ Other resources ](#other_resources)
+- [ December 30, 2026 ](#December_30_2026)
 - [ December 23, 2026 ](#December_23_2026)
 - [ December 22, 2026 ](#December_22_2026)
 - [ December 16, 2026 ](#December_16_2026)
@@ -549,6 +550,117 @@ reader](https://wikipedia.org/wiki/Comparison_of_feed_aggregators), or add the
 
 
 
+
+
+
+
+
+
+## December 30, 2026
+
+
+Change 
+
+#### (2026-R56) Version updates
+
+GKE cluster versions have been updated.
+
+**New versions available for upgrades and new clusters.**
+
+The following versions are now available for new GKE clusters, and for
+manual control plane upgrades and node upgrades for existing clusters. For more
+information about versioning and upgrades, see [GKE versioning and
+support](https://documentation.s3ns.fr/kubernetes-engine/versioning) and [About GKE
+cluster upgrades](https://documentation.s3ns.fr/kubernetes-engine/upgrades).
+
+
+
+[Rapid channel](#rapid-channel) [Regular channel](#regular-channel) [Stable channel](#stable-channel) 
+More 
+
+[Extended channel](#extended-channel) [No channel (deprecated)](#no-channel-deprecated) 
+
+
+
+
+
+- The following versions are now available in the Rapid channel:
+
+- [1.34.13-gke.1571000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1571000)
+
+- [1.35.12-gke.1210000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1210000)
+
+- [1.36.8-gke.1290000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1290000)
+
+- [1.37.4-gke.1361000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1361000)
+
+- [1.38.0-gke.6695000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.38#1-38-0-gke-6695000)
+
+
+
+
+
+
+
+- The following versions are now available in the Regular channel:
+
+- [1.34.13-gke.1419000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1419000)
+
+- [1.35.12-gke.1052000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1052000)
+
+- [1.36.8-gke.1088000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1088000)
+
+- [1.37.4-gke.1117000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1117000)
+
+
+
+
+
+
+
+There are no new releases in the Stable channel.
+
+
+
+
+
+
+
+- The following versions are now available in the Extended channel:
+
+- [1.32.13-gke.3618000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3618000)
+
+- [1.33.13-gke.2914000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2914000)
+
+
+
+
+
+
+
+- The following versions are now available:
+
+- [1.34.13-gke.1571000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1571000)
+
+- [1.35.12-gke.1210000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1210000)
+
+- [1.36.8-gke.1290000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1290000)
+
+- [1.37.4-gke.1361000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1361000)
+
+- The following node versions are now available:
+
+- [1.32.13-gke.3618000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.32#1-32-13-gke-3618000)
+
+- [1.33.13-gke.2914000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.33#1-33-13-gke-2914000)
+
+- [1.34.13-gke.1571000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.34#1-34-13-gke-1571000)
+
+- [1.35.12-gke.1210000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.35#1-35-12-gke-1210000)
+
+- [1.36.8-gke.1290000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.36#1-36-8-gke-1290000)
+
+- [1.37.4-gke.1361000](https://documentation.s3ns.fr/kubernetes-engine/docs/changelogs/1.37#1-37-4-gke-1361000)
 
 
 
