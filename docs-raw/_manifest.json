@@ -123,7 +123,7 @@
     "filename": "artifact-registry_quickstarts.md",
     "size": 12053,
     "url": "https://berlin.devsitetest.how/artifact-registry/docs/quickstarts",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/artifact-registry/docs/reference/rest": {
     "title": "Artifact Registry API",
@@ -158,7 +158,7 @@
     "filename": "bigquery_bq-command-line-tool.md",
     "size": 9898,
     "url": "https://berlin.devsitetest.how/bigquery/docs/bq-command-line-tool",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/controlling-costs": {
     "title": "Estimate and control costs",
@@ -172,7 +172,7 @@
     "filename": "bigquery_create-machine-learning-model.md",
     "size": 39481,
     "url": "https://berlin.devsitetest.how/bigquery/docs/create-machine-learning-model",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/custom-quotas": {
     "title": "Create custom query quotas",
@@ -191,14 +191,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 81887,
+    "size": 81890,
     "url": "https://berlin.devsitetest.how/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 140289,
+    "size": 140292,
     "url": "https://berlin.devsitetest.how/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-21"
   },
@@ -207,7 +207,7 @@
     "filename": "bigquery_quickstarts_load-data-bq.md",
     "size": 9902,
     "url": "https://berlin.devsitetest.how/bigquery/docs/quickstarts/load-data-bq",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/quickstarts/query-public-dataset-console": {
     "title": "Try BigQuery using the sandbox",
@@ -233,7 +233,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 163278,
+    "size": 163284,
     "url": "https://berlin.devsitetest.how/bigquery/docs/tables",
     "last_updated": "2026-12-21"
   },
@@ -247,9 +247,9 @@
   "/bigquery/docs/troubleshoot-quotas": {
     "title": "Troubleshoot quota and limit errors",
     "filename": "bigquery_troubleshoot-quotas.md",
-    "size": 88158,
+    "size": 90654,
     "url": "https://berlin.devsitetest.how/bigquery/docs/troubleshoot-quotas",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-31"
   },
   "/billing/docs": {
     "title": "Cloud Billing documentation",
@@ -347,7 +347,7 @@
     "filename": "dns_set-up-dns-records-domain-name.md",
     "size": 9681,
     "url": "https://berlin.devsitetest.how/dns/docs/set-up-dns-records-domain-name",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/dns/docs/tpc-differences": {
     "title": "Cloud DNS in Google Cloud Dedicated versus Google Cloud",
@@ -487,7 +487,7 @@
     "filename": "authentication_set-up-adc-attached-service-account.md",
     "size": 4325,
     "url": "https://berlin.devsitetest.how/docs/authentication/set-up-adc-attached-service-account",
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
   },
   "/docs/authentication/set-up-adc-cloud-dev-environment": {
     "title": "Set up ADC for a cloud-based development environment",
@@ -597,7 +597,7 @@
   "/docs/discovery/list": {
     "title": "Discovery Document: list",
     "filename": "discovery_list.md",
-    "size": 3614,
+    "size": 3592,
     "url": "https://berlin.devsitetest.how/docs/discovery/list",
     "last_updated": "2025-06-16"
   },
@@ -900,7 +900,7 @@
     "filename": "quotas_custom-constraints.md",
     "size": 26997,
     "url": "https://berlin.devsitetest.how/docs/quotas/custom-constraints",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-30"
   },
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
@@ -919,7 +919,7 @@
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
     "filename": "quotas_help_request_increase.md",
-    "size": 26873,
+    "size": 26876,
     "url": "https://berlin.devsitetest.how/docs/quotas/help/request_increase",
     "last_updated": "2026-12-29"
   },
@@ -1278,7 +1278,7 @@
     "filename": "terraform_authentication.md",
     "size": 9827,
     "url": "https://berlin.devsitetest.how/docs/terraform/authentication",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/docs/terraform/basic-commands": {
     "title": "Basic Terraform commands",
@@ -1409,7 +1409,7 @@
   "/docs/terraform/install-configure-terraform": {
     "title": "Install Terraform",
     "filename": "terraform_install-configure-terraform.md",
-    "size": 4845,
+    "size": 4846,
     "url": "https://berlin.devsitetest.how/docs/terraform/install-configure-terraform",
     "last_updated": "2026-12-10"
   },
@@ -1446,7 +1446,7 @@
     "filename": "terraform_resource-management_managing-infrastructure-as-code.md",
     "size": 30020,
     "url": "https://berlin.devsitetest.how/docs/terraform/resource-management/managing-infrastructure-as-code",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/docs/terraform/resource-management/store-state": {
     "title": "Store Terraform state in a Cloud Storage bucket",
@@ -2146,7 +2146,7 @@
     "filename": "sql_release-notes.md",
     "size": 68057,
     "url": "https://berlin.devsitetest.how/sql/docs/release-notes",
-    "last_updated": "2026-12-31"
+    "last_updated": "2027-01-01"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Google Cloud Dedicated versus Google Cloud",
@@ -2207,7 +2207,7 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 45215,
+    "size": 45226,
     "url": "https://berlin.devsitetest.how/storage/docs/troubleshooting",
     "last_updated": "2026-12-28"
   },

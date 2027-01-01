@@ -137,7 +137,7 @@
     "filename": "artifact-registry_quickstarts.md",
     "size": 13406,
     "url": "https://documentation.s3ns.fr/artifact-registry/docs/quickstarts",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/artifact-registry/docs/reference/rest": {
     "title": "Artifact Registry API",
@@ -172,7 +172,7 @@
     "filename": "bigquery_bq-command-line-tool.md",
     "size": 9858,
     "url": "https://documentation.s3ns.fr/bigquery/docs/bq-command-line-tool",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/controlling-costs": {
     "title": "Estimate and control costs",
@@ -186,7 +186,7 @@
     "filename": "bigquery_create-machine-learning-model.md",
     "size": 39319,
     "url": "https://documentation.s3ns.fr/bigquery/docs/create-machine-learning-model",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/custom-quotas": {
     "title": "Create custom query quotas",
@@ -205,14 +205,14 @@
   "/bigquery/docs/exporting-data": {
     "title": "Export table data to Cloud Storage",
     "filename": "bigquery_exporting-data.md",
-    "size": 81609,
+    "size": 81612,
     "url": "https://documentation.s3ns.fr/bigquery/docs/exporting-data",
     "last_updated": "2026-12-10"
   },
   "/bigquery/docs/loading-data-cloud-storage-csv": {
     "title": "Load CSV data from Cloud Storage",
     "filename": "bigquery_loading-data-cloud-storage-csv.md",
-    "size": 139812,
+    "size": 139815,
     "url": "https://documentation.s3ns.fr/bigquery/docs/loading-data-cloud-storage-csv",
     "last_updated": "2026-12-21"
   },
@@ -221,7 +221,7 @@
     "filename": "bigquery_quickstarts_load-data-bq.md",
     "size": 9862,
     "url": "https://documentation.s3ns.fr/bigquery/docs/quickstarts/load-data-bq",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/bigquery/docs/quickstarts/query-public-dataset-console": {
     "title": "Try BigQuery using the sandbox",
@@ -247,7 +247,7 @@
   "/bigquery/docs/tables": {
     "title": "Create and use tables",
     "filename": "bigquery_tables.md",
-    "size": 162588,
+    "size": 162594,
     "url": "https://documentation.s3ns.fr/bigquery/docs/tables",
     "last_updated": "2026-12-21"
   },
@@ -261,9 +261,9 @@
   "/bigquery/docs/troubleshoot-quotas": {
     "title": "Troubleshoot quota and limit errors",
     "filename": "bigquery_troubleshoot-quotas.md",
-    "size": 88025,
+    "size": 90517,
     "url": "https://documentation.s3ns.fr/bigquery/docs/troubleshoot-quotas",
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-31"
   },
   "/billing/docs": {
     "title": "Cloud Billing documentation",
@@ -424,7 +424,7 @@
     "filename": "dns_set-up-dns-records-domain-name.md",
     "size": 9584,
     "url": "https://documentation.s3ns.fr/dns/docs/set-up-dns-records-domain-name",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/dns/docs/tpc-differences": {
     "title": "Cloud DNS in Cloud de Confiance versus Google Cloud",
@@ -443,7 +443,7 @@
   "/docs": {
     "title": "Cloud de Confiance Documentation",
     "filename": "index.md",
-    "size": 7047,
+    "size": 7045,
     "url": "https://documentation.s3ns.fr/docs",
     "last_updated": "2026-12-10"
   },
@@ -520,7 +520,7 @@
   "/docs/authentication/external/externally-sourced-credentials": {
     "title": "Authenticate with client libraries",
     "filename": "authentication_external_externally-sourced-credentials.md",
-    "size": 13690,
+    "size": 13689,
     "url": "https://documentation.s3ns.fr/docs/authentication/external/externally-sourced-credentials",
     "last_updated": "2026-12-29"
   },
@@ -564,7 +564,7 @@
     "filename": "authentication_set-up-adc-attached-service-account.md",
     "size": 4316,
     "url": "https://documentation.s3ns.fr/docs/authentication/set-up-adc-attached-service-account",
-    "last_updated": "2026-12-29"
+    "last_updated": "2026-12-30"
   },
   "/docs/authentication/set-up-adc-cloud-dev-environment": {
     "title": "Set up ADC for a cloud-based development environment",
@@ -970,7 +970,7 @@
     "filename": "quotas_custom-constraints.md",
     "size": 26890,
     "url": "https://documentation.s3ns.fr/docs/quotas/custom-constraints",
-    "last_updated": "2026-12-17"
+    "last_updated": "2026-12-30"
   },
   "/docs/quotas/development-environment": {
     "title": "Set up the Cloud Quotas API",
@@ -989,7 +989,7 @@
   "/docs/quotas/help/request_increase": {
     "title": "View and manage quotas",
     "filename": "quotas_help_request_increase.md",
-    "size": 26666,
+    "size": 26663,
     "url": "https://documentation.s3ns.fr/docs/quotas/help/request_increase",
     "last_updated": "2026-12-29"
   },
@@ -1348,7 +1348,7 @@
     "filename": "terraform_authentication.md",
     "size": 9769,
     "url": "https://documentation.s3ns.fr/docs/terraform/authentication",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/docs/terraform/basic-commands": {
     "title": "Basic Terraform commands",
@@ -1516,7 +1516,7 @@
     "filename": "terraform_resource-management_managing-infrastructure-as-code.md",
     "size": 29900,
     "url": "https://documentation.s3ns.fr/docs/terraform/resource-management/managing-infrastructure-as-code",
-    "last_updated": "2026-12-10"
+    "last_updated": "2026-12-30"
   },
   "/docs/terraform/resource-management/store-state": {
     "title": "Store Terraform state in a Cloud Storage bucket",
@@ -1626,7 +1626,7 @@
   "/iam/docs/permissions-change-log": {
     "title": "IAM permissions change log",
     "filename": "iam_permissions-change-log.md",
-    "size": 2478245,
+    "size": 2468516,
     "url": "https://documentation.s3ns.fr/iam/docs/permissions-change-log",
     "last_updated": "2026-12-29"
   },
@@ -2244,7 +2244,7 @@
     "filename": "sql_release-notes.md",
     "size": 67990,
     "url": "https://documentation.s3ns.fr/sql/docs/release-notes",
-    "last_updated": "2026-12-31"
+    "last_updated": "2027-01-01"
   },
   "/sql/docs/tpc-differences": {
     "title": "Cloud SQL in Cloud de Confiance versus Google Cloud",
@@ -2305,7 +2305,7 @@
   "/storage/docs/troubleshooting": {
     "title": "Troubleshooting",
     "filename": "storage_troubleshooting.md",
-    "size": 45073,
+    "size": 45084,
     "url": "https://documentation.s3ns.fr/storage/docs/troubleshooting",
     "last_updated": "2026-12-28"
   },

@@ -1,7 +1,7 @@
 # Troubleshoot quota and limit errors
 
 Source: https://documentation.s3ns.fr/bigquery/docs/troubleshoot-quotas
-Last updated: 2026-12-21
+Last updated: 2026-12-31
 
 Some or all of the information on this page might not apply to Cloud de Confiance by S3NS. See [Differences from Google Cloud](/bigquery/docs/tpc-differences) for more details.
 
@@ -163,6 +163,8 @@ Guides
 - [ Loading CSV files quota errors ](#ts-load-csv-files-quota)
 - [ Cross-region dataset replica creation limit errors ](#ts-dataset-replica-limit)
 - [ Your user exceeded quota for concurrent project.lists requests ](#your_user_exceeded_quota_for_concurrent_projectlists_requests)
+- [ Maximum concurrent Python UDF builds ](#ts-max-concurrent-python-udf-builds)
+- [ Maximum Python UDF mutations per minute ](#ts-python-udf-mutation-limit)
 - [ Job exceeded rate limits ](#ts-job-rate-limit-exceeded)
 
 - 
@@ -2408,6 +2410,74 @@ volume and related 403 errors.
 
 Administrators should see a dramatic and permanent drop in the usage of this
 specific API call, confirming that the fix was successful.
+
+### Maximum concurrent Python UDF builds
+
+BigQuery enforces a
+[system limit of 50 concurrent Python UDF builds](/bigquery/quotas#udf_max_concurrent_builds)
+in progress per project per region. When more than 50 container image builds for
+Python UDFs run at the same time, BigQuery delays additional
+builds. If a delayed build can't start within the one-hour retry window, the
+build fails with the following error:
+
+**Error message**
+
+
+```
+Exceeded rate limits: too many concurrent Python UDF builds for this
+project: PROJECT_NUMBER 
+```
+
+
+#### Resolution
+
+You can't increase this system limit. To resolve this error, do the following:
+
+- Limit simultaneous `CREATE FUNCTION` or `CREATE OR REPLACE FUNCTION`
+statements and `routines.insert` or `routines.update` API calls to 50 or
+fewer concurrent builds per project per region.
+
+- Space out deployment batches in CI/CD pipelines and scripts, and retry
+failed builds by using
+[truncated exponential backoff](/monitoring/api/troubleshooting#retry).
+
+- Monitor
+[container build status](/bigquery/docs/user-defined-functions-python#container_build_status)
+in `INFORMATION_SCHEMA.ROUTINES` or the Cloud de Confiance console and wait for
+active builds to finish before retrying.
+
+### Maximum Python UDF mutations per minute
+
+When you create or update a Python UDF, BigQuery provisions
+underlying Cloud Storage resources. Creating or updating Python UDFs faster
+than the
+[system limit of 30 mutations per minute](/bigquery/quotas#udf_mutation_limit)
+per region per project triggers underlying Cloud Storage
+bucket-creation throttling. When this throttling occurs, BigQuery
+returns the following error:
+
+**Error message**
+
+
+```
+Quota exceeded: Your project: PROJECT_NUMBER exceeded quota for
+Python UDF mutation per region per project.
+```
+
+
+#### Resolution
+
+Underlying Cloud Storage bucket-creation throttling enforces this
+system limit, so you can't increase it. To resolve this error, do the following:
+
+- Keep requests that create or update Python UDFs to 30 or fewer per minute
+per region per project.
+
+- Add delays or concurrency controls in CI/CD pipelines, Terraform runs, and
+scripts that deploy multiple Python UDFs in the same region.
+
+- Catch the error in your client code and retry failed requests by using
+[truncated exponential backoff](/monitoring/api/troubleshooting#retry).
 
 ### Job exceeded rate limits
 
