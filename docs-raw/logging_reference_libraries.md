@@ -972,10 +972,10 @@ variable to `apis-berlin-build0.goog`.
 ```
 using System ; 
 // Imports the Google Cloud Logging client library 
-using [ Google.Cloud.Logging.V2 ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.html) ; 
-using [ Google.Cloud.Logging.Type ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.Type/latest/Google.Cloud.Logging.Type.html) ; 
+using Google.Cloud.Logging.V2 ; 
+using Google.Cloud.Logging.Type ; 
 using System.Collections.Generic ; 
-using [ Google.Api ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.CommonProtos/latest/Google.Api.html) ; 
+using Google.Api ; 
 
 namespace GoogleCloudSamples 
 { 
@@ -987,21 +987,21 @@ public static void Main ( string [] args )
 string projectId = "YOUR-PROJECT-ID" ; 
 
 // Instantiates a client. 
-var client = [ LoggingServiceV2Client ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LoggingServiceV2Client.html) . [ Create ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LoggingServiceV2Client.html#Google_Cloud_Logging_V2_LoggingServiceV2Client_Create) (); 
+var client = LoggingServiceV2Client . Create (); 
 
 // Prepare new log entry. 
-[ LogEntry ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogEntry.html) logEntry = new [ LogEntry ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogEntry.html) (); 
+LogEntry logEntry = new LogEntry (); 
 string logId = "my-log" ; 
-[ LogName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogName.html) logName = new [ LogName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogName.html) ( projectId , logId ); 
-logEntry . [ LogNameAsLogName ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogEntry.html#Google_Cloud_Logging_V2_LogEntry_LogNameAsLogName) = logName ; 
-logEntry . [ Severity ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogEntry.html#Google_Cloud_Logging_V2_LogEntry_Severity) = [ LogSeverity ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.Type/latest/Google.Cloud.Logging.Type.LogSeverity.html) . [ Info ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.Type/latest/Google.Cloud.Logging.Type.LogSeverity.html#Google_Cloud_Logging_Type_LogSeverity_Info) ; 
+LogName logName = new LogName ( projectId , logId ); 
+logEntry . LogNameAsLogName = logName ; 
+logEntry . Severity = LogSeverity . Info ; 
 
 // Create log entry message. 
 string message = "Hello World!" ; 
 string messageId = DateTime . Now . Millisecond . ToString (); 
 Type myType = typeof ( QuickStart ); 
-string entrySeverity = logEntry . [ Severity ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogEntry.html#Google_Cloud_Logging_V2_LogEntry_Severity) . ToString (). ToUpper (); 
-logEntry . [ TextPayload ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogEntry.html#Google_Cloud_Logging_V2_LogEntry_TextPayload) = 
+string entrySeverity = logEntry . Severity . ToString (). ToUpper (); 
+logEntry . TextPayload = 
 $"{messageId} {entrySeverity} {myType.Namespace}.LoggingSample - {message}" ; 
 
 // Set the resource type to control which GCP resource the log entry belongs to. 
@@ -1010,18 +1010,18 @@ $"{messageId} {entrySeverity} {myType.Namespace}.LoggingSample - {message}" ;
 // This sample uses resource type 'global' causing log entries to appear in the 
 // "Global" resource list of the Developers Console Logs Viewer: 
 // https://console.cloud.google.com/logs/viewer 
-[ MonitoredResource ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.CommonProtos/latest/Google.Api.MonitoredResource.html) resource = new [ MonitoredResource ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Api.CommonProtos/latest/Google.Api.MonitoredResource.html)
+MonitoredResource resource = new MonitoredResource 
 { 
 Type = "global" 
 }; 
 
 // Create dictionary object to add custom labels to the log entry. 
 IDictionary , string > entryLabels = new Dictionary , string > (); 
-entryLabels . [ Add ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Apis/latest/Google.Apis.Requests.Parameters.ParameterCollection.html#Google_Apis_Requests_Parameters_ParameterCollection_Add_System_String_System_String_) ( "size" , "large" ); 
-entryLabels . [ Add ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Apis/latest/Google.Apis.Requests.Parameters.ParameterCollection.html#Google_Apis_Requests_Parameters_ParameterCollection_Add_System_String_System_String_) ( "color" , "red" ); 
+entryLabels . Add ( "size" , "large" ); 
+entryLabels . Add ( "color" , "red" ); 
 
 // Add log entry to collection for writing. Multiple log entries can be added. 
-IEnumerable logEntries = new [ LogEntry ](https://berlin.devsitetest.how/dotnet/docs/reference/Google.Cloud.Logging.V2/latest/Google.Cloud.Logging.V2.LogEntry.html) [] { logEntry }; 
+IEnumerable logEntries = new LogEntry [] { logEntry }; 
 
 // Write new log entry. 
 client . WriteLogEntries ( logName , resource , entryLabels , logEntries ); 
@@ -1129,7 +1129,7 @@ logger := client . Logger ( logName )
 text := "Hello, world!" 
 
 // Adds an entry to the log buffer. 
-logger . [ Log ](https://berlin.devsitetest.how/go/docs/reference/cloud.google.com/go/logging/latest/index.html#cloud_google_com_go_logging_Logger_Log) ( logging . [ Entry ](https://berlin.devsitetest.how/go/docs/reference/cloud.google.com/go/logging/latest/index.html#cloud_google_com_go_logging_Entry) { Payload : text }) 
+logger . Log ( logging . Entry { Payload : text }) 
 
 // Closes the client and flushes the buffer to the Cloud Logging 
 // service. 
@@ -1206,12 +1206,12 @@ variable to `apis-berlin-build0.goog`.
 
 
 ```
-import com.google.cloud.[MonitoredResource](https://berlin.devsitetest.how/java/docs/reference/google-cloud-core/latest/com.google.cloud.MonitoredResource.html) ; 
-import com.google.cloud.logging.[LogEntry](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.LogEntry.html) ; 
-import com.google.cloud.logging.[Logging](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.Logging.html) ; 
-import com.google.cloud.logging.[LoggingOptions](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.LoggingOptions.html) ; 
-import com.google.cloud.logging.[Payload](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.Payload.html).StringPayload ; 
-import com.google.cloud.logging.[Severity](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.Severity.html) ; 
+import com.google.cloud.MonitoredResource ; 
+import com.google.cloud.logging.LogEntry ; 
+import com.google.cloud.logging.Logging ; 
+import com.google.cloud.logging.LoggingOptions ; 
+import com.google.cloud.logging.Payload.StringPayload ; 
+import com.google.cloud.logging.Severity ; 
 import java.util.Collections ; 
 
 /** 
@@ -1225,19 +1225,19 @@ import java.util.Collections ;
 public class QuickstartSample { 
 
 /** Expects a new or existing Cloud log name as the first argument. */ 
-public static void main ( [ String ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) ... args ) throws Exception { 
+public static void main ( String ... args ) throws Exception { 
 // The name of the log to write to 
-[ String ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) logName = args [ 0 ] ; // "my-log"; 
-[ String ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-bigtable/latest/com.google.cloud.bigtable.common.Type.String.html) textPayload = "Hello, world!" ; 
+String logName = args [ 0 ] ; // "my-log"; 
+String textPayload = "Hello, world!" ; 
 
 // Instantiates a client 
-try ( [ Logging ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.Logging.html) logging = [ LoggingOptions ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.LoggingOptions.html) . getDefaultInstance (). getService ()) { 
+try ( Logging logging = LoggingOptions . getDefaultInstance (). getService ()) { 
 
-[ LogEntry ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.LogEntry.html) entry = 
-[ LogEntry ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.LogEntry.html) . newBuilder ( StringPayload . of ( textPayload )) 
-. setSeverity ( [ Severity ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-logging/latest/com.google.cloud.logging.Severity.html) . ERROR ) 
+LogEntry entry = 
+LogEntry . newBuilder ( StringPayload . of ( textPayload )) 
+. setSeverity ( Severity . ERROR ) 
 . setLogName ( logName ) 
-. setResource ( [ MonitoredResource ](https://berlin.devsitetest.how/java/docs/reference/google-cloud-core/latest/com.google.cloud.MonitoredResource.html) . newBuilder ( "global" ). build ()) 
+. setResource ( MonitoredResource . newBuilder ( "global" ). build ()) 
 . build (); 
 
 // Writes the log entry asynchronously 
@@ -1317,14 +1317,14 @@ variable to `apis-berlin-build0.goog`.
 
 ```
 // Imports the Google Cloud client library 
-const { Logging } = require ( '[@google-cloud/logging](https://berlin.devsitetest.how/nodejs/docs/reference/logging/latest/overview.html)' ); 
+const { Logging } = require ( '@google-cloud/logging' ); 
 
 async function quickstart ( 
 projectId = 'YOUR_PROJECT_ID' , // Your Google Cloud Platform project ID 
 logName = 'my-log' // The name of the log to write to 
 ) { 
 // Creates a client 
-const logging = new [ Logging ](https://berlin.devsitetest.how/nodejs/docs/reference/logging/latest/logging/logging.html) ({ projectId }); 
+const logging = new Logging ({ projectId }); 
 
 // Selects the log to write to 
 const log = logging . log ( logName ); 
@@ -1336,7 +1336,7 @@ const text = 'Hello, world!' ;
 const metadata = { 
 resource : { type : 'global' }, 
 // See: https://cloud.google.com/logging/docs/reference/v2/rest/v2/LogEntry#logseverity 
-severity : '[INFO](https://berlin.devsitetest.how/nodejs/docs/reference/logging-api/latest/logging-api/protos.google.logging.type.logseverity.html)' , 
+severity : 'INFO' , 
 }; 
 
 // Prepares a log entry 
@@ -1516,12 +1516,12 @@ variable to `apis-berlin-build0.goog`.
 from google.cloud import logging 
 
 # Instantiates a client 
-logging_client = logging . [ Client ](https://berlin.devsitetest.how/python/docs/reference/logging/latest/google.cloud.logging_v2.client.Client.html) () 
+logging_client = logging . Client () 
 
 # The name of the log to write to 
 log_name = "my-log" 
 # Selects the log to write to 
-logger = logging_client . [ logger ](https://berlin.devsitetest.how/python/docs/reference/logging/latest/google.cloud.logging_v2.client.Client.html#google_cloud_logging_v2_client_Client_logger) ( log_name ) 
+logger = logging_client . logger ( log_name ) 
 
 # The data to log 
 text = "Hello, world!" 
@@ -1601,12 +1601,12 @@ variable to `apis-berlin-build0.goog`.
 require "google/cloud/logging" 
 
 # Instantiates a client 
-logging = Google :: Cloud :: [ Logging ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-logging/latest/Google-Cloud-Logging.html) . [ new ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-logging/latest/Google-Cloud-Logging.html)
+logging = Google :: Cloud :: Logging . new 
 
 # Prepares a log entry 
-entry = logging . [ entry ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-logging/latest/Google-Cloud-Logging-Project.html)
+entry = logging . entry 
 # payload = "The data you want to log" 
-entry . [ payload ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-logging/latest/Google-Cloud-Logging-Entry.html) = payload 
+entry . payload = payload 
 # log_name = "The name of the log to write to" 
 entry . log_name = log_name 
 # The resource associated with the data 
@@ -1615,7 +1615,7 @@ entry . resource . type = "global"
 # Writes the log entry 
 logging . write_entries entry 
 
-puts "Logged #{ entry . [ payload ](https://berlin.devsitetest.how/ruby/docs/reference/google-cloud-logging/latest/Google-Cloud-Logging-Entry.html) } " 
+puts "Logged #{ entry . payload } " 
 ```
 
 
